@@ -4,6 +4,7 @@
 
 **LLM-as-Planner vs. LLM-as-Formalizer (PDDL2.1 and CP-SAT) on asynchronous tasks, with three new benchmarks**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2606.00981-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.00981)
 [![Python](https://img.shields.io/badge/python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white)](#quickstart)
 [![Code License](https://img.shields.io/badge/code-MIT-green?style=for-the-badge)](LICENSE)
 [![Data License](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey?style=for-the-badge)](DATA_LICENSE)
@@ -15,7 +16,7 @@
 
 ---
 
-[Quickstart](#quickstart) | [Benchmarks](#benchmarks) | [Running the Pipelines](#running-the-pipelines) | [Reproducing the Paper](#reproducing-the-paper) | [Repository Layout](#repository-layout) | [Citation](#citation)
+[Paper](https://arxiv.org/abs/2606.00981) | [Quickstart](#quickstart) | [Benchmarks](#benchmarks) | [Running the Pipelines](#running-the-pipelines) | [Reproducing the Paper](#reproducing-the-paper) | [Repository Layout](#repository-layout) | [Citation](#citation)
 
 </div>
 
@@ -64,7 +65,7 @@ git submodule update --init baselines/robotouille               # Robotouille si
 git submodule update --init baselines/graph-llm-asynchow-plan   # PLaG baseline (scripts/plag.sh)
 ```
 
-The independent-planner check on gold problems (`scripts/audit_gold_ir_backend.py`) also needs the ROSPlan POPF build.
+The independent-planner check on gold problems (`scripts/audit_gold_ir_backend.py`) also needs the ROSPlan POPF binary; `docs/gold_ir_backend_control_2026-09-19/popf_source.json` gives its pinned URL and SHA-256.
 
 ## Benchmarks
 
@@ -171,11 +172,11 @@ async-planning/
 ## Citation
 
 ```bibtex
-@misc{zhang2026robust,
-  title        = {Robust Asynchronous Planning via Auto-Formalization},
-  author       = {Zhang, Jiayi and Yin, Jianing and Zhou, Ben and Zhang, Li},
-  year         = {2026},
-  howpublished = {\url{https://github.com/jiayizx/async-planning}}
+@article{zhang2026robust,
+  title   = {Robust Asynchronous Planning via Auto-Formalization},
+  author  = {Zhang, Jiayi and Yin, Jianing and Zhou, Ben and Zhang, Li},
+  journal = {arXiv preprint arXiv:2606.00981},
+  year    = {2026}
 }
 ```
 
