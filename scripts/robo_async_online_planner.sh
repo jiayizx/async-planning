@@ -21,6 +21,9 @@ PYTHON_BIN="${PYTHON_BIN:-python3}"
 TASKS_DIR="${TASKS_DIR:-data/robo_async_online/episodes}"
 RESULTS_ROOT="${RESULTS_ROOT:-results/robo_async_online}"
 NUM_WORKERS="${NUM_WORKERS:-8}"
+# Output token budget; see scripts/robo_async_planner.sh. Default reproduces
+# the submitted runs; the Formalizers used 4096.
+MAX_TOKENS="${MAX_TOKENS:-3072}"
 MAX_TASKS="${MAX_TASKS:-}"
 IMPLICIT="${IMPLICIT:-false}"
 INCLUDE_TAGS="${INCLUDE_TAGS:-}"
@@ -35,9 +38,10 @@ OUT_DIR="${OUT_DIR:-${RESULTS_ROOT}/planner/${_MODEL_SLUG}/${_MODE}${_TAG_SLUG}}
 
 echo "Tasks:       ${TASKS_DIR}"
 echo "Out:         ${OUT_DIR}"
+echo "MaxTokens:   ${MAX_TOKENS}"
 echo ""
 
-EXTRA_ARGS=""
+EXTRA_ARGS=" --max-tokens ${MAX_TOKENS}"
 [ -n "${MAX_TASKS}" ] && EXTRA_ARGS="${EXTRA_ARGS} --max ${MAX_TASKS}"
 [ "${IMPLICIT}" = "true" ] && EXTRA_ARGS="${EXTRA_ARGS} --implicit"
 [ -n "${INCLUDE_TAGS}" ] && EXTRA_ARGS="${EXTRA_ARGS} --include-tags ${INCLUDE_TAGS}"

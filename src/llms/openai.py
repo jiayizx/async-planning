@@ -1,5 +1,6 @@
 import json
 import os
+import threading
 import time
 from typing import Any, Dict, List
 
@@ -16,6 +17,7 @@ GPT_MODELS_MAPPING = {
     "openai/gpt-4.1": "gpt-4.1",  # gpt-4.1-2025-04-14
     "openai/gpt-5-mini": "gpt-5-mini",
     "openai/gpt-5": "gpt-5",
+    "openai/gpt-5.6-sol": "gpt-5.6-sol",
 
     # OpenAI reasoning models
     "openai/o1-mini": "o1-mini",
@@ -37,6 +39,12 @@ class OpenAILLM(BaseLLM):
             self.model_name = GPT_MODELS_MAPPING[model_name]
 
         self.client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"))
+
+        # Per-call token usage, appended thread-safely from _chat/_chat_with_format.
+        # Each entry: {"model": ..., "prompt_tokens": ..., "completion_tokens": ...,
+        #              "reasoning_tokens": ... (0 if not a reasoning model), "total_tokens": ...}
+        self.usage_log: List[Dict[str, Any]] = []
+        self._usage_lock = threading.Lock()
 
         # Track models that require max_completion_tokens (not max_tokens)
         self._use_max_completion_tokens = any(
@@ -65,6 +73,25 @@ class OpenAILLM(BaseLLM):
         body = getattr(e, "body", {}) or {}
         return body.get("code") == "insufficient_quota"
 
+    def _record_usage(self, usage: Any) -> None:
+        """Thread-safely append one call's token usage to self.usage_log.
+
+        `usage` is the `CompletionUsage` object OpenAI returns on every response
+        (or None if the SDK didn't return one). Safe no-op if usage is missing.
+        """
+        if usage is None:
+            return
+        details = getattr(usage, "completion_tokens_details", None)
+        record = {
+            "model": self.model_name,
+            "prompt_tokens": getattr(usage, "prompt_tokens", None),
+            "completion_tokens": getattr(usage, "completion_tokens", None),
+            "reasoning_tokens": getattr(details, "reasoning_tokens", 0) if details else 0,
+            "total_tokens": getattr(usage, "total_tokens", None),
+        }
+        with self._usage_lock:
+            self.usage_log.append(record)
+
     def _chat(self, messages: List[Dict[str, str]]) -> str:
         wait = 5
         for attempt in range(6):
@@ -74,6 +101,7 @@ class OpenAILLM(BaseLLM):
                     messages=messages,
                     **self._api_kwargs(),
                 )
+                self._record_usage(getattr(response, "usage", None))
                 return response.choices[0].message.content
             except openai.RateLimitError as e:
                 if self._is_quota_exceeded(e):
@@ -97,6 +125,7 @@ class OpenAILLM(BaseLLM):
                     response_format=schema,
                     **self._api_kwargs(),
                 )
+                self._record_usage(getattr(completion, "usage", None))
                 return completion.choices[0].message.content
             except openai.RateLimitError as e:
                 if self._is_quota_exceeded(e):

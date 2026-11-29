@@ -1,5 +1,0 @@
-0.000: (find_materials) [1800.000]
-1800.001: (cut_jacket) [1200.000]
-1800.001: (make_pillow_case) [900.000]
-3000.002: (sew_together) [2700.000]
-5700.003: (acclimate_pet) [1209600.000]

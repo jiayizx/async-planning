@@ -1,5 +1,0 @@
-0.000: (find_gatherings step1) [3600.000]
-647.000: (have_conversations step3) [3600.000]
-647.000: (introduce_self step4) [3600.000]
-647.000: (find_common_ground step5) [3600.000]
-647.000: (invite_coffee step6) [900.000]

@@ -1,3 +1,0 @@
-0.000: (do_store_cookies) [300.000]
-300.001: (do_add_bread) [86400.000]
-300.001: (do_add_towel) [600.000]

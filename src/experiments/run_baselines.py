@@ -18,6 +18,7 @@ from src.evaluation.accuracy_metrics import (
     parse_gold_seconds,
     parse_prediction_seconds,
 )
+from src.evaluation.planner_schedule import grade_plan
 from src.llms import get_model
 from src.llms.base import BaseLLM
 from src.llms.prompts import (
@@ -26,8 +27,9 @@ from src.llms.prompts import (
     SYSTEM_PROMPT_TEMPLATE,
 )
 from src.experiments.utils import (
-    build_llm_client, 
+    build_llm_client,
     clean_question,
+    summarize_token_usage,
 )
 
 
@@ -69,6 +71,7 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace) -> dic
             "gold_answer": example["answer"],
             "gold_seconds": gold_seconds,
             "user_prompt": user_prompt,
+            "gold_graph": example.get("graph"),
         })
 
         if idx + 1 >= args.max_examples:
@@ -92,6 +95,11 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace) -> dic
                 pred_seconds = None
         else:
             pred_seconds = parse_prediction_seconds(response or "", month_seconds=month_seconds)
+        # The Planner is graded on the plan it emitted, not on the arithmetic it
+        # performed over that plan: the makespan is recomputed here by
+        # critical path, mirroring how Robo Challenge evaluates the Planner.
+        # `correct` retains the legacy LLM-reported makespan for comparison.
+        graded = grade_plan(planner_json, meta["gold_seconds"], meta.get("gold_graph"))
         records.append({
             "question": meta["question"],
             "gold_answer": meta["gold_answer"],
@@ -102,6 +110,7 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace) -> dic
             "user_prompt": meta["user_prompt"],
             "structured_output": bool(args.structured_output),
             "planner_json": planner_json,
+            **graded,
         })
 
     # ── 4. Save ───────────────────────────────────────────────────────
@@ -110,21 +119,41 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace) -> dic
         for record in records:
             f.write(json.dumps(record, indent=2, ensure_ascii=False) + "\n")
 
+    n = len(records)
     correct = sum(1 for r in records if r["correct"])
-    accuracy = correct / len(records) if records else 0.0
+    accuracy = correct / n if n else 0.0
+    script_correct = sum(1 for r in records if r.get("script_correct"))
+    plan_correct = sum(1 for r in records if r.get("plan_correct"))
+    emitted = sum(1 for r in records if r.get("emitted"))
     metrics = {
         "benchmark": args.benchmark_name,
         "model_name": args.model_name,
         "icl_examples": args.icl_examples,
         "cot": args.cot,
         "structured_output": bool(args.structured_output),
+        "max_tokens": args.max_tokens,
+        # Reported metrics: makespan recomputed from the emitted plan, and plan
+        # accuracy, which additionally requires the plan to encode the gold graph.
+        # Deliberately not named `makespan_accuracy`: pre-existing summaries use
+        # that key for the LLM-reported figure, and the two must not be conflated.
+        "script_makespan_accuracy": script_correct / n if n else 0.0,
+        "plan_accuracy": plan_correct / n if n else 0.0,
+        "num_plan_correct": plan_correct,
+        # An emission rate below 1 means the model returned no parseable plan,
+        # which at large graph sizes is usually the output token budget.
+        "emission_rate": emitted / n if n else 0.0,
+        # Legacy: the makespan the LLM stated for itself.
+        "llm_reported_makespan_accuracy": accuracy,
         "accuracy": accuracy,
         "num_correct": correct,
-        "num_data_points": len(records),
+        "num_data_points": n,
+        "token_usage": summarize_token_usage(llm_client),
     }
-    print("Num correct: ", correct)
-    print("Num data points: ", len(records))
-    print("Accuracy: ", accuracy)
+    print("Num data points:      ", n)
+    print("Emission rate:        ", metrics["emission_rate"])
+    print("Makespan accuracy:    ", metrics["script_makespan_accuracy"])
+    print("Plan accuracy:        ", metrics["plan_accuracy"])
+    print("LLM-reported makespan:", accuracy)
     with (save_path / "summary_results.json").open("w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)
 

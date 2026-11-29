@@ -1,3 +1,0 @@
-0.000: (quarantine_plants step1) [1209600.000]
-0.000: (identify_pests step3) [600.000]
-600.001: (fight_bugs step2) [1800.000]

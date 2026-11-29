@@ -1,5 +1,0 @@
-0.000: (prepare_equipment step1) [600.000]
-0.000: (prepare_equipment step5) [600.000]
-0.000: (prepare_equipment step4) [600.000]
-600.001: (drip_acclimate step2) [7200.000]
-7800.002: (place_in_tank step3) [120.000]

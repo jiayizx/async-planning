@@ -251,7 +251,7 @@ def _ir_to_cpsat(ir: AsyncTaskIR) -> tuple[list[ScheduleAction], list[ScheduleDe
     return actions, dependencies
 
 
-def _ir_to_pddl(ir: AsyncTaskIR) -> tuple[str, str]:
+def _ir_to_pddl(ir: AsyncTaskIR, *, include_makespan_metric: bool = True) -> tuple[str, str]:
     action_ids = [a.id for a in ir.actions]
     action_by_id = {a.id: a for a in ir.actions}
     incoming: dict[str, list[str]] = {aid: [] for aid in action_ids}
@@ -294,6 +294,7 @@ def _ir_to_pddl(ir: AsyncTaskIR) -> tuple[str, str]:
             "  (:domain async-task-ir)",
             "  (:init (ready))",
             f"  (:goal (and {goals}))",
+            *(["  (:metric minimize (total-time))"] if include_makespan_metric else []),
             ")",
         ]
     )
@@ -434,6 +435,8 @@ def run(args: argparse.Namespace) -> None:
             plan = None
             domain_pddl = None
             problem_pddl = None
+            raw_solver_output = None
+            reported_solver_metric = None
 
             ir = irs[i]
             if ir is None:
@@ -448,6 +451,9 @@ def run(args: argparse.Namespace) -> None:
             else:
                 domain_pddl, problem_pddl = compiled.get(i, (None, None))
                 sr = pddl_by_idx.get(i)
+                if sr is not None:
+                    raw_solver_output = sr.raw_output
+                    reported_solver_metric = sr.reported_metric
                 if sr is None:
                     error_type = "solver_error"
                     error = "PDDL solver not run"
@@ -484,6 +490,8 @@ def run(args: argparse.Namespace) -> None:
                 "plan": plan,
                 "domain_pddl": domain_pddl,
                 "problem_pddl": problem_pddl,
+                "raw_solver_output": raw_solver_output,
+                "reported_solver_metric": reported_solver_metric,
             }
             result_records.append(rec)
 
@@ -496,6 +504,10 @@ def run(args: argparse.Namespace) -> None:
             "model_name": args.model_name if args.ir_source == "nl" else None,
             "ir_source": args.ir_source,
             "target": target,
+            "pddl_solver": args.pddl_solver if target == "pddl" else None,
+            "timeout_seconds": args.timeout,
+            "solver_retries": args.solver_retries,
+            "pddl_compiler_version": "common-ir-metric-v2" if target == "pddl" else None,
             "accuracy": correct / n if n else 0.0,
             "num_correct": correct,
             "num_data_points": n,

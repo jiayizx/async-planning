@@ -1,3 +1,0 @@
-0.000: (understand_risks step1) [600.000]
-600.001: (use_warmed_honey step2) [1200.000]
-600.001: (apply_egg_white_mask step3) [1200.000]

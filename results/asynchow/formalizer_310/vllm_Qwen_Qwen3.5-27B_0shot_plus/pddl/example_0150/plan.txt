@@ -1,3 +1,0 @@
-0.000: (do_understand_risks) [600.000]
-600.001: (do_warmed_honey) [1200.000]
-600.001: (do_egg_white_mask) [1200.000]

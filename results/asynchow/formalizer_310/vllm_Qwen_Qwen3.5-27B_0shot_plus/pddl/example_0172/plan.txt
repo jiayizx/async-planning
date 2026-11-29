@@ -1,4 +1,0 @@
-0.000: (do_slice_halves) [60.000]
-60.001: (do_slice_wedges) [120.000]
-60.001: (do_remove_seeds) [120.000]
-180.002: (do_peel_wedges) [180.000]

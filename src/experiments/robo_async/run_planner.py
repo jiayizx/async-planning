@@ -36,7 +36,7 @@ from src.experiments.robo_async.tag_filter import (
     summarize_by_tag,
     tag_filter_match,
 )
-from src.envs.robo_async.engine import Task, evaluate_from_text
+from src.envs.robo_async.engine import EVALUATION_VERSION, Task, evaluate_from_text
 from src.envs.robo_async.nl_generator import task_to_nl
 
 
@@ -151,7 +151,8 @@ def _plan_to_text(steps: list[tuple[float, str, list[str], float]]) -> str:
 def run(model_name: str, out_dir: str, task_dir: str,
         max_tasks: int | None, num_workers: int = 8, implicit: bool = False,
         include_tags: set[str] | None = None,
-        exclude_tags: set[str] | None = None):
+        exclude_tags: set[str] | None = None,
+        max_tokens: int = 2048):
 
     out_path = Path(out_dir)
     out_path.mkdir(parents=True, exist_ok=True)
@@ -172,7 +173,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
     llm = build_llm_client(
         model_name=model_name,
         temperature=0.0,
-        max_tokens=2048,
+        max_tokens=max_tokens,
         num_workers=num_workers,
     )
 
@@ -209,6 +210,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
         steps = _parse_plan(plan_text)
 
         r = {
+            "evaluation_version": EVALUATION_VERSION,
             "id":                  task.id,
             "difficulty":          td.get("difficulty"),
             "speedup_ratio":       td.get("speedup_ratio"),
@@ -232,6 +234,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
             r["success"]        = eval_result.success
             r["makespan"]       = eval_result.makespan
             r["makespan_ratio"] = round(eval_result.makespan_ratio, 4)
+            r["evaluated_reward"] = eval_result.selected_reward
             if not eval_result.success:
                 r["error_type"] = "eval_error"
                 r["error"]      = eval_result.error
@@ -254,6 +257,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
     avg_ratio = sum(ratios) / len(ratios) if ratios else 0.0
 
     summary = {
+        "evaluation_version": EVALUATION_VERSION,
         "model":              model_name,
         "n_tasks":            n,
         "n_success":          n_success,
@@ -281,6 +285,10 @@ def main():
     parser.add_argument("--tasks",       default="data/robo_async/tasks")
     parser.add_argument("--max",         type=int, default=None, help="limit number of tasks (for testing)")
     parser.add_argument("--num-workers", type=int, default=8,    help="parallel LLM workers (batch_chat)")
+    # Reasoning models count thinking tokens against this budget, so a Planner
+    # budget below the Formalizer's makes the comparison a budget test rather
+    # than a planning test.  The default preserves the submitted runs.
+    parser.add_argument("--max-tokens",  type=int, default=2048,  help="output token budget")
     parser.add_argument("--implicit",    action="store_true", help="hide dependency hints in NL (implicit mode)")
     parser.add_argument("--include-tags", default="", help="comma-separated challenge tags to include")
     parser.add_argument("--exclude-tags", default="", help="comma-separated challenge tags to exclude")
@@ -308,6 +316,7 @@ def main():
         implicit=args.implicit,
         include_tags=parse_tag_arg(args.include_tags),
         exclude_tags=parse_tag_arg(args.exclude_tags),
+        max_tokens=args.max_tokens,
     )
 
 

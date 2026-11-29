@@ -1,0 +1,13 @@
+{
+  "verified_record_conditions": 2500,
+  "verified_solver_bundles": 2408,
+  "independently_checked_returned_plans": 2243,
+  "source_and_code_hashes_verified": 90,
+  "all_success_labels_agree": true,
+  "success_counts": {
+    "patched/gold": 250,
+    "patched/nl": 816,
+    "unpatched/gold": 215,
+    "unpatched/nl": 711
+  }
+}

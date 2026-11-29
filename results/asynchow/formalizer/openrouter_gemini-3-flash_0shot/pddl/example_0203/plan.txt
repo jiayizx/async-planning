@@ -1,5 +1,0 @@
-0.000: (sand_finish step1) [1200.000]
-0.000: (stir_polyurethane step5) [120.000]
-1200.001: (apply_second_coat step2) [14400.000]
-15600.002: (paint_first_coat step3) [600.000]
-16200.003: (dry_first_coat step4) [14400.000]

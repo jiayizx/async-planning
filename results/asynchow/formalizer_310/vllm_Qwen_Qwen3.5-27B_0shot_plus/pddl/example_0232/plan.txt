@@ -1,4 +1,0 @@
-0.000: (do_look_to_friend) [1800.000]
-0.000: (do_hire_tutor) [10800.000]
-0.000: (do_go_for_extra_help) [3600.000]
-10800.001: (do_practice_more) [7200.000]

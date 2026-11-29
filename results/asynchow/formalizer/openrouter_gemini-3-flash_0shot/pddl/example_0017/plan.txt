@@ -1,5 +1,0 @@
-0.000: (search_gyms step1) [1200.000]
-1200.001: (check_hours step2) [1200.000]
-1200.001: (compare_prices step3) [900.000]
-2400.002: (drive_to_gym step4) [900.000]
-3300.003: (get_membership step5) [1200.000]

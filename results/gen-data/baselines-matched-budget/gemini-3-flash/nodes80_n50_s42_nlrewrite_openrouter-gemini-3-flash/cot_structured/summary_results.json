@@ -1,0 +1,17 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "gemini-3-flash",
+  "icl_examples": 0,
+  "cot": true,
+  "structured_output": true,
+  "max_tokens": 32768,
+  "script_makespan_accuracy": 0.98,
+  "plan_accuracy": 0.84,
+  "num_plan_correct": 42,
+  "emission_rate": 1.0,
+  "llm_reported_makespan_accuracy": 0.02,
+  "accuracy": 0.02,
+  "num_correct": 1,
+  "num_data_points": 50,
+  "token_usage": null
+}

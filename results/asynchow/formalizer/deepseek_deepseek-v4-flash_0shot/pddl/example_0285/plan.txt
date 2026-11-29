@@ -1,3 +1,0 @@
-0.000: (do_quarantine) [1209600.000]
-0.000: (do_identify_pests) [600.000]
-600.001: (do_fight_pests) [1800.000]

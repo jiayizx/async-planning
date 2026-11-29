@@ -6,6 +6,7 @@ Submits domain + problem PDDL and polls for the result.
 from __future__ import annotations
 
 import concurrent.futures
+import math
 import re
 import time
 import json
@@ -17,6 +18,8 @@ from tqdm import tqdm
 
 
 OPTIC_API_URL = "https://solver.planning.domains:5001"
+PARSER_VERSION = "temporal-text-v2"
+_NUMBER = r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?"
 
 @dataclass
 class SolverResult:
@@ -24,6 +27,7 @@ class SolverResult:
     plan: list[tuple[float, str, float]] = field(default_factory=list)  # (start, action, dur)
     raw_output: str = ""
     error: str = ""
+    reported_metric: float | None = None
 
 
 def _is_container_error(error: str) -> bool:
@@ -208,7 +212,7 @@ def _parse_plan(output: str) -> Optional[SolverResult]:
     tfd_final_re = re.compile(r"Solution with original makespan[\s\S]*?found[^\n]*\n")
     tfd_matches = list(tfd_final_re.finditer(output))
 
-    plan_header_re = re.compile(r";\s*Plan found with metric\s+[\d.]+")
+    plan_header_re = re.compile(r";\s*Plan found with metric\s+" + _NUMBER)
     headers = list(plan_header_re.finditer(output))
 
     if tfd_matches:
@@ -229,28 +233,41 @@ def _parse_plan(output: str) -> Optional[SolverResult]:
                 last_section = output[idx:]
                 break
 
-    temporal_re = re.compile(r"(\d+\.?\d*)\s*:\s*\(([^)]+)\)\s*\[(\d+\.?\d*)\]")
+    # Anchor whole plan lines: the former substring match silently read a
+    # legacy printer overflow such as '-2147483.00-647' as 647 seconds.
+    temporal_re = re.compile(r"^\s*(\S+)\s*:\s*\(([^)]+)\)\s*\[([^\]]+)\]\s*(?:;.*)?$")
     plan: list[tuple[float, str, float]] = []
-    for m in temporal_re.finditer(last_section):
+    for line in last_section.splitlines():
+        m = temporal_re.fullmatch(line)
+        if not m:
+            continue
         action_str = m.group(2).strip()
         # OPTIC outputs "(G) [duration]" when the goal is already satisfied in the
         # initial state.  "G" is not a real action — filter it out so the plan is
         # empty and the evaluator checks goal_reached directly.
         if action_str.upper() == "G":
             continue
-        plan.append((float(m.group(1)), action_str, float(m.group(3))))
+        tokens = [m.group(1).strip(), m.group(3).strip()]
+        if any(re.fullmatch(_NUMBER, token) is None for token in tokens):
+            return SolverResult(raw_output=output, error="Malformed temporal plan number")
+        start, duration = map(float, tokens)
+        if not math.isfinite(start) or not math.isfinite(duration) or start < 0 or duration <= 0:
+            return SolverResult(raw_output=output, error="Invalid temporal plan time or duration")
+        plan.append((start, action_str, duration))
 
     if plan:
-        # Determine makespan from reported cost or timestamps
-        cost_match = re.search(r";\s*Cost:\s*([\d.]+)", last_section)
+        # A solver's metric can disagree with serialized timestamps (or can be
+        # a cost other than makespan). Preserve it separately, never as proof
+        # that the emitted schedule has the claimed duration.
+        metric = None
+        cost_match = re.search(r";\s*Cost:\s*(" + _NUMBER + ")", last_section)
         if cost_match:
-            makespan = float(cost_match.group(1))
+            metric = float(cost_match.group(1))
         elif headers:
-            m = re.search(r"([\d.]+)", output[headers[-1].start() + len("; Plan found with metric"):])
-            makespan = float(m.group(1)) if m else max(s + d for s, _, d in plan)
-        else:
-            makespan = max(s + d for s, _, d in plan)
-        return SolverResult(makespan_seconds=makespan, plan=plan, raw_output=output)
+            m = re.search(_NUMBER, output[headers[-1].start() + len("; Plan found with metric"):])
+            metric = float(m.group()) if m else None
+        return SolverResult(makespan_seconds=max(s + d for s, _, d in plan),
+                            plan=plan, raw_output=output, reported_metric=metric)
 
     # ---- Try LAMA/classical format (no timestamps) ----
     # Skip if the output explicitly declares the problem unsolvable (OPTIC error messages

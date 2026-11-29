@@ -1,5 +1,0 @@
-0.000: (boil_water step1) [600.000]
-0.000: (peel_potatoes step5) [300.000]
-300.001: (cut_potatoes step2) [180.000]
-600.001: (place_in_tray step3) [60.000]
-660.002: (serve_and_enjoy step4) [120.000]

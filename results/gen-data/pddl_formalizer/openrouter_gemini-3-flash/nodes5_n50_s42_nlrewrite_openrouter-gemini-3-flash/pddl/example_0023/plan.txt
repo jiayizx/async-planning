@@ -1,5 +1,0 @@
-0.000: (research_orgs step1) [7200.000]
-7200.001: (register_child step2) [900.000]
-8100.002: (collect_items step3) [604800.000]
-8100.002: (design_flyers step4) [10800.000]
-612900.003: (deliver_goods step5) [2700.000]

@@ -1,4 +1,0 @@
-0.000: (do_research) [1209600.000]
-1209600.001: (do_wait_sale) [432000.000]
-647.000: (do_go_website) [300.000]
-647.000: (do_complete_purchase) [180.000]

@@ -1,5 +1,0 @@
-0.000: (combine_juices_and_ginger_ale step3) [300.000]
-0.000: (wash_and_slice_fruit step1) [600.000]
-300.001: (pour_mixture_into_bowl step2) [120.000]
-600.001: (infuse_sliced_fruit step4) [1800.000]
-2400.002: (add_decorative_ice_rings step5) [60.000]

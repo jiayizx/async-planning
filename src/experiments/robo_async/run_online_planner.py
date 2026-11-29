@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import math
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -27,6 +28,7 @@ from src.envs.robo_async.engine import (  # noqa: E402
     apply_end,
     apply_start,
     check_start,
+    check_temporal_constraints,
     parse_optic_plan,
 )
 from src.envs.robo_async.nl_generator import task_to_nl  # noqa: E402
@@ -231,7 +233,14 @@ def _initial_world(task_dict: dict) -> WorldState:
     )
 
 
-def _run_events_until(steps: list[PlanStep], task_dict: dict, horizon: float) -> PartialSimulation:
+def _run_events_until(steps: list[PlanStep], task_dict: dict, horizon: float, *, episode=None) -> PartialSimulation:
+    if episode is not None:
+        from src.evaluation.online_truth import replay_true_episode
+        replay = replay_true_episode(episode, steps, until=horizon)
+        return PartialSimulation(success=replay['feasible'], error=replay.get('error') or '',
+                                 state=replay.get('state'), ongoing_steps=replay.get('ongoing', []),
+                                 started_steps=replay.get('started_steps', []),
+                                 completed_steps=replay.get('completed_steps', []))
     state = _initial_world(task_dict)
     fry_requires_cut = {
         name for name, info in task_dict["items"].items()
@@ -365,9 +374,12 @@ def _remaining_candidate_goals(task_dict: dict, current_state: WorldState) -> li
         effective = _effective_item_state(current_state.item_state.get(item, ""))
         if effective == state:
             continue
+        candidate = copy.deepcopy(candidate)
         if _item_has_committed_progress(task_dict, current_state, item):
-            continue
-        remaining.append(copy.deepcopy(candidate))
+            # Inventory was already charged when this item's processing began;
+            # the remaining chain can still earn its reward.
+            candidate['cost'] = {}
+        remaining.append(candidate)
     return remaining
 
 
@@ -382,7 +394,7 @@ def _remaining_inventory_limits(task_dict: dict, current_state: WorldState) -> d
     return limits
 
 
-def _snapshot_for_replan(task_dict: dict, state: WorldState, now: float) -> dict:
+def _snapshot_for_replan(task_dict: dict, state: WorldState, now: float, completed_steps=None) -> dict:
     items = copy.deepcopy(task_dict["items"])
     for item, item_state in state.item_state.items():
         if item in items:
@@ -408,6 +420,7 @@ def _snapshot_for_replan(task_dict: dict, state: WorldState, now: float) -> dict
     snapshot = {
         "items": items,
         "deliveries": deliveries,
+        "all_deliveries": copy.deepcopy(task_dict.get("deliveries", [])),
         "action_durations": copy.deepcopy(task_dict["action_durations"]),
         "stations": copy.deepcopy(task_dict["stations"]),
         "temporal_constraints": copy.deepcopy(task_dict.get("temporal_constraints", [])),
@@ -430,6 +443,10 @@ def _snapshot_for_replan(task_dict: dict, state: WorldState, now: float) -> dict
         snapshot["committed_candidate_ids"] = committed_candidate_ids
     snapshot["difficulty"] = task_dict.get("difficulty", "")
     snapshot["now"] = now
+    snapshot['completed_steps'] = [s.__dict__ for s in (completed_steps or [])]
+    # Preserve absolute deadlines even when no uncommitted candidate remains.
+    if task_dict.get('deadline') is not None:
+        snapshot['deadline'] = task_dict['deadline']
     return snapshot
 
 
@@ -443,134 +460,29 @@ def _continuation_oracle(
     now: float,
     solver_timeout: float = 30.0,
 ) -> dict:
-    """Optimal continuation from the current online state.
-
-    The returned makespan is absolute episode time: now + optimal suffix length.
-    """
+    """Optimize the true committed prefix; retain unproven solver status."""
+    from src.method.online_schedule import solve_online_spec
+    completed = [PlanStep(**s) for s in snapshot.get('completed_steps', [])]
+    task = _build_task_dict(snapshot, str(snapshot.get('id', 'continuation_oracle')))
     try:
-        from src.method.cpsat_scheduler import ScheduleAction, ScheduleDependency, parse_schedule_spec, solve_schedule
-    except Exception as exc:
-        return {"error": f"oracle import failed: {exc}"}
-
-    task_dict = _build_task_dict(snapshot, str(snapshot.get("id", "continuation_oracle")))
-    committed_reward = int(snapshot.get("committed_reward", 0))
-    if snapshot.get("committed_reward") is not None and not snapshot.get("candidate_goals") and not snapshot.get("deliveries"):
-        return {
-            "continuation_oracle_makespan": float(now),
-            "continuation_oracle_suffix_makespan": 0.0,
-            "continuation_oracle_reward": committed_reward,
-            "continuation_oracle_status": "ALREADY_COMPLETE",
-        }
-    remaining_deadline = None
-    if task_dict.get("deadline") is not None:
-        remaining_deadline = max(0.0, float(task_dict["deadline"]) - float(now))
-
-    def augment(
-        actions,
-        deps,
-    ) -> tuple[list[ScheduleAction], list[ScheduleDependency]]:
-        augmented_actions = list(actions)
-        augmented_deps = list(deps)
-        seen = {action.id for action in augmented_actions}
-        for step in ongoing_steps:
-            item = step.args[-1] if step.args else ""
-            if not item:
-                continue
-            blocker_id = f"ongoing_{step.action}_{item}"
-            if blocker_id in seen:
-                continue
-            robot = step.args[0] if len(step.args) == 2 else None
-            augmented_actions.append(ScheduleAction(
-                id=blocker_id,
-                action=step.action,
-                item=item,
-                duration=_remaining_seconds(step, now),
-                station=ACTION_STATION.get(step.action),
-                eligible_robots=((robot,) if robot else ()),
-                hidden=True,
-                fixed_start=0,
-            ))
-            seen.add(blocker_id)
-            for action in actions:
-                if action.item == item:
-                    augmented_deps.append(ScheduleDependency(before=blocker_id, after=action.id))
-        return augmented_actions, augmented_deps
-
-    try:
-        spec = oracle_schedule_spec(task_dict)
-        if task_dict.get("objective_type") == "maximize_reward_under_deadline":
-            opt = _validate_optimization_spec(spec, task_dict)
-            candidates = opt["candidate_goals"]
-            inventory_limits = opt["inventory_limits"]
-            deadline = remaining_deadline if remaining_deadline is not None else float(opt["deadline"])
-            best = None
-            import itertools
-            for size in range(1, len(candidates) + 1):
-                for subset in itertools.combinations(candidates, size):
-                    subset = list(subset)
-                    if not _resource_feasible(subset, inventory_limits):
-                        continue
-                    required = {candidate["item"]: candidate["state"] for candidate in subset}
-                    schedule_spec = {
-                        "mode": "schedule",
-                        **_schedule_spec_for_goal(task_dict, required, []),
-                    }
-                    actions, deps = parse_schedule_spec(
-                        schedule_spec,
-                        valid_items=set(task_dict["items"].keys()),
-                        station_capacities=task_dict.get("stations", {}),
-                        robots=task_dict.get("robots"),
-                    )
-                    actions, deps = augment(actions, deps)
-                    sr = solve_schedule(
-                        actions,
-                        deps,
-                        station_capacities=task_dict.get("stations", {}),
-                        robots=task_dict.get("robots"),
-                        timeout=solver_timeout,
-                    )
-                    if sr.makespan is None or not sr.optimal or sr.makespan > deadline + 1e-6:
-                        continue
-                    reward = sum(int(candidate["reward"]) for candidate in subset)
-                    selected_ids = tuple(candidate["id"] for candidate in subset)
-                    key = (reward, len(subset), -float(sr.makespan), selected_ids)
-                    if best is None or key > best[0]:
-                        best = (key, reward, sr)
-            if best is None:
-                return {
-                    "continuation_oracle_makespan": float(now),
-                    "continuation_oracle_suffix_makespan": 0.0,
-                    "continuation_oracle_reward": committed_reward,
-                    "continuation_oracle_status": "NO_FEASIBLE_SUBSET",
-                }
-            _, reward, sched = best
-            reward += committed_reward
-        else:
-            actions, deps = parse_schedule_spec(
-                spec,
-                valid_items=set(task_dict["items"]),
-                station_capacities=task_dict.get("stations", {}),
-                robots=task_dict.get("robots"),
-            )
-            actions, deps = augment(actions, deps)
-            sched = solve_schedule(
-                actions,
-                deps,
-                station_capacities=task_dict.get("stations", {}),
-                robots=task_dict.get("robots"),
-                timeout=solver_timeout,
-            )
-            reward = None
-        if sched is None or sched.makespan is None or not sched.plan:
-            return {"error": getattr(sched, "error", "oracle solve failed")}
-        return {
-            "continuation_oracle_makespan": round(float(now) + float(sched.makespan), 4),
-            "continuation_oracle_suffix_makespan": round(float(sched.makespan), 4),
-            "continuation_oracle_reward": reward,
-            "continuation_oracle_status": getattr(sched, "status", None),
-        }
-    except Exception as exc:
-        return {"error": str(exc)}
+        normalized, sched = solve_online_spec(
+            oracle_schedule_spec(task), task, snapshot, completed, ongoing_steps, now,
+            timeout=solver_timeout, canonical=True)
+        if sched.makespan is None:
+            return {'continuation_oracle_status': sched.status, 'error': sched.error}
+        finish = max((s.t_end for s in [*completed, *ongoing_steps]), default=0)
+        if sched.makespan > 0:
+            finish = max(finish, now + sched.makespan)
+        reward = None
+        if snapshot.get('committed_reward') is not None or task.get('candidate_goals'):
+            reward = int(snapshot.get('committed_reward', 0)) + int(normalized.get('selected_reward', 0))
+        return {'continuation_oracle_status': sched.status,
+                'continuation_oracle_makespan': round(finish, 6),
+                'continuation_oracle_suffix_makespan': sched.makespan,
+                'continuation_oracle_reward': reward,
+                'error': sched.error or None}
+    except (ValueError, KeyError, TypeError) as exc:
+        return {'continuation_oracle_status': 'ERROR', 'error': str(exc)}
 
 
 def _apply_event(task_dict: dict, event: dict) -> dict:
@@ -814,7 +726,24 @@ def _evaluate_optimization(
     return True, "", selected_reward
 
 
-def evaluate_episode_plan(steps: list[PlanStep], task_dict: dict, oracle: dict | None = None) -> EpisodeEval:
+def evaluate_episode_plan(steps: list[PlanStep], task_dict: dict, oracle: dict | None = None, *, episode=None) -> EpisodeEval:
+    if episode is not None:
+        from src.evaluation.online_truth import replay_true_episode
+        replay = replay_true_episode(episode, steps)
+        if not replay['feasible']:
+            return EpisodeEval(False, replay['error'], replay['makespan'])
+        task_dict = copy.deepcopy(episode['initial_task'])
+        for event in episode.get('events', []):
+            task_dict = _apply_event(task_dict, event)
+    for step in steps:
+        expected = task_dict.get('action_durations', {}).get(step.action)
+        if (not math.isfinite(step.t_start) or not math.isfinite(step.duration)
+                or step.t_start < 0 or step.duration <= 0 or expected is None
+                or abs(step.duration - float(expected)) > 1e-6):
+            return EpisodeEval(False, 'invalid action duration or start time', None)
+    temporal_ok, temporal_error = check_temporal_constraints(steps, task_dict.get('temporal_constraints', []))
+    if not temporal_ok:
+        return EpisodeEval(False, temporal_error, max((s.t_end for s in steps), default=0))
     state = _initial_world(task_dict)
     fry_requires_cut = {
         name for name, info in task_dict["items"].items()
@@ -871,6 +800,9 @@ def evaluate_episode_plan(steps: list[PlanStep], task_dict: dict, oracle: dict |
         ok, err, selected_reward = _evaluate_optimization(state, task_dict, makespan)
         if not ok:
             return EpisodeEval(False, err, makespan)
+        if oracle and oracle.get('continuation_oracle_status') not in {None, 'OPTIMAL', 'ALREADY_COMPLETE'}:
+            return EpisodeEval(False, 'continuation reward optimality is unproven', makespan,
+                               selected_reward=selected_reward)
         oracle_reward = None
         if oracle:
             oracle_reward = oracle.get("continuation_oracle_reward", oracle.get("optimal_reward"))
@@ -917,6 +849,7 @@ def run(
     implicit: bool = False,
     include_tags: set[str] | None = None,
     exclude_tags: set[str] | None = None,
+    max_tokens: int = 3072,
 ):
     from src.experiments.utils import build_llm_client
 
@@ -939,7 +872,7 @@ def run(
     llm = build_llm_client(
         model_name=model_name,
         temperature=0.0,
-        max_tokens=3072,
+        max_tokens=max_tokens,
         num_workers=num_workers,
     )
 
@@ -1018,7 +951,7 @@ def run(
 
             if stage_idx < len(event_times):
                 horizon = event_times[stage_idx]
-                partial = _run_events_until(combined_steps, working, horizon)
+                partial = _run_events_until(combined_steps, working, horizon, episode=episode)
                 if not partial.success:
                     error_type = "eval_error"
                     error = partial.error
@@ -1030,7 +963,7 @@ def run(
                 current_ongoing_steps = partial.ongoing_steps
                 working = _apply_event(working, episode["events"][stage_idx])
                 working["difficulty"] = episode.get("difficulty", "")
-                oracle_snapshot = _snapshot_for_replan(working, current_state, horizon)
+                oracle_snapshot = _snapshot_for_replan(working, current_state, horizon, current_completed_steps)
                 oracle_snapshot["difficulty"] = episode.get("difficulty", "")
                 continuation_oracle = _continuation_oracle(
                     oracle_snapshot,
@@ -1042,7 +975,7 @@ def run(
                 committed_steps = combined_steps
                 final_task = copy.deepcopy(working)
                 eval_oracle = {**episode.get("oracle", {}), **continuation_oracle}
-                evaluation = evaluate_episode_plan(committed_steps, final_task, eval_oracle)
+                evaluation = evaluate_episode_plan(committed_steps, final_task, eval_oracle, episode=episode)
                 success = evaluation.success
                 error = evaluation.error
                 if not success:
@@ -1055,7 +988,7 @@ def run(
         final_plan_text = _render_plan_text(final_steps)
         final_task = copy.deepcopy(working)
         eval_oracle = {**episode.get("oracle", {}), **continuation_oracle}
-        evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle)
+        evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle, episode=episode)
         success = evaluation.success if error_type != "parse_error" else False
         if error_type is None and not evaluation.success:
             error_type = "eval_error"
@@ -1065,6 +998,7 @@ def run(
 
         result = {
             "id": episode["id"],
+            "evaluation_version": "online-truth-v3",
             "online_mode": "strict",
             "difficulty": episode.get("difficulty"),
             "source_split": episode.get("source_split"),
@@ -1095,6 +1029,7 @@ def run(
     ratios = [r["makespan_ratio"] for r in results if r["success"] and r.get("makespan_ratio") is not None]
     summary = {
         "model": model_name,
+        "evaluation_version": "online-truth-v3",
         "online_mode": "strict",
         "n_tasks": len(results),
         "n_success": n_success,
@@ -1121,6 +1056,10 @@ def main():
     parser.add_argument("--tasks", default="data/robo_async_online/episodes")
     parser.add_argument("--max", type=int, default=None, help="limit number of tasks")
     parser.add_argument("--num-workers", type=int, default=4, help="parallel LLM workers")
+    # Reasoning models count thinking tokens against this budget, so a Planner
+    # budget below the Formalizer's makes the comparison a budget test rather
+    # than a planning test.  The default preserves the submitted runs.
+    parser.add_argument("--max-tokens", type=int, default=3072, help="output token budget")
     parser.add_argument("--implicit", action="store_true", help="hide dependency hints in NL")
     parser.add_argument("--include-tags", default="", help="comma-separated online tags to include")
     parser.add_argument("--exclude-tags", default="", help="comma-separated online tags to exclude")
@@ -1148,6 +1087,7 @@ def main():
         implicit=args.implicit,
         include_tags=parse_tag_arg(args.include_tags),
         exclude_tags=parse_tag_arg(args.exclude_tags),
+        max_tokens=args.max_tokens,
     )
 
 

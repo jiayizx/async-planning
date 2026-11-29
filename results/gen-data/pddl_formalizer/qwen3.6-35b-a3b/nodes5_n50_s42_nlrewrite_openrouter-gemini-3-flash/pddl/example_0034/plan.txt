@@ -1,5 +1,0 @@
-0.000: (step4_action step1) [3600.000]
-3600.001: (step1_action step2) [1800.000]
-5400.002: (step2_action step3) [900.000]
-6300.003: (step5_action step4) [2700.000]
-9000.004: (step3_action step5) [300.000]

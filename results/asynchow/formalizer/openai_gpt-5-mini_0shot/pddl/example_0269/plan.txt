@@ -1,3 +1,0 @@
-0.000: (do_step2_make_pattern) [5.000]
-0.000: (do_step1_melt_chocolate) [2.000]
-5.001: (do_step3_drizzle_chocolate) [1.000]

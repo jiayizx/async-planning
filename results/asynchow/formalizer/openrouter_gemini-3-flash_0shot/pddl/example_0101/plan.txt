@@ -1,7 +1,0 @@
-0.000: (put_on_shirt step1) [10.000]
-10.001: (put_on_pants step2) [15.000]
-25.002: (put_on_left_sock step3) [10.000]
-25.002: (put_on_right_sock step4) [10.000]
-35.003: (put_on_left_shoe step5) [25.000]
-35.003: (put_on_right_shoe step6) [25.000]
-60.004: (get_keys step7) [10.000]

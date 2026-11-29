@@ -1,3 +1,0 @@
-0.000: (hold_r_button) [5.000]
-0.000: (hold_l_button) [5.000]
-5.001: (take_picture) [25.000]

@@ -1,0 +1,23 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "openai/gpt-5-mini",
+  "icl_examples": 0,
+  "cot": true,
+  "structured_output": true,
+  "max_tokens": 32768,
+  "script_makespan_accuracy": 0.5,
+  "plan_accuracy": 0.04,
+  "num_plan_correct": 2,
+  "emission_rate": 1.0,
+  "llm_reported_makespan_accuracy": 0.04,
+  "accuracy": 0.04,
+  "num_correct": 2,
+  "num_data_points": 50,
+  "token_usage": {
+    "num_calls": 50,
+    "total_prompt_tokens": 220428,
+    "total_completion_tokens": 360412,
+    "total_reasoning_tokens": 100928,
+    "total_tokens": 580840
+  }
+}

@@ -1,0 +1,20 @@
+--- a/src/optic/FFEvent.cpp
++++ b/src/optic/FFEvent.cpp
+@@ -24,6 +24,8 @@
+  * along with OPTIC.  If not, see <http://www.gnu.org/licenses/>.
+  *
+  ************************************************************************/
++
++#include <cstdint>
+ 
+ #include "FFEvent.h"
+ #include "RPGBuilder.h"
+@@ -192,7 +194,7 @@
+ 
+         d *= 1000;
+ 
+-        int asInt = d;
++        std::int64_t asInt = static_cast<std::int64_t>(d);
+ 
+         d -= asInt;
+         if (d >= 0.5)

@@ -1,5 +1,0 @@
-0.000: (research_health_needs step1) [7200.000]
-0.000: (contact_specialist_veterinarian step5) [900.000]
-900.001: (attend_wellness_consultation step3) [259200.000]
-7200.001: (purchase_nutrition_and_grooming_tools step2) [2700.000]
-260100.002: (conduct_grooming_and_spinal_check step4) [1800.000]

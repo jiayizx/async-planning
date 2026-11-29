@@ -1,6 +1,0 @@
-0.000: (do_step1_choose step1) [300.000]
-0.000: (do_step2_measure step6) [120.000]
-300.001: (do_step3_cut step2) [180.000]
-480.002: (do_step4_align step3) [300.000]
-780.003: (do_step5_trim step4) [600.000]
-1380.004: (do_step6_decorate step5) [900.000]

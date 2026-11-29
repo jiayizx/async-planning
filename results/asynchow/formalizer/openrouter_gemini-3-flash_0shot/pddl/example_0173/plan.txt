@@ -1,2 +1,0 @@
-0.000: (practice_interviewing step1) [1814400.000]
-0.000: (update_resume step3) [86400.000]

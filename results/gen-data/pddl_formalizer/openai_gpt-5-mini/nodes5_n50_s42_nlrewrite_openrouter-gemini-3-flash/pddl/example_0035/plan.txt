@@ -1,5 +1,0 @@
-0.000: (do_locate_wallet_and_keys) [180.000]
-0.000: (do_check_balance) [120.000]
-180.001: (do_walk_to_post_office) [900.000]
-1080.002: (do_purchase_book_of_stamps) [240.000]
-1320.003: (do_affix_stamps) [300.000]

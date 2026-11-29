@@ -1,4 +1,0 @@
-0.000: (find_properties) [1209600.000]
-0.000: (consider_agent) [1209600.000]
-1209600.001: (check_parking) [172800.000]
-1209600.001: (speak_to_manager) [3600.000]

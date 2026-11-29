@@ -1,5 +1,0 @@
-0.000: (find_gatherings) [3600.000]
-647.000: (converse) [3600.000]
-647.000: (introduce) [3600.000]
-647.000: (find_common) [3600.000]
-647.000: (invite_coffee) [900.000]

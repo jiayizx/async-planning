@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "solver_input_output_bundles_checked": 6586,
+  "static_scoring_records_checked": 6880,
+  "online_stages_checked": 714,
+  "archived_manuscript_baselines_reproduced": [
+    "xxl_main",
+    "strong",
+    "direct_zero_retry",
+    "fewshot",
+    "asynchow",
+    "robotouille",
+    "robo_offline"
+  ],
+  "asynchow_separate_metrics_verified": {
+    "manuscript_reported_scalar": 1015,
+    "archived_schedule_makespan": 929,
+    "overflow_discrepancies": 86
+  },
+  "model_api_calls": 0,
+  "additional_solver_calls": 0,
+  "input_artifacts_sha256": {
+    "manifest.json": "d0631a282c65fe8ffd492f9d5aa60eab4e1c08f93dc5b44802170cacfc895a5c",
+    "summary.json": "6389ea1e99518a690cc88e7519e64616aad37a1f29606f7edf7a280c51c03075",
+    "scoring.json": "001330fe79e6160ba8eba46c11b003c50f20be59ae6371fac35c2ddad9252a4b"
+  },
+  "verifier_sha256": "dc79fda61f808fa071a61c12305dff39e7c50bc8f7bc1fe1fa3f4039e0976f60"
+}

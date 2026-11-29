@@ -155,6 +155,14 @@ Here is an asynchronous planning problem.
 {question}
 """
 
+# Appended to PDDL_USER_TEMPLATE (default; disable with --no-state-step-ids), so the
+# PDDL2.1 Formalizer receives the same step count and ids as the CP-SAT prompt.
+PDDL_STEP_IDS_TEMPLATE = """\
+The problem contains exactly {n_steps} numbered steps. The corresponding step ids are:
+{step_ids}
+Generate exactly one durative action for each listed step, and give the one-to-one mapping from these step ids to PDDL action names in step_actions, ordered by step number.
+"""
+
 
 SYNTAX_RETRY_TEMPLATE = """\
 The PDDL you generated caused the following error from the OPTIC planner:

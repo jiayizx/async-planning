@@ -1,3 +1,0 @@
-0.000: (purchase_memory_stick step1) [300.000]
-0.000: (identify_firmware step3) [120.000]
-300.001: (format_memory_stick step2) [600.000]

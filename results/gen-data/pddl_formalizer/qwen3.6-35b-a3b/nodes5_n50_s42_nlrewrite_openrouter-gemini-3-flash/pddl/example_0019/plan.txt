@@ -1,5 +1,0 @@
-0.000: (clear_space step1) [1800.000]
-0.000: (clear_space step5) [1800.000]
-1800.001: (research_seeds step2) [259200.000]
-261000.002: (sow_seeds step3) [1209600.000]
-1470600.003: (transplant step4) [2700.000]

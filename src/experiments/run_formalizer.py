@@ -39,7 +39,8 @@ from src.evaluation.accuracy_metrics import (
     parse_gold_seconds,
 )
 from src.evaluation.plan_validity import check_plan_validity
-from src.experiments.utils import build_llm_client, clean_question
+from src.experiments.run_cpsat_formalizer import _infer_n_steps
+from src.experiments.utils import build_llm_client, clean_question, summarize_token_usage
 from src.gen_data.utils import parse_node_durations
 from src.llms.base import BaseLLM
 from src.llms.prompts import (
@@ -70,6 +71,7 @@ SOLVER_TIMEOUT = 10  # 10 seconds
 def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
     # ── 1. Collect questions & gold labels ────────────────────────────
     questions: list[str] = []
+    step_counts: list[int | None] = []
     gold_data: list[dict] = []
 
     for idx, example in enumerate(tqdm(eval_dataset, desc="Collecting questions")):
@@ -80,6 +82,8 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
         gold_seconds = parse_gold_seconds(example["answer"])
 
         questions.append(question)
+        # Same step count the CP-SAT prompt states (only used with --state-step-ids)
+        step_counts.append(_infer_n_steps(example, question) if args.state_step_ids else None)
         gold_data.append({
             "idx": idx,
             "question": example["question"],
@@ -117,7 +121,8 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
     #   [system, user₀, asst₁, user_err₁, asst₂, user_err₂, …]
     # On retry we just append; the LLM sees all prior attempts.
     histories: list[list[dict]] = [
-        build_pddl_messages(q, num_shots=args.num_shots, dep_analysis=dep_analyses[i], effect_goal=args.effect_goal)
+        build_pddl_messages(q, num_shots=args.num_shots, dep_analysis=dep_analyses[i],
+                            effect_goal=args.effect_goal, n_steps=step_counts[i])
         for i, q in enumerate(questions)
     ]
     # Number of messages in the initial (pre-retry) history — used by
@@ -269,10 +274,18 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
                     if "durations" not in g:
                         g["durations"] = parse_node_durations(gold["question"], g)
                     if g.get("durations"):
-                        plan_valid, plan_validity_error = check_plan_validity(
-                            sr.plan, g,
-                            step_actions=step_actions_list[i],
-                        )
+                        from src.evaluation.pddl_structure import recover_step_actions
+                        mapping, mapping_status = recover_step_actions({
+                            "domain_pddl": domains[i], "problem_pddl": problems[i],
+                            "llm_response": raw_responses[i], "chat_history": histories[i],
+                            "step_actions": step_actions_list[i],
+                        }, len(g["durations"]))
+                        if mapping is None:
+                            plan_validity_error = "unscorable: " + mapping_status
+                        else:
+                            plan_valid, plan_validity_error = check_plan_validity(
+                                sr.plan, g, step_actions=mapping,
+                            )
                 rec = {
                     "question": gold["question"],
                     "gold_answer": gold["gold_answer"],
@@ -290,13 +303,15 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
                 }
 
             rec["chat_history"] = histories[i]
+            rec["step_actions"] = step_actions_list[i]
+            rec["evaluation_version"] = "schedule-v2"
             records.append(rec)
             _save_example(pddl_dir, i, rec)
             jsonl_f.write(json.dumps(rec, indent=2, ensure_ascii=False) + "\n")
             jsonl_f.flush()
 
     # ── 5. Save summary ───────────────────────────────────────────────
-    _save_summary(records, args)
+    _save_summary(records, args, llm_client)
     return records
 
 
@@ -339,7 +354,7 @@ def _save_example(pddl_dir: Path, idx: int, rec: dict) -> None:
             json.dump(rec["chat_history"], f, indent=2, ensure_ascii=False)
 
 
-def _save_summary(records: list[dict], args: argparse.Namespace) -> None:
+def _save_summary(records: list[dict], args: argparse.Namespace, llm_client=None) -> None:
     """Save the final summary metrics (called once at the end)."""
     save_path = Path(args.save_path)
 
@@ -375,12 +390,18 @@ def _save_summary(records: list[dict], args: argparse.Namespace) -> None:
         "num_syntax_errors": syntax_errors,
         "num_semantic_errors": semantic_errors,
         "num_data_points": len(records),
+        "evaluation_version": "schedule-v2",
+        "num_unscorable_mappings": sum(str(r.get("plan_validity_error", "")).startswith("unscorable:") for r in records),
+        "max_tokens": getattr(args, "max_tokens", None),
+        "state_step_ids": getattr(args, "state_step_ids", False),
+        "temperature": getattr(args, "temperature", None),
         # Plan validity (null when graph unavailable, e.g. asynchow)
         "plan_valid_rate": plan_valid_rate,
         "num_plan_valid": plan_valid_count if has_validity else None,
         "num_correct_and_valid": correct_and_valid if has_validity else None,
         "num_correct_but_invalid": correct_but_invalid if has_validity else None,
         "num_incorrect_but_valid": incorrect_but_valid if has_validity else None,
+        "token_usage": summarize_token_usage(llm_client) if llm_client is not None else None,
     }
     with (save_path / "summary_results.json").open("w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)
@@ -442,6 +463,14 @@ def parse_args() -> argparse.Namespace:
         default=False,
         dest="effect_goal",
         help="Formalizer+: strengthen Rule 9 so ALL at-end effect predicates (not just _done) are required in :goal.",
+    )
+    parser.add_argument(
+        "--state-step-ids",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        dest="state_step_ids",
+        help="State the step count and step ids in the user prompt, matching the CP-SAT Formalizer prompt "
+             "(default). Use --no-state-step-ids for the earlier prompt that produced the released outputs.",
     )
 
     return parser.parse_args()

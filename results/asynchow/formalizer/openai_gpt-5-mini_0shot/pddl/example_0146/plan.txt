@@ -1,3 +1,0 @@
-0.000: (do_pick_top) [3.000]
-0.000: (do_wear_crop_top) [5.000]
-3.001: (do_tuck_shirt) [2.000]

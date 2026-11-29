@@ -139,172 +139,10 @@ def _step_id(step) -> str:
     return f"{step.action}_{item}" if item else step.action
 
 
-def _repair_state_dependencies(
-    spec: dict,
-    completed_steps: list,
-    ongoing_steps: list,
-    now: float,
-) -> tuple[dict, list[dict]]:
-    """Remove stale deps from JSON and carry state-aware deps to add after parse.
-
-    A replan suffix may no longer contain the predecessor of a temporal
-    dependency because that action has already completed or is currently
-    running. We cannot leave that dependency in JSON because parse_schedule_spec
-    rejects unknown endpoints. Instead, we later attach the successor to either
-    the ongoing blocker or a short hidden wait interval.
-    """
-    action_ids = {
-        str(action.get("id", "")).strip()
-        for action in spec.get("actions", [])
-        if isinstance(action, dict)
-    }
-    completed_finish = {_step_id(step): float(step.t_end) for step in completed_steps}
-    ongoing_ids = {_step_id(step): f"ongoing_{step.action}_{step.args[-1]}" for step in ongoing_steps if step.args}
-
-    repaired = copy.deepcopy(spec)
-    repaired_deps = []
-    carried = []
-    for raw in spec.get("dependencies", []):
-        if isinstance(raw, dict):
-            before = str(raw.get("predecessor", raw.get("before", ""))).strip()
-            after = str(raw.get("successor", raw.get("after", ""))).strip()
-            lag = int(round(float(raw.get("min_lag", raw.get("lag", 0)) or 0)))
-        elif isinstance(raw, (list, tuple)) and len(raw) == 2:
-            before = str(raw[0]).strip()
-            after = str(raw[1]).strip()
-            lag = 0
-        else:
-            repaired_deps.append(raw)
-            continue
-
-        if after not in action_ids:
-            continue
-        if before in action_ids:
-            repaired_deps.append(raw)
-            continue
-        if before in ongoing_ids:
-            carried.append({
-                "kind": "ongoing",
-                "before": ongoing_ids[before],
-                "after": after,
-                "min_lag": lag,
-            })
-            continue
-        if before in completed_finish:
-            remaining_lag = max(0, int(round(completed_finish[before] + lag - float(now))))
-            if remaining_lag > 0:
-                carried.append({
-                    "kind": "completed_wait",
-                    "source": before,
-                    "after": after,
-                    "duration": remaining_lag,
-                })
-            continue
-
-        # If the predecessor is neither in the suffix nor in the known execution
-        # state, the best local repair is to drop the stale edge.
-
-    repaired["dependencies"] = repaired_deps
-    return repaired, carried
-
-
-def _add_carried_state_dependencies(
-    actions: list[ScheduleAction],
-    dependencies: list[ScheduleDependency],
-    carried: list[dict],
-) -> tuple[list[ScheduleAction], list[ScheduleDependency]]:
-    if not carried:
-        return actions, dependencies
-
-    action_by_id = {action.id: action for action in actions}
-    action_ids = set(action_by_id)
-    extra_actions = list(actions)
-    extra_deps = list(dependencies)
-    for item in carried:
-        after = item["after"]
-        if after not in action_ids:
-            continue
-        if item["kind"] == "ongoing":
-            before = item["before"]
-            if before in action_ids:
-                extra_deps.append(ScheduleDependency(
-                    before=before,
-                    after=after,
-                    min_lag=int(item.get("min_lag", 0) or 0),
-                ))
-            continue
-
-        wait_id = f"wait_{item['source']}_to_{after}"
-        if wait_id not in action_ids:
-            extra_actions.append(ScheduleAction(
-                id=wait_id,
-                action="task",
-                item=action_by_id[after].item,
-                duration=max(1, int(item["duration"])),
-                hidden=True,
-                fixed_start=0,
-            ))
-            action_ids.add(wait_id)
-        extra_deps.append(ScheduleDependency(before=wait_id, after=after))
-
-    return extra_actions, extra_deps
-
-
-def _solve_stage_spec(
-    spec: dict,
-    stage_task: dict,
-    snapshot: dict,
-    ongoing_steps: list,
-    completed_steps: list,
-    now: float,
-    *,
-    solver_timeout: float,
-):
-    if _is_optimization_spec(spec, stage_task):
-        return _solve_online_optimization_spec(
-            spec,
-            stage_task,
-            ongoing_steps,
-            now,
-            solver_timeout=solver_timeout,
-        )
-
-    repaired_spec, carried_deps = _repair_state_dependencies(
-        spec,
-        completed_steps,
-        ongoing_steps,
-        now,
-    )
-    actions, deps = parse_schedule_spec(
-        repaired_spec,
-        valid_items=set(stage_task["items"].keys()),
-        station_capacities=stage_task.get("stations", {}),
-        robots=stage_task.get("robots"),
-    )
-    actions, deps = _augment_with_ongoing_constraints(actions, deps, ongoing_steps, now)
-    actions, deps = _add_carried_state_dependencies(actions, deps, carried_deps)
-    deadline_objectives = _build_deadline_objectives(snapshot, actions, now)
-    sched = solve_schedule(
-        actions,
-        deps,
-        station_capacities=stage_task.get("stations", {}),
-        robots=stage_task.get("robots"),
-        timeout=solver_timeout,
-        deadline_objectives=deadline_objectives,
-    )
-    normalized_spec = {
-        "actions": [a.__dict__ for a in actions],
-        "dependencies": [
-            {
-                "before": dep.before,
-                "after": dep.after,
-                **({"min_lag": dep.min_lag} if dep.min_lag else {}),
-            }
-            for dep in deps
-        ],
-        "deadline_objectives": deadline_objectives,
-    }
-    return normalized_spec, sched
+def _solve_stage_spec(spec, stage_task, snapshot, ongoing_steps, completed_steps, now, *, solver_timeout):
+    from src.method.online_schedule import solve_online_spec
+    return solve_online_spec(spec, stage_task, snapshot, completed_steps, ongoing_steps, now,
+                             timeout=solver_timeout, canonical=now > 0)
 
 
 def _initial_llm_spec(llm, nl: str, item_names: list[str], attempts: int) -> tuple[dict | None, str | None]:
@@ -359,6 +197,7 @@ def _run_episode(
             working,
             current_state,
             now,
+            current_completed_steps,
         )
         snapshot["difficulty"] = difficulty
         stage_task, nl = _stage_nl(
@@ -398,7 +237,7 @@ def _run_episode(
             break
 
         try:
-                normalized_spec, sched = _solve_stage_spec(
+            normalized_spec, sched = _solve_stage_spec(
                 spec,
                 stage_task,
                 snapshot,
@@ -439,7 +278,7 @@ def _run_episode(
 
         rel_plan_text = sched.to_plan_text()
         rel_steps = parse_optic_plan(rel_plan_text)
-        if not rel_steps:
+        if not rel_steps and not sched.optimal:
             error_type = "parse_error"
             error = f"stage {stage_idx}: solver returned no parseable suffix plan"
             stage_records.append({
@@ -475,7 +314,7 @@ def _run_episode(
 
         if stage_idx < len(event_times):
             horizon = event_times[stage_idx]
-            partial = _run_events_until(combined_steps, working, horizon)
+            partial = _run_events_until(combined_steps, working, horizon, episode=episode)
             if not partial.success:
                 error_type = "eval_error"
                 error = partial.error
@@ -512,7 +351,7 @@ def _run_episode(
 
             working = _apply_event(working, {"delta": delta})
             working["difficulty"] = difficulty
-            oracle_snapshot = _snapshot_for_replan(working, current_state, horizon)
+            oracle_snapshot = _snapshot_for_replan(working, current_state, horizon, current_completed_steps)
             oracle_snapshot["difficulty"] = difficulty
             continuation_oracle = _continuation_oracle(
                 oracle_snapshot,
@@ -529,7 +368,7 @@ def _run_episode(
     final_plan_text = _render_plan_text(final_steps)
     final_task = copy.deepcopy(working)
     eval_oracle = {**episode.get("oracle", {}), **continuation_oracle}
-    evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle)
+    evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle, episode=episode)
     success = evaluation.success and error_type not in {"llm_error", "spec_error", "solver_error", "parse_error"}
     if error_type is None and not evaluation.success:
         error_type = "eval_error"
@@ -539,6 +378,7 @@ def _run_episode(
 
     return {
         "id": episode["id"],
+        "evaluation_version": "online-truth-v3",
         "online_mode": "state_aware_repair",
         "difficulty": episode.get("difficulty"),
         "source_split": episode.get("source_split"),
@@ -626,6 +466,7 @@ def run(
             except Exception as exc:
                 result = {
                     "id": episode["id"],
+                    "evaluation_version": "online-truth-v3",
                     "online_mode": "state_aware_repair",
                     "difficulty": episode.get("difficulty"),
                     "source_split": episode.get("source_split"),
@@ -661,6 +502,7 @@ def run(
     summary = {
         "model": model_name,
         "backend": "state-aware-cp-sat-repair",
+        "evaluation_version": "online-truth-v3",
         "online_mode": "state_aware_repair",
         "n_tasks": len(results),
         "n_success": n_success,

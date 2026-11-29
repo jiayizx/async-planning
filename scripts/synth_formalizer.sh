@@ -38,22 +38,23 @@ cd "$ROOT_DIR"
 
 # ── Defaults ──────────────────────────────────────────────────────────────────
 # DATA_DIR="data/async_planning_ds"
-# DATA_DIR="data/async_planning/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash.json"
+# DATA_DIR="data/async_planning/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash.json"
 # MODEL="openai/gpt-4.1"
 DATA_DIR="data/async_planning/"
-MODEL="deepseek/deepseek-v4-flash"
+MODEL="openai/gpt-5.6-sol"
 SAVE_DIR="results/gen-data/formalizer-rerun"
 MAX_EXAMPLES=400
 NUM_SHOTS=0
 LLM_RETRIES=3
-HISTORY_MODE="cumulative" # cumulative | single-turn
+HISTORY_MODE="single-turn" # cumulative | single-turn
 BATCH=16 # how many pddl problem are sent to the solver to solve at once
 NUM_WORKERS=8 # how many concurrent LLM API calls are made at once
 TEMPERATURE=0.0
-MAX_TOKENS=8192
-# MAX_TOKENS=65536
+# MAX_TOKENS=8192
+MAX_TOKENS=32768
 TWO_PHASE=0      # 1 = enable two-phase (dep analysis → PDDL); 0 = one-phase
 EFFECT_GOAL=0    # 1 = Formalizer+ (all at-end effects in :goal); 0 = Formalizer
+STATE_STEP_IDS=1 # 1 = state step count and ids in the prompt, as the CP-SAT prompt does; 0 = earlier prompt
 # PATTERN="*_nlrewrite_*.json"
 PATTERN="*nlrewrite_openrouter*.json"
 
@@ -73,6 +74,7 @@ while [[ $# -gt 0 ]]; do
         --max-tokens)     MAX_TOKENS="$2";     shift 2 ;;
         --two-phase)      TWO_PHASE="$2";      shift 2 ;;
         --effect-goal)    EFFECT_GOAL="$2";   shift 2 ;;
+        --state-step-ids) STATE_STEP_IDS="$2"; shift 2 ;;
         --pattern)        PATTERN="$2";        shift 2 ;;
         *) echo "Unknown argument: $1" >&2; exit 1 ;;
     esac
@@ -90,6 +92,7 @@ fi
 SAFE_MODEL="${MODEL//\//_}"
 SAFE_MODEL="${SAFE_MODEL//:/_}"
 VARIANT_DIR=$([[ "$EFFECT_GOAL" == "1" ]] && echo "formalizer_plus" || echo "formalizer")
+[[ "$STATE_STEP_IDS" == "0" ]] && VARIANT_DIR="${VARIANT_DIR}_earlier_prompt"
 
 echo "============================================================"
 echo " Formalizer on gen-data"
@@ -110,9 +113,11 @@ echo ""
 # ── Run each file ─────────────────────────────────────────────────────────────
 FAILED=()
 
+SHOTS_TAG=$([[ "$NUM_SHOTS" -gt 0 ]] && echo "_${NUM_SHOTS}shot" || echo "")
+
 for DATA_PATH in "${FILES[@]}"; do
     STEM="$(basename "$DATA_PATH" .json)"
-    SAVE_PATH="${SAVE_DIR}/${VARIANT_DIR}/${SAFE_MODEL}/${STEM}"
+    SAVE_PATH="${SAVE_DIR}/${VARIANT_DIR}/${SAFE_MODEL}/${STEM}${SHOTS_TAG}"
 
     echo "────────────────────────────────────────────────────────────"
     echo " File   : $DATA_PATH"
@@ -135,7 +140,8 @@ for DATA_PATH in "${FILES[@]}"; do
         --llm-retries     "$LLM_RETRIES" \
         --history-mode    "$HISTORY_MODE" \
         $([[ "$TWO_PHASE" == "1" ]] && echo "--two-phase") \
-        $([[ "$EFFECT_GOAL" == "1" ]] && echo "--effect-goal"); then
+        $([[ "$EFFECT_GOAL" == "1" ]] && echo "--effect-goal") \
+        $([[ "$STATE_STEP_IDS" == "0" ]] && echo "--no-state-step-ids"); then
         echo "  Done → $SAVE_PATH"
     else
         echo "  FAILED: $DATA_PATH" >&2

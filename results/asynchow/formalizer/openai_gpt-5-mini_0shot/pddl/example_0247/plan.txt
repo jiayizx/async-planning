@@ -1,5 +1,0 @@
-0.000: (do_step4_go_store) [1800.000]
-0.000: (do_step3_ask_neighbor) [600.000]
-0.000: (do_step2_look_linen) [180.000]
-0.000: (do_step1_look_sink) [120.000]
-1800.001: (do_step5_use_pad) [300.000]

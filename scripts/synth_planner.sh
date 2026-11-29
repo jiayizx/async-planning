@@ -34,12 +34,12 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
 # ── Defaults ──────────────────────────────────────────────────────────────────
-DATA_DIR="data/async_planning"
-# DATA_DIR="data/async_planning/nodes50_n50_s42_nlrewrite_gemini-3-flash.json"
+# DATA_DIR="data/async_planning/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash.json"
+DATA_DIR="data/async_planning/"
 # MODEL="gemini-3-flash"
 # MODEL="openai/gpt-4.1"
 # MODEL="openai/gpt-5-mini"
-MODEL="claude-haiku-4-5"
+MODEL="openai/gpt-5.6-sol"
 SAVE_DIR="results/gen-data-modified/baselines"
 MAX_EXAMPLES=400
 ICL_EXAMPLES=0
@@ -47,7 +47,7 @@ COT=true
 STRUCTURED_OUTPUT=true
 NUM_WORKERS=16 # how many concurrent LLM API calls are made at once
 TEMPERATURE=0.0
-MAX_TOKENS=4096
+MAX_TOKENS=16384
 # PATTERN="*_nlrewrite_*.json"
 PATTERN="*nlrewrite_openrouter*.json"
 

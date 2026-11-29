@@ -352,6 +352,7 @@ def _run_episode(
             working,
             current_state,
             now,
+            current_completed_steps,
         )
         snapshot["difficulty"] = episode.get("difficulty", "")
         stage_task, nl = _stage_nl(
@@ -394,48 +395,10 @@ def _run_episode(
             break
 
         try:
-            if _is_optimization_spec(spec, stage_task):
-                normalized_spec, sched = _solve_online_optimization_spec(
-                    spec,
-                    stage_task,
-                    current_ongoing_steps,
-                    now,
-                    solver_timeout=solver_timeout,
-                )
-            else:
-                actions, deps = parse_schedule_spec(
-                    spec,
-                    valid_items=set(stage_task["items"].keys()),
-                    station_capacities=stage_task.get("stations", {}),
-                    robots=stage_task.get("robots"),
-                )
-                actions, deps = _augment_with_ongoing_constraints(
-                    actions,
-                    deps,
-                    current_ongoing_steps,
-                    now,
-                )
-                deadline_objectives = _build_deadline_objectives(snapshot, actions, now)
-                sched = solve_schedule(
-                    actions,
-                    deps,
-                    station_capacities=stage_task.get("stations", {}),
-                    robots=stage_task.get("robots"),
-                    timeout=solver_timeout,
-                    deadline_objectives=deadline_objectives,
-                )
-                normalized_spec = {
-                    "actions": [a.__dict__ for a in actions],
-                    "dependencies": [
-                        {
-                            "before": dep.before,
-                            "after": dep.after,
-                            **({"min_lag": dep.min_lag} if dep.min_lag else {}),
-                        }
-                        for dep in deps
-                    ],
-                    "deadline_objectives": deadline_objectives,
-                }
+            from src.method.online_schedule import solve_online_spec
+            normalized_spec, sched = solve_online_spec(
+                spec, stage_task, snapshot, current_completed_steps, current_ongoing_steps, now,
+                timeout=solver_timeout)
         except Exception as exc:
             error_type = "spec_error"
             error = f"stage {stage_idx}: {exc}"
@@ -466,7 +429,7 @@ def _run_episode(
 
         rel_plan_text = sched.to_plan_text()
         rel_steps = parse_optic_plan(rel_plan_text)
-        if not rel_steps:
+        if not rel_steps and not sched.optimal:
             error_type = "parse_error"
             error = f"stage {stage_idx}: solver returned no parseable suffix plan"
             stage_records.append({
@@ -502,7 +465,7 @@ def _run_episode(
 
         if stage_idx < len(event_times):
             horizon = event_times[stage_idx]
-            partial = _run_events_until(combined_steps, working, horizon)
+            partial = _run_events_until(combined_steps, working, horizon, episode=episode)
             if not partial.success:
                 error_type = "eval_error"
                 error = partial.error
@@ -514,7 +477,7 @@ def _run_episode(
             current_ongoing_steps = partial.ongoing_steps
             working = _apply_event(working, episode["events"][stage_idx])
             working["difficulty"] = difficulty
-            oracle_snapshot = _snapshot_for_replan(working, current_state, horizon)
+            oracle_snapshot = _snapshot_for_replan(working, current_state, horizon, current_completed_steps)
             oracle_snapshot["difficulty"] = difficulty
             continuation_oracle = _continuation_oracle(
                 oracle_snapshot,
@@ -531,7 +494,7 @@ def _run_episode(
     final_plan_text = _render_plan_text(final_steps)
     final_task = copy.deepcopy(working)
     eval_oracle = {**episode.get("oracle", {}), **continuation_oracle}
-    evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle)
+    evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle, episode=episode)
     success = evaluation.success and error_type not in {"llm_error", "spec_error", "solver_error", "parse_error"}
     if error_type is None and not evaluation.success:
         error_type = "eval_error"
@@ -541,6 +504,7 @@ def _run_episode(
 
     return {
         "id": episode["id"],
+        "evaluation_version": "online-truth-v3",
         "online_mode": "strict",
         "difficulty": episode.get("difficulty"),
         "source_split": episode.get("source_split"),
@@ -633,6 +597,7 @@ def run(
             except Exception as exc:
                 result = {
                     "id": episode["id"],
+                    "evaluation_version": "online-truth-v3",
                     "online_mode": "strict",
                     "difficulty": episode.get("difficulty"),
                     "source_split": episode.get("source_split"),
@@ -669,6 +634,7 @@ def run(
     summary = {
         "model": model_name,
         "backend": "cp-sat",
+        "evaluation_version": "online-truth-v3",
         "online_mode": "strict",
         "oracle_spec": oracle_spec,
         "n_tasks": len(results),

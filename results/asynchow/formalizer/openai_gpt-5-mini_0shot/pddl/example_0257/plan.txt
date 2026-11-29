@@ -1,3 +1,0 @@
-0.000: (do_step1_find_vet) [1209600.000]
-1209600.001: (do_step3_deparasite) [1209600.000]
-1209600.001: (do_step2_vaccinate) [1209600.000]

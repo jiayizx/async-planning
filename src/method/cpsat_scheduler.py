@@ -8,6 +8,7 @@ makespan, with optional deadline-aware delivery tardiness terms.
 from __future__ import annotations
 
 from dataclasses import dataclass
+import math
 from typing import Any
 
 
@@ -29,19 +30,19 @@ class ScheduleAction:
     id: str
     action: str
     item: str
-    duration: int
+    duration: float
     station: str | None = None
     eligible_robots: tuple[str, ...] = ()
     hidden: bool = False
-    earliest_start: int = 0
-    fixed_start: int | None = None
+    earliest_start: float = 0
+    fixed_start: float | None = None
 
 
 @dataclass(frozen=True)
 class ScheduleDependency:
     before: str
     after: str
-    min_lag: int = 0
+    min_lag: float = 0
 
 
 @dataclass(frozen=True)
@@ -206,6 +207,8 @@ def solve_schedule(
     robots: list[str] | None = None,
     timeout: float = 120.0,
     deadline_objectives: list[dict[str, Any]] | None = None,
+    time_scale: int = 1,
+    num_workers: int | None = None,
 ) -> ScheduleResult:
     """Solve a structured schedule optimally with OR-Tools CP-SAT."""
     try:
@@ -222,8 +225,22 @@ def solve_schedule(
     if not actions:
         return ScheduleResult("INVALID", False, None, [], "no actions to schedule")
 
+    if not isinstance(time_scale, int) or time_scale < 1:
+        raise ValueError('time_scale must be a positive integer')
+
+    def ticks(value):
+        scaled = float(value) * time_scale
+        if not math.isfinite(scaled) or abs(scaled - round(scaled)) > 1e-5:
+            raise ValueError(f'time {value} is not representable at scale {time_scale}')
+        return int(round(scaled))
+
     action_by_id = {a.id: a for a in actions}
-    horizon = sum(a.duration for a in actions)
+    if len(action_by_id) != len(actions):
+        raise ValueError('duplicate action IDs')
+    # Releases and lags can make the serial duration sum an invalid horizon.
+    horizon = (sum(ticks(a.duration) for a in actions)
+               + sum(ticks(d.min_lag) for d in dependencies if isinstance(d, ScheduleDependency))
+               + max((ticks(max(a.earliest_start, a.fixed_start or 0)) for a in actions), default=0))
     model = cp_model.CpModel()
 
     starts = {}
@@ -234,14 +251,14 @@ def solve_schedule(
         ends[a.id] = model.NewIntVar(0, horizon, f"end_{a.id}")
         intervals[a.id] = model.NewIntervalVar(
             starts[a.id],
-            a.duration,
+            ticks(a.duration),
             ends[a.id],
             f"interval_{a.id}",
         )
         if a.fixed_start is not None:
-            model.Add(starts[a.id] == int(a.fixed_start))
+            model.Add(starts[a.id] == ticks(a.fixed_start))
         if a.earliest_start > 0:
-            model.Add(starts[a.id] >= int(a.earliest_start))
+            model.Add(starts[a.id] >= ticks(a.earliest_start))
 
     robot_assignments = {}
     robot_intervals: dict[str, list] = {}
@@ -256,7 +273,7 @@ def solve_schedule(
                 bools.append(assigned)
                 robot_interval = model.NewOptionalIntervalVar(
                     starts[a.id],
-                    a.duration,
+                    ticks(a.duration),
                     ends[a.id],
                     assigned,
                     f"interval_{a.id}_{robot}",
@@ -273,7 +290,7 @@ def solve_schedule(
         else:
             before, after = dep
             min_lag = 0
-        model.Add(starts[after] >= ends[before] + min_lag)
+        model.Add(starts[after] >= ends[before] + ticks(min_lag))
 
     capacities = station_capacities or {}
     by_station: dict[str, list[ScheduleAction]] = {}
@@ -300,7 +317,10 @@ def solve_schedule(
             continue
         completion = model.NewIntVar(0, horizon, f"deadline_completion_{i}")
         model.AddMaxEquality(completion, [ends[action_id] for action_id in action_ids])
-        deadline = _coerce_nonnegative_int(objective.get("deadline", 0))
+        deadline = ticks(objective.get("deadline", 0))
+        if objective.get('hard'):
+            model.Add(completion <= deadline)
+            continue
         tardiness = model.NewIntVar(0, horizon, f"deadline_tardiness_{i}")
         model.Add(tardiness >= completion - deadline)
         model.Add(tardiness >= 0)
@@ -318,6 +338,8 @@ def solve_schedule(
 
     solver = cp_model.CpSolver()
     solver.parameters.max_time_in_seconds = float(timeout)
+    if num_workers is not None:
+        solver.parameters.num_search_workers = num_workers
     status_code = solver.Solve(model)
     status = solver.StatusName(status_code)
 
@@ -326,7 +348,7 @@ def solve_schedule(
 
     plan = []
     for action_id, a in action_by_id.items():
-        start = float(solver.Value(starts[action_id]))
+        start = float(solver.Value(starts[action_id])) / time_scale
         robot = None
         if robots:
             for candidate in (a.eligible_robots or tuple(robots)):
@@ -344,7 +366,7 @@ def solve_schedule(
     return ScheduleResult(
         status=status,
         optimal=(status_code == cp_model.OPTIMAL),
-        makespan=float(solver.Value(makespan)),
+        makespan=float(solver.Value(makespan)) / time_scale,
         plan=plan,
         error="" if status_code == cp_model.OPTIMAL else "CP-SAT found a feasible plan but did not prove optimality",
     )

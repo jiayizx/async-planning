@@ -1,4 +1,0 @@
-0.000: (do_boil step1) [300.000]
-0.000: (do_rinse step4) [120.000]
-300.001: (do_cook step2) [600.000]
-900.002: (do_plate step3) [120.000]

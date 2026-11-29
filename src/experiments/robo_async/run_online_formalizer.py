@@ -329,7 +329,7 @@ def run(
 
             if stage_idx < len(event_times):
                 horizon = event_times[stage_idx]
-                partial = _run_events_until(combined_steps, working, horizon)
+                partial = _run_events_until(combined_steps, working, horizon, episode=episode)
                 if not partial.success:
                     error_type = "eval_error"
                     error = partial.error
@@ -341,7 +341,7 @@ def run(
                 current_ongoing_steps = partial.ongoing_steps
                 working = _apply_event(working, episode["events"][stage_idx])
                 working["difficulty"] = episode.get("difficulty", "")
-                oracle_snapshot = _snapshot_for_replan(working, current_state, horizon)
+                oracle_snapshot = _snapshot_for_replan(working, current_state, horizon, current_completed_steps)
                 oracle_snapshot["difficulty"] = episode.get("difficulty", "")
                 continuation_oracle = _continuation_oracle(
                     oracle_snapshot,
@@ -357,7 +357,7 @@ def run(
         final_plan_text = _render_plan_text(final_steps)
         final_task = copy.deepcopy(working)
         eval_oracle = {**episode.get("oracle", {}), **continuation_oracle}
-        evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle)
+        evaluation = evaluate_episode_plan(final_steps, final_task, eval_oracle, episode=episode)
         success = evaluation.success and error_type not in {"llm_error", "solver_error", "parse_error"}
         if error_type is None and not evaluation.success:
             error_type = "eval_error"
@@ -367,6 +367,7 @@ def run(
 
         result = {
             "id": episode["id"],
+            "evaluation_version": "online-truth-v3",
             "online_mode": "strict",
             "difficulty": episode.get("difficulty"),
             "source_split": episode.get("source_split"),
@@ -397,6 +398,7 @@ def run(
     ratios = [r["makespan_ratio"] for r in results if r["success"] and r.get("makespan_ratio") is not None]
     summary = {
         "model": model_name,
+        "evaluation_version": "online-truth-v3",
         "online_mode": "strict",
         "n_tasks": len(results),
         "n_success": n_success,

@@ -1,0 +1,1096 @@
+{
+  "offline": {
+    "task_clusters": 140,
+    "models": 4,
+    "aggregate": {
+      "Planner": {
+        "estimate": 47.67857142857143,
+        "ci95": [
+          45.535714285714285,
+          49.82142857142857
+        ],
+        "se": 1.092598350199117
+      },
+      "PDDL2.1": {
+        "estimate": 51.07142857142857,
+        "ci95": [
+          49.10267857142856,
+          53.035714285714285
+        ],
+        "se": 1.0378705351912392
+      },
+      "CP-SAT": {
+        "estimate": 98.75,
+        "ci95": [
+          97.85714285714285,
+          99.46428571428572
+        ],
+        "se": 0.4430848821370702
+      }
+    },
+    "differences": {
+      "CP-SAT - PDDL2.1": {
+        "estimate": 47.67857142857142,
+        "ci95": [
+          45.35714285714286,
+          50.0
+        ],
+        "se": 1.168332611727936
+      },
+      "CP-SAT - Planner": {
+        "estimate": 51.07142857142857,
+        "ci95": [
+          48.74999999999999,
+          53.39285714285715
+        ],
+        "se": 1.210823088982843
+      },
+      "PDDL2.1 - Planner": {
+        "estimate": 3.392857142857136,
+        "ci95": [
+          0.7142857142857117,
+          6.071428571428572
+        ],
+        "se": 1.385959832974579
+      }
+    },
+    "by_stratum": {
+      "easy": {
+        "Planner": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        },
+        "PDDL2.1": {
+          "estimate": 98.75,
+          "ci95": [
+            96.25,
+            100.0
+          ],
+          "se": 1.2206670319134043
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "hard_high_speedup": {
+        "Planner": {
+          "estimate": 26.25,
+          "ci95": [
+            22.5,
+            31.25
+          ],
+          "se": 2.1445332014835365
+        },
+        "PDDL2.1": {
+          "estimate": 37.5,
+          "ci95": [
+            30.0,
+            46.25
+          ],
+          "se": 4.177325159587639
+        },
+        "CP-SAT": {
+          "estimate": 96.25,
+          "ci95": [
+            92.5,
+            100.0
+          ],
+          "se": 2.003677596294122
+        }
+      },
+      "hard_multiagent": {
+        "Planner": {
+          "estimate": 27.500000000000004,
+          "ci95": [
+            18.75,
+            36.25
+          ],
+          "se": 4.280296262364249
+        },
+        "PDDL2.1": {
+          "estimate": 6.25,
+          "ci95": [
+            1.25,
+            11.25
+          ],
+          "se": 2.4314277562974
+        },
+        "CP-SAT": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6860024450751785
+        }
+      },
+      "hard_optimization": {
+        "Planner": {
+          "estimate": 3.75,
+          "ci95": [
+            0.0,
+            7.5
+          ],
+          "se": 2.000477174393031
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "hard_station": {
+        "Planner": {
+          "estimate": 41.25,
+          "ci95": [
+            33.75,
+            47.5
+          ],
+          "se": 3.625031287476498
+        },
+        "PDDL2.1": {
+          "estimate": 68.75,
+          "ci95": [
+            63.74999999999999,
+            73.75
+          ],
+          "se": 2.4132405303576223
+        },
+        "CP-SAT": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6651188760752627
+        }
+      },
+      "hard_temporal": {
+        "Planner": {
+          "estimate": 58.75,
+          "ci95": [
+            52.5,
+            65.0
+          ],
+          "se": 3.2189761827546213
+        },
+        "PDDL2.1": {
+          "estimate": 48.75,
+          "ci95": [
+            40.0,
+            57.49999999999999
+          ],
+          "se": 4.513989593220699
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "medium": {
+        "Planner": {
+          "estimate": 76.25,
+          "ci95": [
+            71.25,
+            81.25
+          ],
+          "se": 2.7881311800061868
+        },
+        "PDDL2.1": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.691362632651707
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      }
+    },
+    "by_model": {
+      "Planner": [
+        40.714285714285715,
+        73.57142857142858,
+        17.142857142857142,
+        59.285714285714285
+      ],
+      "PDDL2.1": [
+        52.85714285714286,
+        55.714285714285715,
+        27.857142857142858,
+        67.85714285714286
+      ],
+      "CP-SAT": [
+        100.0,
+        99.28571428571429,
+        97.85714285714285,
+        97.85714285714285
+      ]
+    }
+  },
+  "online": {
+    "task_clusters": 140,
+    "models": 4,
+    "aggregate": {
+      "Planner": {
+        "estimate": 20.178571428571427,
+        "ci95": [
+          17.857142857142858,
+          22.678571428571427
+        ],
+        "se": 1.2340445659216286
+      },
+      "PDDL2.1": {
+        "estimate": 0.35714285714285715,
+        "ci95": [
+          0.0,
+          0.8928571428571428
+        ],
+        "se": 0.24523429801899244
+      },
+      "CP-SAT": {
+        "estimate": 41.607142857142854,
+        "ci95": [
+          39.642857142857146,
+          43.57142857142857
+        ],
+        "se": 0.9672212343454095
+      },
+      "State-aware repair": {
+        "estimate": 81.60714285714286,
+        "ci95": [
+          78.75,
+          84.10714285714285
+        ],
+        "se": 1.3550257121463605
+      }
+    },
+    "differences": {
+      "CP-SAT - PDDL2.1": {
+        "estimate": 41.25,
+        "ci95": [
+          39.285714285714285,
+          43.214285714285715
+        ],
+        "se": 0.9970788842992089
+      },
+      "CP-SAT - Planner": {
+        "estimate": 21.428571428571427,
+        "ci95": [
+          18.57142857142857,
+          24.28571428571428
+        ],
+        "se": 1.4503686853521767
+      },
+      "PDDL2.1 - Planner": {
+        "estimate": -19.82142857142857,
+        "ci95": [
+          -22.321428571428573,
+          -17.5
+        ],
+        "se": 1.235941915507018
+      },
+      "State-aware repair - CP-SAT": {
+        "estimate": 40.000000000000014,
+        "ci95": [
+          36.42857142857144,
+          43.21428571428571
+        ],
+        "se": 1.7062445195382792
+      }
+    },
+    "by_stratum": {
+      "online_easy": {
+        "Planner": {
+          "estimate": 66.25,
+          "ci95": [
+            56.25,
+            76.25
+          ],
+          "se": 5.065360572088874
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 70.0,
+          "ci95": [
+            63.74999999999999,
+            76.25
+          ],
+          "se": 3.327168241139977
+        },
+        "State-aware repair": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "online_hard_high_speedup": {
+        "Planner": {
+          "estimate": 8.75,
+          "ci95": [
+            3.75,
+            13.750000000000002
+          ],
+          "se": 2.6960888800074616
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 55.00000000000001,
+          "ci95": [
+            50.0,
+            61.25000000000001
+          ],
+          "se": 2.8525902552971862
+        },
+        "State-aware repair": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6527077792747777
+        }
+      },
+      "online_hard_multiagent": {
+        "Planner": {
+          "estimate": 1.25,
+          "ci95": [
+            0.0,
+            3.75
+          ],
+          "se": 1.221964711960099
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 56.25,
+          "ci95": [
+            48.75,
+            63.74999999999999
+          ],
+          "se": 3.877612453280212
+        },
+        "State-aware repair": {
+          "estimate": 96.25,
+          "ci95": [
+            92.5,
+            100.0
+          ],
+          "se": 2.0278355014786347
+        }
+      },
+      "online_hard_optimization": {
+        "Planner": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "State-aware repair": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        }
+      },
+      "online_hard_station": {
+        "Planner": {
+          "estimate": 18.75,
+          "ci95": [
+            12.5,
+            25.0
+          ],
+          "se": 3.0481805048978057
+        },
+        "PDDL2.1": {
+          "estimate": 1.25,
+          "ci95": [
+            0.0,
+            3.75
+          ],
+          "se": 1.2049830697648172
+        },
+        "CP-SAT": {
+          "estimate": 52.5,
+          "ci95": [
+            47.5,
+            57.49999999999999
+          ],
+          "se": 2.445538591680848
+        },
+        "State-aware repair": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6732693947543955
+        }
+      },
+      "online_hard_temporal": {
+        "Planner": {
+          "estimate": 8.75,
+          "ci95": [
+            2.5,
+            15.0
+          ],
+          "se": 3.2113742037954216
+        },
+        "PDDL2.1": {
+          "estimate": 1.25,
+          "ci95": [
+            0.0,
+            3.75
+          ],
+          "se": 1.2173574643134168
+        },
+        "CP-SAT": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "State-aware repair": {
+          "estimate": 80.0,
+          "ci95": [
+            60.0,
+            95.0
+          ],
+          "se": 8.972504755315452
+        }
+      },
+      "online_medium": {
+        "Planner": {
+          "estimate": 37.5,
+          "ci95": [
+            28.749999999999996,
+            46.25
+          ],
+          "se": 4.529840988758695
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 57.49999999999999,
+          "ci95": [
+            52.5,
+            62.5
+          ],
+          "se": 2.561640184416703
+        },
+        "State-aware repair": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      }
+    },
+    "by_model": {
+      "Planner": [
+        15.0,
+        33.57142857142857,
+        4.285714285714286,
+        27.857142857142858
+      ],
+      "PDDL2.1": [
+        1.4285714285714286,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CP-SAT": [
+        71.42857142857143,
+        25.0,
+        3.571428571428571,
+        66.42857142857143
+      ],
+      "State-aware repair": [
+        82.85714285714286,
+        80.71428571428572,
+        80.71428571428572,
+        82.14285714285714
+      ]
+    }
+  },
+  "makespan": {
+    "Planner/openrouter_gemini-3-flash/5": 96.0,
+    "PDDL2.1/openrouter_gemini-3-flash/5": 72.0,
+    "CP-SAT/openrouter_gemini-3-flash/5": 98.0,
+    "Planner/openai_gpt-5-mini/5": 98.0,
+    "PDDL2.1/openai_gpt-5-mini/5": 68.0,
+    "CP-SAT/openai_gpt-5-mini/5": 98.0,
+    "Planner/deepseek_deepseek-v4-flash/5": 98.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/5": 78.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/5": 98.0,
+    "Planner/qwen3.6-35b-a3b/5": 98.0,
+    "PDDL2.1/qwen3.6-35b-a3b/5": 54.0,
+    "CP-SAT/qwen3.6-35b-a3b/5": 98.0,
+    "Planner/openrouter_gemini-3-flash/10": 94.0,
+    "PDDL2.1/openrouter_gemini-3-flash/10": 84.0,
+    "CP-SAT/openrouter_gemini-3-flash/10": 100.0,
+    "Planner/openai_gpt-5-mini/10": 100.0,
+    "PDDL2.1/openai_gpt-5-mini/10": 58.0,
+    "CP-SAT/openai_gpt-5-mini/10": 100.0,
+    "Planner/deepseek_deepseek-v4-flash/10": 100.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/10": 72.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/10": 100.0,
+    "Planner/qwen3.6-35b-a3b/10": 84.0,
+    "PDDL2.1/qwen3.6-35b-a3b/10": 38.0,
+    "CP-SAT/qwen3.6-35b-a3b/10": 100.0,
+    "Planner/openrouter_gemini-3-flash/15": 100.0,
+    "PDDL2.1/openrouter_gemini-3-flash/15": 72.0,
+    "CP-SAT/openrouter_gemini-3-flash/15": 100.0,
+    "Planner/openai_gpt-5-mini/15": 100.0,
+    "PDDL2.1/openai_gpt-5-mini/15": 48.0,
+    "CP-SAT/openai_gpt-5-mini/15": 100.0,
+    "Planner/deepseek_deepseek-v4-flash/15": 100.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/15": 58.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/15": 100.0,
+    "Planner/qwen3.6-35b-a3b/15": 98.0,
+    "PDDL2.1/qwen3.6-35b-a3b/15": 34.0,
+    "CP-SAT/qwen3.6-35b-a3b/15": 100.0,
+    "Planner/openrouter_gemini-3-flash/20": 98.0,
+    "PDDL2.1/openrouter_gemini-3-flash/20": 84.0,
+    "CP-SAT/openrouter_gemini-3-flash/20": 100.0,
+    "Planner/openai_gpt-5-mini/20": 96.0,
+    "PDDL2.1/openai_gpt-5-mini/20": 36.0,
+    "CP-SAT/openai_gpt-5-mini/20": 100.0,
+    "Planner/deepseek_deepseek-v4-flash/20": 100.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/20": 50.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/20": 100.0,
+    "Planner/qwen3.6-35b-a3b/20": 100.0,
+    "PDDL2.1/qwen3.6-35b-a3b/20": 36.0,
+    "CP-SAT/qwen3.6-35b-a3b/20": 100.0,
+    "Planner/openrouter_gemini-3-flash/30": 98.0,
+    "PDDL2.1/openrouter_gemini-3-flash/30": 70.0,
+    "CP-SAT/openrouter_gemini-3-flash/30": 100.0,
+    "Planner/openai_gpt-5-mini/30": 98.0,
+    "PDDL2.1/openai_gpt-5-mini/30": 26.0,
+    "CP-SAT/openai_gpt-5-mini/30": 100.0,
+    "Planner/deepseek_deepseek-v4-flash/30": 100.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/30": 52.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/30": 100.0,
+    "Planner/qwen3.6-35b-a3b/30": 94.0,
+    "PDDL2.1/qwen3.6-35b-a3b/30": 36.0,
+    "CP-SAT/qwen3.6-35b-a3b/30": 100.0,
+    "Planner/openrouter_gemini-3-flash/40": 96.0,
+    "PDDL2.1/openrouter_gemini-3-flash/40": 70.0,
+    "CP-SAT/openrouter_gemini-3-flash/40": 98.0,
+    "Planner/openai_gpt-5-mini/40": 90.0,
+    "PDDL2.1/openai_gpt-5-mini/40": 30.0,
+    "CP-SAT/openai_gpt-5-mini/40": 98.0,
+    "Planner/deepseek_deepseek-v4-flash/40": 98.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/40": 46.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/40": 98.0,
+    "Planner/qwen3.6-35b-a3b/40": 90.0,
+    "PDDL2.1/qwen3.6-35b-a3b/40": 24.0,
+    "CP-SAT/qwen3.6-35b-a3b/40": 98.0,
+    "Planner/openrouter_gemini-3-flash/50": 94.0,
+    "PDDL2.1/openrouter_gemini-3-flash/50": 52.0,
+    "CP-SAT/openrouter_gemini-3-flash/50": 98.0,
+    "Planner/openai_gpt-5-mini/50": 76.0,
+    "PDDL2.1/openai_gpt-5-mini/50": 38.0,
+    "CP-SAT/openai_gpt-5-mini/50": 98.0,
+    "Planner/deepseek_deepseek-v4-flash/50": 98.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/50": 48.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/50": 98.0,
+    "Planner/qwen3.6-35b-a3b/50": 88.0,
+    "PDDL2.1/qwen3.6-35b-a3b/50": 2.0,
+    "CP-SAT/qwen3.6-35b-a3b/50": 98.0,
+    "Planner/openrouter_gemini-3-flash/60": 96.0,
+    "PDDL2.1/openrouter_gemini-3-flash/60": 44.0,
+    "CP-SAT/openrouter_gemini-3-flash/60": 100.0,
+    "Planner/openai_gpt-5-mini/60": 86.0,
+    "PDDL2.1/openai_gpt-5-mini/60": 36.0,
+    "CP-SAT/openai_gpt-5-mini/60": 100.0,
+    "Planner/deepseek_deepseek-v4-flash/60": 98.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/60": 44.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/60": 100.0,
+    "Planner/qwen3.6-35b-a3b/60": 88.0,
+    "PDDL2.1/qwen3.6-35b-a3b/60": 8.0,
+    "CP-SAT/qwen3.6-35b-a3b/60": 100.0,
+    "Planner/openrouter_gemini-3-flash/70": 90.0,
+    "PDDL2.1/openrouter_gemini-3-flash/70": 24.0,
+    "CP-SAT/openrouter_gemini-3-flash/70": 96.0,
+    "Planner/openai_gpt-5-mini/70": 82.0,
+    "PDDL2.1/openai_gpt-5-mini/70": 18.0,
+    "CP-SAT/openai_gpt-5-mini/70": 96.0,
+    "Planner/deepseek_deepseek-v4-flash/70": 78.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/70": 42.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/70": 96.0,
+    "Planner/qwen3.6-35b-a3b/70": 84.0,
+    "PDDL2.1/qwen3.6-35b-a3b/70": 10.0,
+    "CP-SAT/qwen3.6-35b-a3b/70": 96.0,
+    "Planner/openrouter_gemini-3-flash/80": 94.0,
+    "PDDL2.1/openrouter_gemini-3-flash/80": 32.0,
+    "CP-SAT/openrouter_gemini-3-flash/80": 100.0,
+    "Planner/openai_gpt-5-mini/80": 78.0,
+    "PDDL2.1/openai_gpt-5-mini/80": 22.0,
+    "CP-SAT/openai_gpt-5-mini/80": 98.0,
+    "Planner/deepseek_deepseek-v4-flash/80": 62.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/80": 32.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/80": 100.0,
+    "Planner/qwen3.6-35b-a3b/80": 90.0,
+    "PDDL2.1/qwen3.6-35b-a3b/80": 8.0,
+    "CP-SAT/qwen3.6-35b-a3b/80": 100.0,
+    "Planner/openrouter_gemini-3-flash/90": 88.0,
+    "PDDL2.1/openrouter_gemini-3-flash/90": 16.0,
+    "CP-SAT/openrouter_gemini-3-flash/90": 96.0,
+    "Planner/openai_gpt-5-mini/90": 58.0,
+    "PDDL2.1/openai_gpt-5-mini/90": 10.0,
+    "CP-SAT/openai_gpt-5-mini/90": 88.0,
+    "Planner/deepseek_deepseek-v4-flash/90": 20.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/90": 38.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/90": 96.0,
+    "Planner/qwen3.6-35b-a3b/90": 68.0,
+    "PDDL2.1/qwen3.6-35b-a3b/90": 6.0,
+    "CP-SAT/qwen3.6-35b-a3b/90": 96.0,
+    "Planner/openrouter_gemini-3-flash/100": 84.0,
+    "PDDL2.1/openrouter_gemini-3-flash/100": 24.0,
+    "CP-SAT/openrouter_gemini-3-flash/100": 96.0,
+    "Planner/openai_gpt-5-mini/100": 50.0,
+    "PDDL2.1/openai_gpt-5-mini/100": 8.0,
+    "CP-SAT/openai_gpt-5-mini/100": 86.0,
+    "Planner/deepseek_deepseek-v4-flash/100": 16.0,
+    "PDDL2.1/deepseek_deepseek-v4-flash/100": 34.0,
+    "CP-SAT/deepseek_deepseek-v4-flash/100": 100.0,
+    "Planner/qwen3.6-35b-a3b/100": 80.0,
+    "PDDL2.1/qwen3.6-35b-a3b/100": 0.0,
+    "CP-SAT/qwen3.6-35b-a3b/100": 100.0
+  },
+  "sources": {
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "2f6613be426960e8a8d2183b6e955de17ca5c774e67cb42c68e0e8c06569a991",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "74a07a6fe3ccfe8e23c30037a05d7b605ac48c9058053ae0ca2658fad779c904",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "94621e50b0c3629bdf4f249395b3e9b5a345dae57351b7e36d9a7f976000549e",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "cbfde6554165270f616a10bbb5aac7a8e2cc5cd13e12bffcbd68963da4054ef0",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "3abce02d22a161e7d14198ba46840d55b20b5194fa02cf03be8854bc225b2d74",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "2e169e460def20291eac5fe0f7a5db47bdcce8216f3b8bd7c4fe0ff62a022201",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "29c2a8d1e23aff66d4ba3deda412a22c45e9d7d940bdb5708007746113abcd48",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c5cec137a1e42acdf18711e84bd4a50f50e57d4de63408a348737909b13bef3d",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c6bb815d30ffa241c49615cd64a0b6323b03061aa2ccaf614164619209cbac80",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "bd91e1f60c6f87d59944196b386caf7b07218c24f539e9ad8b10bb9ab692aaa4",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "95c45589b294c467879df2f8fab8c6f3a4a6243ba8d8789ac7d0bc1040baaa31",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "72f858089d3112a30489ce2ac5beb8017ea3b6073fbe1da7cfba770346cb2c4d",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "777b57ec04bd130453ae2198e8cfe316971f2b20e8ba7aa9015ced6e30e2d3ba",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "d3b61cf0e4601ce375be76a03d5d89b82b9c804d73262427bfe3cc4b56458d44",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "d16ef58f459b1e895b382b4aa0fa8db890458b9715e3656d4a237f4a1a7f3116",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "0a32adfc57cd77111779e5415d0f91f54ea91c359fc4ab398929f05a0ae0b8ae",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "2fde9c3c346dc0216040f607f9c17ebb87ad98a9306f4ef700fd9c18cdd7ace9",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "0e879444c74750921bbb12a2499cfcfe1660ae91c8f89951c996ba68ebd116a2",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "00fc6bbf7437c97926449aaf0871eb47e4f284d57c1a70c6f5dce95b1c6397e4",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "062bebc6bcb291ad8aa146c963e7a33c41d8bcb6d7ba98733c3d1bf39d34f82a",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "0e879444c74750921bbb12a2499cfcfe1660ae91c8f89951c996ba68ebd116a2",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "3b316ab275c20d0155d754605a2dfb72f1a8161def6a6c10f5f1dc390c671181",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9403223ab3547e9523163175bee22adc133fefb40026432d4407c5cea60ebf7a",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9cc1dfbd065f6cc3bc6b110060841263be6dde29a9f2c7093a707c08c39c7a75",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "09f3ea33ba27802baed85b8eab2614afc530561811d2c18550d12f5402313952",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9cf725863c152085101561ee3087fee21f28f27762d0f1f5f499b94249cac355",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "d3979c3561916d1a0b10c2cad4776508e740be41a9334f06dd252e4b9c3e8cfd",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "ea9bf6b0576196e2bf5db2dca52a443f1ccd0f6c24f507a3e628ffa7195854fe",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "8ce0dca6f13628d58e6e52d60d2e1daaf29fcc6675231f1f51dca7dc5c4e5c1b",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "1b6da1c6e57b813cf5b18822d326a8f0630ede06e0070810d427e8a35bb895f1",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "b05522c46372e951c02a3152609b8c0be14097a11522743e478669d460f17ae9",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "78acfa35faaff6fc86c9db6909936661c9265fca1531ac0989e89e0b8a00736a",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "f1abdc04fc5343ee4300ccd777fed9477f73e339af9e86eec194d556b29ea7aa",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "d12d4ee99989e10ac3c1846c0a8a57cb95df0f13d2f8c8cdb919beefdcf90c15",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "ef0ab532a74286c358e26f5db14eb03108496cac02e99d4f39173e259b1ec7d2",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "fd309cb67b4c66f71d18d045fc9362aea7cdd49ca2f0f8facc00b5bda1e71b5b",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "2254f7b122fc9e1943791cabb7f2de7f8c93079c2e0fa1f456e73911eada26ec",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "61f490e77c8ac6ae7bec668f7001e167f2949401dbb3cf22a7e3616a33e69ab6",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "b53ef3d468d16c0fbac8830ff4b0ac1c61dc3615a52aa3ec0276237db2649712",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "ab9ecd888ba051fc5e3c68cf78eb3ef4c1565dadedfb659e9ba8d4addd5e759e",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "8120a41c14bee0fd21e3f3689fb87d44ba2bbe67fe7353e0e5b0829e81d41181",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "15e7fc026330adc7e8f4893417af47d0648f4a6ea4b68d4244176583665dcf38",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "f668571e2bbb9cae0ba1cc158ff298cf12d320d8d1860cf37b2795f4b05dafdd",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "493f71c7dc94eed45c308f6bca7be791e0f26c03c863cd966aacb3c16707415b",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "8e12e9e0841c802df16b85728fdb1abd0ebdcc76c3e1e2431b6a057216a04323",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "a81e33e169fb2e4d9a68701c02281aa9a586c10fd1d79199aa5839db55340098",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "b222aa77f44cbec52d7491485edf3bbed20c1eb7a599143e4085fe42ef257071",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c42d25496c76cdba6ecd2ba0ffe816b155dd8bde9f088bab160c300539ec4b4d",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "bc842b1f5ab7e4b540c625729418f18b206ad27cce11e6a64dd1b06288ffcc82",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "68e4e166517e186738a5865d2aa64e250d43e7dfb29ac27cb96f2e2e908c8f9b",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "68c1df24f3bc46376799034b13e4aca9369aade99deb006d3eeada2b6a5a7be8",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "e0c31bb093cf10adf3021e486a3666684af18d3155f4541e036e7cf1de61761a",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "5f20746984896d401ca07bbcd8a080e71cdc166fb18a12fd38fa436e9bcc1e0e",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "3dd0133c83ce839d26fd9b0ffea303f0ef65bff1b530ca1fffe5dc5ce15efb2b",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "29e3a41f485dad62120794e5d32f336748b8e33a75a07fc155260c3c8c0971b6",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "cda0d49de39c55da2cdc3aaa75efc7e13f99d2417b1de5fa9ffe3b61c870f044",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9f28d4d906c680f4cbc4901e052a70309f0d717ae7847fb0765d4468e1d5c6e4",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "d8901468e0b114f1df916971de801bf7f083e5c02dfda3186f2162ab29a36468",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "95c99ec0099bbe99cafb9c1cdec9e84071b04627478c6f67f64c969b14ace766",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "def9e38339f396bca0b4f564e4b27f18b520759c96a1136ac289e32254dbb771",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "4cb7b497366657236e73d355baaa95579b537a7a19f2e693f9849671054b8158",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "2c0734c83790d83d735c77cc11bffae9ccb7291b14e9c8a0b6cc577fbe404c0e",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "fb888810b802bf0920244cd8f5d349eca59bba7cc566ead952962343336283e5",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "dc496cdd05fe6701dced19a0053bb1dc091a9fbf9c72ca5c0b823d7b8e56a7bc",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "157c07f24f6045d7542429e0dceec8a909eda3a696fe17fb17856f2da460e3b6",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "573854ac54fc061382c50bbe067eed360ad1100f17c15b261f27e8984606acb2",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "6ec19a7e1f9b6ffe6b7d25d51682e54614c7986006822b54e36d523d3f8615dd",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "fa65da3e73e3030a6db58f6cfafad0597ffe7c59eed9b40bdeb438dea70f5e9b",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "0486f8604e78fd2efb67a9720582b6d0d9d536c65a4d70b8b1088e73639f6e1c",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "31716c1d34eaacb9e1fa8aae502fe68fbaff891f3354e17196150e823e1b8fd0",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "a6fe3ea6ce4e63a77fc748755e2d1987f2a00a8869f3c02898d7af84f52d1810",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes40_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c115fa1a1669206f878bd42169426c4577ca94989f634564e24ac8535e046955",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "a443d7a1c647bf7620e7eb1c232a19ffea422077d4013edc33781764a5ec72e4",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "f770b910f561ca7cdad577784394295af35a3e442c1ec3bc8277a7b67c7f2d2f",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "691c1264fdf1aadc22f6808a36677c2a01850658f46d4ad2348e094e408a386f",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "fdf43f5ac8e2d61d09ae06d643a24f904cecb46ef80c4a2bdbdeba7bd1eede29",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "0fff836ec74b4bd3f57820d278fc2ae37911aafb3339690c648fd6b973475041",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "17f4f4945244728641c5cf5af944c1692d7e7d8c18dc4c08b2f17d0e71a45b85",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "034b9800b92e6b246e4973733f907a301e636bfdc09bc36733ed9f65efdff716",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "14a6d3eaeb49de8154ee07b6e900c7ba5b3088947a0fc4e8fc451288a65290b3",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "f155997e1943500c7a0113da1f7eb6a93dbb89ff66fb9f7590989018371de1c3",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "a48e173557bbd9b2ead0b91f756f3612acd0bc28f3e7bf6ef7388ccb717ea488",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9a8135531fe476338565b7c9662568f39b4bae91a673a02a06b58cec5b1eb095",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9eb4b818dd40220a33d20cd2f9796134a1640a34aad791fd8b0887ce033f7e8c",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "bb2dec0e90d59700dabc19ae15efd99bb73ac00d41338e84cd4de82c1304227f",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "67c9f24be56dd98f8d12ebf6a7ff9bf36cc08debaf2425fd1a388ac4ab5f3a9d",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "4f15f689d019a34ec399e386a5a515bc9491ed270bb88fe4fedaeb90f27b8e61",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "407cde66c1b9c04b061eab3ffd844d5a5ea0d6b4afbd2002d43a586738c40a0a",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "096e00815ba1f70a6cb2bb5f719dfef95d55588db2690cc5187ee9cea7406f1f",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c857baed20ef82a958be15846fd4782b9ad2f99023a202873c020f58ed0b7bf9",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "2f2b9212f051425e950e0df4732444f59b2ca26a85203602926964647a8c81cf",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "afb11f5fd3dbb25eb1b2ecb7a97a404c8ff7fc819dd18a94e59cc67d608a2957",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "8cf14c385e2720030f64d6ebacf3eb68aa2c5730e0cc9e7a8bae117e41678f70",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "66466e09597ef9c2f7d3553eb26865417fe353bd0d0fafa14779470ebb383e72",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "238dbbff0f9b39f77d271c6e1e580cd07e13934cd31c1c21ed3ad2e9c6c8b718",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes60_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "cc5c7b9def4789c6910c94f7a9250c561f67cd3d6dc04a5174c25c6fe758bb93",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "03569d4cb7a7fce59cadfcfc01093f85ea3631a508c99818de9eb3cb43830e93",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "cc11b53a4407df6fe29ac91a543a967c65a0270db27b2aa74faa02cac75dc950",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "b6a193453e2bd08912579883ae297ecbca6626d25a4f1d594b57b125f4a224d9",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "68fce1c2646af5a283ee0d85fc72442fd50f4bea8786d91598fa2e5f9526f5ed",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "0232b592242234109a4b9fce892f098c35fa69226ec6e252f78b6934e7d615ed",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "21d4c6334a370674a7b3437206ad5132b039086bae9de3ffd7885a731ef00ed2",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "135f409dda8b5f962b144dfc965a7325863b746b96ae2d09d2467e18c1a7080b",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "131fe101fc8fe8b89439eb32d698a7e01c31a27df2981eb28842eefa58e67706",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "c07a29a1c1c7a7190b920649288b3df3f145febb0d035e7c92a054b14816c299",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "f1b2ab23190e3c4fddd6fcd03064aab220078a993cef2ae8d6ef883ad87b633b",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "786dd324447737526b6e5873c048237d978a29d6b89c5a8ffcfb01b9b0b0ab48",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes70_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "40df402103f39384eab2d6412c5ec7a44b51c69f9fd686a41816ededed73d9db",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "e29573bc569b72f59fca9f7159464ef42feb906604b6507a6f7c5975a0cfdef4",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "f15b8269c1a38c7e3a135f4ed2a2f3764dad0b572afb0e5f82017ef70bcf3641",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "6fc2c5cda940f77a0f3b382ca067ab5344db7829c7e4deae174ef1e70f975eb7",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "41bd299b4df0d3f675e2552236b0d8ab25590d6db90fbe14129283a81aeb8ac8",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "fcc8e9835bf02328bf35f6f05bb5d44b1bb0a96ee1b3f54dc3b523a95e66bcc9",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "1b4417b6d7a940e5a155d094729f1f3a7b5050fc895a8c6f54d20b26460a630c",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "c96e863f45603183c443f594517b0d058aecdded2fa80dc8108416a6a2c5669b",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "988f8d56622339db1539a4ee7b45b340fb4e3e50583fb94e61039798a99cbc2e",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "887766ad5ac4e4d6d440b2b24d9d505be61d52bb73ffb41680aab917264996f2",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "ab3b1be6e206fcaa2c3d7930cb93e5851b674f03585015a9801cd54b480d995c",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "f5dd8f86ae5d433c15869e16f41066f01a3c1f0b475e120ad0413b63e1d068b4",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes80_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "9349b0d1b5ed0f6ed363a4ee879c1450a494755d47f0febde154483ca881d3bb",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "639a4e36ff5256c004c626102c674bb5c80492c97820880db49f34405e16958d",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "2c390cb7de60986d4c1a2edc6872c5f80f4103a32c82bf43c9e228a579f19e65",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "7247f839cc06fb7df60abf252bc06343c20669ed1eb4f6747652cfc2cc225b5b",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "acccfb79b88ea49df5ba3d9fc74320454b016d8e96a7e3a6d2ec67c88ebb840c",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "a8dbdb766110ffba2b5421d9c5ee070a19b6a0216bd62d5151971158f9529479",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "bc9a7033d8a964439ddfa285bf3970ea217d2701df69fd5a9a0e937d845028f9",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "0869d6bd169d3cf58791963e90c834f0acacc35bd72a91ab5d725caf3fb17509",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "b520894e605a2affdd3f96ed7a33e3777eab047461c0927c120f5e77f1d9cbd1",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "997613c4d541eac7d9f1b22a8405e1787ee47fe11b1e4ac876947a9632a0a1f8",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "0e77e4119216b3201eebf90b5611f903d949da193b52baac53d6efa8772726d1",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "3c4639e8e348f5ff0d6f619266eac2d8a7139071a94970375dda5fb3d452761d",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes90_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "48cc2f6038240cf0daacc04a7d98cabcfeb729a304869d1368a042be1a642ecb",
+    "results/gen-data/baselines-matched-budget/gemini-3-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "e55ab6c2af7a6c573acc4d02e642d3f57a31ebe178955c12e35cefa931c66990",
+    "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "7a203f8289212bd4a2d1db11fc0101ed994d61656965e1a39a566a1979573a0c",
+    "results/gen-data/cpsat_formalizer/openrouter_gemini-3-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "388c571ddbd8b324912b038f05caac40d49becadb7a41dec22bb924de1c55bac",
+    "results/gen-data/baselines-matched-budget/openai_gpt-5-mini/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "2bae99a0ed77a02a7e5250788a7ba488455df435e6ab746b2b7fd7984609504b",
+    "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "b4fcbcf5f2942790a220bb7c639d198e975f5bfe24f082ee5c1c597ed0c1853d",
+    "results/gen-data/cpsat_formalizer/openai_gpt-5-mini/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "05525b5c25a39f9a741c060c0352da649fda2d20ee57bc52a7df663b0c2ba29e",
+    "results/gen-data/baselines-matched-budget/deepseek_deepseek-v4-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "ee967df9d7a7a9db80d34af019d4f6485355f12bf3bbff8fff5a5c1223ad07a2",
+    "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "89e3f077b92b427bd2a3af3f80a5bae80c676222af2ff6dc45a29044a0dde24a",
+    "results/gen-data/cpsat_formalizer/deepseek_deepseek-v4-flash/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "3a8b5ce06a67b08d41db4e2a191be842747c78cc42b97cec4ac5911cadbbba74",
+    "results/gen-data/baselines/qwen3.6-35b-a3b/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/cot_structured/full_results.jsonl": "7b4e85ecce9320912ccd76189cb45aa587e8a6f9078157e5f5c37a89a73f0fed",
+    "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "2020560da3dbf6e74f8e97af6b7980e4a5a48b8cefb070a190daed9c319d3ec9",
+    "results/gen-data/cpsat_formalizer/qwen3.6-35b-a3b/nodes100_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl": "573356f3e37e28ed4a9eeef6c16c932db6d4dd82a6d63db12660c0481a848ad7"
+  },
+  "ir_backend_replay": {
+    "version": "optic-frozen-ir-replay-v1",
+    "summary": {
+      "unpatched": {
+        "gold": {
+          "n": 250,
+          "success": 215,
+          "failure_categories": {
+            "invalid_numeric_output": 35
+          },
+          "solver_statuses": {
+            "plan_returned": 215,
+            "invalid_numeric_output": 35
+          },
+          "by_size": {
+            "10": {
+              "n": 50,
+              "success": 44
+            },
+            "30": {
+              "n": 50,
+              "success": 43
+            },
+            "50": {
+              "n": 50,
+              "success": 39
+            },
+            "70": {
+              "n": 50,
+              "success": 45
+            },
+            "100": {
+              "n": 50,
+              "success": 44
+            }
+          },
+          "by_model": {}
+        },
+        "nl": {
+          "n": 1000,
+          "success": 711,
+          "failure_categories": {
+            "invalid_numeric_output": 128,
+            "input_ir_error/invalid start or duration": 50,
+            "missing_ir": 46,
+            "input_ir_error/gold precedence violation": 64,
+            "cyclic_input_ir": 1
+          },
+          "solver_statuses": {
+            "plan_returned": 825,
+            "invalid_numeric_output": 128,
+            "missing_ir": 46,
+            "nonzero_exit": 1
+          },
+          "by_size": {
+            "10": {
+              "n": 200,
+              "success": 147
+            },
+            "30": {
+              "n": 200,
+              "success": 161
+            },
+            "50": {
+              "n": 200,
+              "success": 148
+            },
+            "70": {
+              "n": 200,
+              "success": 156
+            },
+            "100": {
+              "n": 200,
+              "success": 99
+            }
+          },
+          "by_model": {
+            "deepseek_deepseek-v4-flash": {
+              "n": 250,
+              "success": 177
+            },
+            "openai_gpt-5-mini": {
+              "n": 250,
+              "success": 180
+            },
+            "openrouter_gemini-3-flash": {
+              "n": 250,
+              "success": 205
+            },
+            "qwen3.6-35b-a3b": {
+              "n": 250,
+              "success": 149
+            }
+          }
+        }
+      },
+      "patched": {
+        "gold": {
+          "n": 250,
+          "success": 250,
+          "failure_categories": {},
+          "solver_statuses": {
+            "plan_returned": 250
+          },
+          "by_size": {
+            "10": {
+              "n": 50,
+              "success": 50
+            },
+            "30": {
+              "n": 50,
+              "success": 50
+            },
+            "50": {
+              "n": 50,
+              "success": 50
+            },
+            "70": {
+              "n": 50,
+              "success": 50
+            },
+            "100": {
+              "n": 50,
+              "success": 50
+            }
+          },
+          "by_model": {}
+        },
+        "nl": {
+          "n": 1000,
+          "success": 816,
+          "failure_categories": {
+            "input_ir_error/invalid start or duration": 62,
+            "missing_ir": 46,
+            "input_ir_error/gold precedence violation": 75,
+            "cyclic_input_ir": 1
+          },
+          "solver_statuses": {
+            "plan_returned": 953,
+            "missing_ir": 46,
+            "nonzero_exit": 1
+          },
+          "by_size": {
+            "10": {
+              "n": 200,
+              "success": 167
+            },
+            "30": {
+              "n": 200,
+              "success": 184
+            },
+            "50": {
+              "n": 200,
+              "success": 184
+            },
+            "70": {
+              "n": 200,
+              "success": 169
+            },
+            "100": {
+              "n": 200,
+              "success": 112
+            }
+          },
+          "by_model": {
+            "deepseek_deepseek-v4-flash": {
+              "n": 250,
+              "success": 205
+            },
+            "openai_gpt-5-mini": {
+              "n": 250,
+              "success": 205
+            },
+            "openrouter_gemini-3-flash": {
+              "n": 250,
+              "success": 235
+            },
+            "qwen3.6-35b-a3b": {
+              "n": 250,
+              "success": 171
+            }
+          }
+        }
+      }
+    },
+    "protocol": {
+      "time_units": "original seconds",
+      "explicit_makespan_metric": true,
+      "postprocessing": "none",
+      "max_solver_retries": 0,
+      "timeout_policy": "failure; preserve partial stdout"
+    },
+    "binary_sha256": {
+      "unpatched": "9f397b855c45d468dfba7ab491d3962e45fe898b0c988ba0d9e617202e570a53",
+      "patched": "0eb52206458c06a9a21feccf5a9e5e6709622783953bda1c936651e5161fa17c"
+    }
+  },
+  "input_sha256": {
+    "docs/evaluation_v2_2026-09-19.json": "022ec6969fdfed242b2c984c1db5c03ea809936a2a4b5d965df8db3f503a54ae",
+    "docs/online_truth_audit_2026-09-19.json": "1bf18b6431a7ac4146b5b6fa9c24399a9d9b9b6b7ae51cd821d6181b2f08a1e0",
+    "docs/fewshot_evaluation_v2_2026-09-19.json": "06e41bcaf1b3534ba5dc070e40685e5459a44dca976d5f7d84a0a13cbf5b12e3",
+    "docs/robo_offline_audit_2026-09-19.json": "1f721d52b578085382e0ba404fec8cacdb39cbb8bb0bdb5a62c5debe9a8b9386",
+    "docs/optic_ir_replay_2026-09-19/summary.json": "e53ad41a339275832070f66b712e239188dfc487f29fa33f6bcabab650a76518"
+  }
+}

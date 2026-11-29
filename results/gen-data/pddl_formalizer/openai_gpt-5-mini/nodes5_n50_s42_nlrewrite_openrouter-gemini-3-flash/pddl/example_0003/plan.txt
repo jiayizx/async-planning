@@ -1,5 +1,0 @@
-0.000: (buy_rope step1) [2700.000]
-0.000: (find_stud step5) [120.000]
-120.001: (secure_hook step4) [900.000]
-2700.001: (cut_cords step2) [600.000]
-3300.002: (tie_tassel step3) [300.000]

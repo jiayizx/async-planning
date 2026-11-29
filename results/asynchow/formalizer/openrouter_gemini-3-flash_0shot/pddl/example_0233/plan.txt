@@ -1,3 +1,0 @@
-0.000: (cut_down_shampooing step1) [180.000]
-0.000: (shampoo_roots step3) [120.000]
-120.001: (comb_hair_shower step2) [300.000]

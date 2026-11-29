@@ -1,5 +1,0 @@
-0.000: (mount_pulleys) [3600.000]
-0.000: (fabricate_mounting_plate) [7200.000]
-3600.001: (run_belt) [1800.000]
-7200.001: (mount_gas_tank) [3600.000]
-10800.002: (reconnect_gas_supply) [900.000]

@@ -1,7 +1,0 @@
-0.000: (get_permission) [86400.000]
-86400.001: (create_schedule) [7200.000]
-86400.001: (schedule_driver) [3600.000]
-86400.001: (send_slips) [86400.000]
-172800.002: (organize_groups) [600.000]
-173400.003: (board_bus) [600.000]
-174000.004: (head_to_jamestown) [30.000]

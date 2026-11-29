@@ -1,4 +1,0 @@
-0.000: (speak_with_agent) [600.000]
-600.001: (ask_vouchers) [600.000]
-600.001: (ask_reimbursement) [600.000]
-600.001: (confirm_flight) [1200.000]

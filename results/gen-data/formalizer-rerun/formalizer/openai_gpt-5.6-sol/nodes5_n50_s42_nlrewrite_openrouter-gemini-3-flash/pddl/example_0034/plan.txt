@@ -1,5 +1,0 @@
-0.000: (select_central_theme step4) [3600.000]
-3600.001: (draft_opening_stanza step2) [900.000]
-3600.001: (reflect_on_personal_memory step1) [1800.000]
-4500.002: (expand_with_sensory_metaphors step5) [2700.000]
-7200.003: (read_poem_aloud step3) [300.000]

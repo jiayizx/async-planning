@@ -51,6 +51,10 @@ case "${DATASET}" in
 esac
 TASKS_DIR="${TASKS_DIR:-${DEFAULT_TASKS_DIR}}"
 NUM_WORKERS="${NUM_WORKERS:-8}"
+# Output token budget. Reasoning models bill thinking tokens against this, so
+# a Planner budget below the Formalizer's turns the comparison into a budget
+# test. Default reproduces the submitted runs; the Formalizers used 4096.
+MAX_TOKENS="${MAX_TOKENS:-2048}"
 MAX_TASKS="${MAX_TASKS:-}"
 IMPLICIT="${IMPLICIT:-false}"
 # Tag filters are comma-separated split tags. Supported split tags:
@@ -68,9 +72,10 @@ _TAG_SLUG="${_TAG_SLUG//\//_}"
 OUT_DIR="${OUT_DIR:-${DEFAULT_RESULTS_ROOT}/planner/${_MODEL_SLUG}/${_MODE}${_TAG_SLUG}}"
 
 echo "Dataset:  ${DATASET}"
+echo "MaxTokens:${MAX_TOKENS}"
 echo ""
 
-EXTRA_ARGS=""
+EXTRA_ARGS=" --max-tokens ${MAX_TOKENS}"
 [ -n "${MAX_TASKS}" ] && EXTRA_ARGS="${EXTRA_ARGS} --max ${MAX_TASKS}"
 [ "${IMPLICIT}" = "true" ] && EXTRA_ARGS="${EXTRA_ARGS} --implicit"
 [ -n "${INCLUDE_TAGS}" ] && EXTRA_ARGS="${EXTRA_ARGS} --include-tags ${INCLUDE_TAGS}"

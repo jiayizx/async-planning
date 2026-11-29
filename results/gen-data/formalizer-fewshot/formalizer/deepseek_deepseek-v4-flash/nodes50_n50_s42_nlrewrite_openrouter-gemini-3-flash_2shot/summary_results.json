@@ -1,0 +1,15 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "deepseek/deepseek-v4-flash",
+  "accuracy": 0.76,
+  "num_correct": 38,
+  "num_syntax_errors": 11,
+  "num_semantic_errors": 1,
+  "num_data_points": 50,
+  "plan_valid_rate": 0.05263157894736842,
+  "num_plan_valid": 2,
+  "num_correct_and_valid": 2,
+  "num_correct_but_invalid": 36,
+  "num_incorrect_but_valid": 0,
+  "token_usage": null
+}

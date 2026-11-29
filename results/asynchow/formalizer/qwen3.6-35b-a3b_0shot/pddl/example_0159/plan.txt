@@ -1,3 +1,0 @@
-0.000: (wear_clothes step1) [300.000]
-0.000: (wear_hair step3) [180.000]
-300.001: (slip_shoes step2) [120.000]

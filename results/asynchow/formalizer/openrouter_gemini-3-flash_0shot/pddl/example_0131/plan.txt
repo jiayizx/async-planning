@@ -1,3 +1,0 @@
-0.000: (measure_room step1) [600.000]
-0.000: (measure_height step3) [300.000]
-600.001: (add_dimensions step2) [120.000]

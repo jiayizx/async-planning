@@ -1,5 +1,0 @@
-0.000: (choose_patch step1) [300.000]
-0.000: (place_paper step5) [120.000]
-300.001: (cut_patch step2) [600.000]
-900.002: (attach_patch step3) [900.000]
-1800.003: (dry_adhesive step4) [7200.000]

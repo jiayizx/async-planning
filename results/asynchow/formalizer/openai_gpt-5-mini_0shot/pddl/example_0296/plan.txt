@@ -1,5 +1,0 @@
-0.000: (prepare_mushrooms) [300.000]
-0.000: (heat_oil_or_butter) [120.000]
-300.001: (add_shiitake_to_oil) [180.000]
-480.002: (cook_for_10_minutes) [600.000]
-1080.003: (season_and_serve) [120.000]

@@ -1,0 +1,191 @@
+{
+  "Gemini_0-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.1,
+    "recomputed_makespan_accuracy": 0.94,
+    "existing_accuracy_field": 0.94,
+    "makespan_match": true
+  },
+  "Gemini_1-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.6,
+    "recomputed_makespan_accuracy": 1.0,
+    "existing_accuracy_field": 1.0,
+    "makespan_match": true
+  },
+  "Gemini_2-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.6,
+    "recomputed_makespan_accuracy": 0.96,
+    "existing_accuracy_field": 0.96,
+    "makespan_match": true
+  },
+  "Gemini_0-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.04,
+    "existing_accuracy_field": 0.04,
+    "makespan_match": true
+  },
+  "Gemini_1-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.14,
+    "recomputed_makespan_accuracy": 0.44,
+    "existing_accuracy_field": 0.44,
+    "makespan_match": true
+  },
+  "Gemini_2-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.3,
+    "recomputed_makespan_accuracy": 0.62,
+    "existing_accuracy_field": 0.62,
+    "makespan_match": true
+  },
+  "Gemini_0-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.02,
+    "existing_accuracy_field": 0.02,
+    "makespan_match": true
+  },
+  "Gemini_1-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.12,
+    "recomputed_makespan_accuracy": 0.34,
+    "existing_accuracy_field": 0.34,
+    "makespan_match": true
+  },
+  "Gemini_2-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.12,
+    "recomputed_makespan_accuracy": 0.38,
+    "existing_accuracy_field": 0.38,
+    "makespan_match": true
+  },
+  "GPT-5-mini_0-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.52,
+    "recomputed_makespan_accuracy": 0.84,
+    "existing_accuracy_field": 0.84,
+    "makespan_match": true
+  },
+  "GPT-5-mini_1-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.6,
+    "recomputed_makespan_accuracy": 0.88,
+    "existing_accuracy_field": 0.88,
+    "makespan_match": true
+  },
+  "GPT-5-mini_2-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.58,
+    "recomputed_makespan_accuracy": 0.98,
+    "existing_accuracy_field": 0.98,
+    "makespan_match": true
+  },
+  "GPT-5-mini_0-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.06,
+    "recomputed_makespan_accuracy": 0.28,
+    "existing_accuracy_field": 0.28,
+    "makespan_match": true
+  },
+  "GPT-5-mini_1-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.1,
+    "recomputed_makespan_accuracy": 0.4,
+    "existing_accuracy_field": 0.4,
+    "makespan_match": true
+  },
+  "GPT-5-mini_2-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.32,
+    "existing_accuracy_field": 0.32,
+    "makespan_match": true
+  },
+  "GPT-5-mini_0-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.06,
+    "existing_accuracy_field": 0.06,
+    "makespan_match": true
+  },
+  "GPT-5-mini_1-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.04,
+    "existing_accuracy_field": 0.04,
+    "makespan_match": true
+  },
+  "GPT-5-mini_2-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.08,
+    "existing_accuracy_field": 0.08,
+    "makespan_match": true
+  },
+  "DeepSeek_0-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.82,
+    "existing_accuracy_field": 0.82,
+    "makespan_match": true
+  },
+  "DeepSeek_1-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.04,
+    "recomputed_makespan_accuracy": 1.0,
+    "existing_accuracy_field": 1.0,
+    "makespan_match": true
+  },
+  "DeepSeek_2-shot_N10": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.1,
+    "recomputed_makespan_accuracy": 0.98,
+    "existing_accuracy_field": 0.98,
+    "makespan_match": true
+  },
+  "DeepSeek_0-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.56,
+    "existing_accuracy_field": 0.56,
+    "makespan_match": true
+  },
+  "DeepSeek_1-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.9,
+    "existing_accuracy_field": 0.9,
+    "makespan_match": true
+  },
+  "DeepSeek_2-shot_N50": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.04,
+    "recomputed_makespan_accuracy": 0.76,
+    "existing_accuracy_field": 0.76,
+    "makespan_match": true
+  },
+  "DeepSeek_0-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.42,
+    "existing_accuracy_field": 0.42,
+    "makespan_match": true
+  },
+  "DeepSeek_1-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.6,
+    "existing_accuracy_field": 0.6,
+    "makespan_match": true
+  },
+  "DeepSeek_2-shot_N100": {
+    "n_total": 50,
+    "recomputed_plan_accuracy": 0.0,
+    "recomputed_makespan_accuracy": 0.58,
+    "existing_accuracy_field": 0.58,
+    "makespan_match": true
+  }
+}

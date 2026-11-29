@@ -1,0 +1,2062 @@
+{
+  "source_sha256": {
+    "docs/optic_pddl_replay_2026-09-19/scoring.json": "001330fe79e6160ba8eba46c11b003c50f20be59ae6371fac35c2ddad9252a4b",
+    "docs/evaluation_v2_2026-09-19.json": "6f03f37c9e2c1318753a01668fc68a13c40f3cc01adc6e06c26e0bdfe49b72ce",
+    "docs/paper_evaluation_stats_2026-09-19.json": "026257f2748f951bc9dc96d16dd65891b3f5ced92b84aa202972f9c5bcd95c77",
+    "docs/robo_offline_audit_2026-09-19.json": "1f721d52b578085382e0ba404fec8cacdb39cbb8bb0bdb5a62c5debe9a8b9386",
+    "scripts/recompute_review_statistics.py": "77e70cb5dc04db5c1b0f39356f19878ec3c73c3688c7824852fe931fc0749c5f",
+    "scripts/plot_paper_online_v3.py": "ab9e74d4f82634ff1f88a826d843def04d5d1acc95f329f9c552ffd4b15409ec",
+    "scripts/build_pddl_replay_paper.py": "cdc9eb09c0dc7c0a28f7d7b90edf22e4b56b743fc335bc7877b77797f0a279f9"
+  },
+  "model_api_calls": 0,
+  "solver_calls": 0,
+  "bootstrap": {
+    "xxl_main": {
+      "aggregate": {
+        "archived/lower": {
+          "estimate": 27.624999999999993,
+          "ci95": [
+            25.791666666666675,
+            29.458333333333332
+          ],
+          "se": 0.9286624777030131
+        },
+        "archived/upper": {
+          "estimate": 27.624999999999993,
+          "ci95": [
+            25.791666666666675,
+            29.458333333333332
+          ],
+          "se": 0.9286624777030131
+        },
+        "clean_exit/lower": {
+          "estimate": 7.958333333333336,
+          "ci95": [
+            7.000000000000001,
+            8.999999999999998
+          ],
+          "se": 0.5119085442315776
+        },
+        "clean_exit/upper": {
+          "estimate": 7.958333333333336,
+          "ci95": [
+            7.000000000000001,
+            8.999999999999998
+          ],
+          "se": 0.5119085442315776
+        },
+        "anytime_incumbent/lower": {
+          "estimate": 30.791666666666668,
+          "ci95": [
+            29.166666666666668,
+            32.41666666666667
+          ],
+          "se": 0.8373627321146514
+        },
+        "anytime_incumbent/upper": {
+          "estimate": 30.791666666666668,
+          "ci95": [
+            29.166666666666668,
+            32.41666666666667
+          ],
+          "se": 0.8373627321146514
+        }
+      },
+      "by_stratum": {
+        "5": {
+          "archived/lower": {
+            "estimate": 50.0,
+            "ci95": [
+              40.0,
+              60.0
+            ],
+            "se": 5.141070418745988
+          },
+          "archived/upper": {
+            "estimate": 50.0,
+            "ci95": [
+              40.0,
+              60.0
+            ],
+            "se": 5.141070418745988
+          },
+          "clean_exit/lower": {
+            "estimate": 33.5,
+            "ci95": [
+              25.5,
+              42.0
+            ],
+            "se": 4.120111319094203
+          },
+          "clean_exit/upper": {
+            "estimate": 33.5,
+            "ci95": [
+              25.5,
+              42.0
+            ],
+            "se": 4.120111319094203
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 52.5,
+            "ci95": [
+              43.0,
+              62.5
+            ],
+            "se": 4.955564191809639
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 52.5,
+            "ci95": [
+              43.0,
+              62.5
+            ],
+            "se": 4.955564191809639
+          }
+        },
+        "10": {
+          "archived/lower": {
+            "estimate": 49.0,
+            "ci95": [
+              42.0,
+              56.00000000000001
+            ],
+            "se": 3.586579260601843
+          },
+          "archived/upper": {
+            "estimate": 49.0,
+            "ci95": [
+              42.0,
+              56.00000000000001
+            ],
+            "se": 3.586579260601843
+          },
+          "clean_exit/lower": {
+            "estimate": 27.500000000000004,
+            "ci95": [
+              22.5,
+              32.5
+            ],
+            "se": 2.680606126405088
+          },
+          "clean_exit/upper": {
+            "estimate": 27.500000000000004,
+            "ci95": [
+              22.5,
+              32.5
+            ],
+            "se": 2.680606126405088
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 56.99999999999999,
+            "ci95": [
+              51.5,
+              62.5
+            ],
+            "se": 2.733976141090846
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 56.99999999999999,
+            "ci95": [
+              51.5,
+              62.5
+            ],
+            "se": 2.733976141090846
+          }
+        },
+        "15": {
+          "archived/lower": {
+            "estimate": 43.5,
+            "ci95": [
+              35.5,
+              51.5
+            ],
+            "se": 4.035754324943124
+          },
+          "archived/upper": {
+            "estimate": 43.5,
+            "ci95": [
+              35.5,
+              51.5
+            ],
+            "se": 4.035754324943124
+          },
+          "clean_exit/lower": {
+            "estimate": 6.5,
+            "ci95": [
+              3.5000000000000004,
+              10.0
+            ],
+            "se": 1.7163659367113036
+          },
+          "clean_exit/upper": {
+            "estimate": 6.5,
+            "ci95": [
+              3.5000000000000004,
+              10.0
+            ],
+            "se": 1.7163659367113036
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 51.0,
+            "ci95": [
+              44.5,
+              57.49999999999999
+            ],
+            "se": 3.417046827071857
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 51.0,
+            "ci95": [
+              44.5,
+              57.49999999999999
+            ],
+            "se": 3.417046827071857
+          }
+        },
+        "20": {
+          "archived/lower": {
+            "estimate": 41.0,
+            "ci95": [
+              34.5,
+              47.5
+            ],
+            "se": 3.333391754288529
+          },
+          "archived/upper": {
+            "estimate": 41.0,
+            "ci95": [
+              34.5,
+              47.5
+            ],
+            "se": 3.333391754288529
+          },
+          "clean_exit/lower": {
+            "estimate": 7.000000000000001,
+            "ci95": [
+              4.0,
+              10.0
+            ],
+            "se": 1.5988449645047051
+          },
+          "clean_exit/upper": {
+            "estimate": 7.000000000000001,
+            "ci95": [
+              4.0,
+              10.0
+            ],
+            "se": 1.5988449645047051
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 46.5,
+            "ci95": [
+              40.5,
+              52.5
+            ],
+            "se": 3.0540845589553225
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 46.5,
+            "ci95": [
+              40.5,
+              52.5
+            ],
+            "se": 3.0540845589553225
+          }
+        },
+        "30": {
+          "archived/lower": {
+            "estimate": 30.0,
+            "ci95": [
+              23.5,
+              36.5
+            ],
+            "se": 3.3326696008855823
+          },
+          "archived/upper": {
+            "estimate": 30.0,
+            "ci95": [
+              23.5,
+              36.5
+            ],
+            "se": 3.3326696008855823
+          },
+          "clean_exit/lower": {
+            "estimate": 0.5,
+            "ci95": [
+              0.0,
+              1.5
+            ],
+            "se": 0.48917760268914323
+          },
+          "clean_exit/upper": {
+            "estimate": 0.5,
+            "ci95": [
+              0.0,
+              1.5
+            ],
+            "se": 0.48917760268914323
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 20.0,
+            "ci95": [
+              15.5,
+              24.5
+            ],
+            "se": 2.3527350326191367
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 20.0,
+            "ci95": [
+              15.5,
+              24.5
+            ],
+            "se": 2.3527350326191367
+          }
+        },
+        "40": {
+          "archived/lower": {
+            "estimate": 30.0,
+            "ci95": [
+              23.5,
+              36.5
+            ],
+            "se": 3.2446305398664457
+          },
+          "archived/upper": {
+            "estimate": 30.0,
+            "ci95": [
+              23.5,
+              36.5
+            ],
+            "se": 3.2446305398664457
+          },
+          "clean_exit/lower": {
+            "estimate": 6.0,
+            "ci95": [
+              3.0,
+              9.0
+            ],
+            "se": 1.4924938295628323
+          },
+          "clean_exit/upper": {
+            "estimate": 6.0,
+            "ci95": [
+              3.0,
+              9.0
+            ],
+            "se": 1.4924938295628323
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 28.999999999999996,
+            "ci95": [
+              24.0,
+              34.5
+            ],
+            "se": 2.7155953202372274
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 28.999999999999996,
+            "ci95": [
+              24.0,
+              34.5
+            ],
+            "se": 2.7155953202372274
+          }
+        },
+        "50": {
+          "archived/lower": {
+            "estimate": 26.5,
+            "ci95": [
+              20.0,
+              33.0
+            ],
+            "se": 3.364480963048397
+          },
+          "archived/upper": {
+            "estimate": 26.5,
+            "ci95": [
+              20.0,
+              33.0
+            ],
+            "se": 3.364480963048397
+          },
+          "clean_exit/lower": {
+            "estimate": 5.0,
+            "ci95": [
+              2.0,
+              8.5
+            ],
+            "se": 1.5884841101430058
+          },
+          "clean_exit/upper": {
+            "estimate": 5.0,
+            "ci95": [
+              2.0,
+              8.5
+            ],
+            "se": 1.5884841101430058
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 32.5,
+            "ci95": [
+              27.0,
+              38.0
+            ],
+            "se": 2.9458861997793133
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 32.5,
+            "ci95": [
+              27.0,
+              38.0
+            ],
+            "se": 2.9458861997793133
+          }
+        },
+        "60": {
+          "archived/lower": {
+            "estimate": 21.0,
+            "ci95": [
+              15.5,
+              26.5
+            ],
+            "se": 2.7838229908786327
+          },
+          "archived/upper": {
+            "estimate": 21.0,
+            "ci95": [
+              15.5,
+              26.5
+            ],
+            "se": 2.7838229908786327
+          },
+          "clean_exit/lower": {
+            "estimate": 2.5,
+            "ci95": [
+              0.5,
+              4.5
+            ],
+            "se": 1.05937840536825
+          },
+          "clean_exit/upper": {
+            "estimate": 2.5,
+            "ci95": [
+              0.5,
+              4.5
+            ],
+            "se": 1.05937840536825
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 25.0,
+            "ci95": [
+              20.0,
+              30.5
+            ],
+            "se": 2.6385627145891153
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 25.0,
+            "ci95": [
+              20.0,
+              30.5
+            ],
+            "se": 2.6385627145891153
+          }
+        },
+        "70": {
+          "archived/lower": {
+            "estimate": 14.499999999999998,
+            "ci95": [
+              10.0,
+              19.0
+            ],
+            "se": 2.2489097179504447
+          },
+          "archived/upper": {
+            "estimate": 14.499999999999998,
+            "ci95": [
+              10.0,
+              19.0
+            ],
+            "se": 2.2489097179504447
+          },
+          "clean_exit/lower": {
+            "estimate": 2.5,
+            "ci95": [
+              0.5,
+              4.5
+            ],
+            "se": 1.0590264827704363
+          },
+          "clean_exit/upper": {
+            "estimate": 2.5,
+            "ci95": [
+              0.5,
+              4.5
+            ],
+            "se": 1.0590264827704363
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 19.0,
+            "ci95": [
+              14.499999999999998,
+              24.0
+            ],
+            "se": 2.399004647729967
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 19.0,
+            "ci95": [
+              14.499999999999998,
+              24.0
+            ],
+            "se": 2.399004647729967
+          }
+        },
+        "80": {
+          "archived/lower": {
+            "estimate": 13.0,
+            "ci95": [
+              8.5,
+              18.0
+            ],
+            "se": 2.4988987668580536
+          },
+          "archived/upper": {
+            "estimate": 13.0,
+            "ci95": [
+              8.5,
+              18.0
+            ],
+            "se": 2.4988987668580536
+          },
+          "clean_exit/lower": {
+            "estimate": 4.0,
+            "ci95": [
+              1.5,
+              6.5
+            ],
+            "se": 1.2976668260455542
+          },
+          "clean_exit/upper": {
+            "estimate": 4.0,
+            "ci95": [
+              1.5,
+              6.5
+            ],
+            "se": 1.2976668260455542
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 19.5,
+            "ci95": [
+              14.499999999999998,
+              24.5
+            ],
+            "se": 2.5915318599697215
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 19.5,
+            "ci95": [
+              14.499999999999998,
+              24.5
+            ],
+            "se": 2.5915318599697215
+          }
+        },
+        "90": {
+          "archived/lower": {
+            "estimate": 6.0,
+            "ci95": [
+              3.0,
+              9.0
+            ],
+            "se": 1.523984200306643
+          },
+          "archived/upper": {
+            "estimate": 6.0,
+            "ci95": [
+              3.0,
+              9.0
+            ],
+            "se": 1.523984200306643
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 8.5,
+            "ci95": [
+              5.0,
+              12.0
+            ],
+            "se": 1.8262894549652668
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 8.5,
+            "ci95": [
+              5.0,
+              12.0
+            ],
+            "se": 1.8262894549652668
+          }
+        },
+        "100": {
+          "archived/lower": {
+            "estimate": 7.000000000000001,
+            "ci95": [
+              3.5000000000000004,
+              11.0
+            ],
+            "se": 1.9904357465002718
+          },
+          "archived/upper": {
+            "estimate": 7.000000000000001,
+            "ci95": [
+              3.5000000000000004,
+              11.0
+            ],
+            "se": 1.9904357465002718
+          },
+          "clean_exit/lower": {
+            "estimate": 0.5,
+            "ci95": [
+              0.0,
+              1.5
+            ],
+            "se": 0.49602921486360035
+          },
+          "clean_exit/upper": {
+            "estimate": 0.5,
+            "ci95": [
+              0.0,
+              1.5
+            ],
+            "se": 0.49602921486360035
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 9.0,
+            "ci95": [
+              5.0,
+              13.0
+            ],
+            "se": 2.085506981872068
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 9.0,
+            "ci95": [
+              5.0,
+              13.0
+            ],
+            "se": 2.085506981872068
+          }
+        }
+      },
+      "task_clusters": 600,
+      "replicates": 10000,
+      "seed": 42,
+      "interpretation": "CI for confirmed success or the explicitly named unknown-as-success endpoint"
+    },
+    "strong": {
+      "aggregate": {
+        "archived/lower": {
+          "estimate": 82.0,
+          "ci95": [
+            77.2,
+            86.8
+          ],
+          "se": 2.4282967143438814
+        },
+        "archived/upper": {
+          "estimate": 82.0,
+          "ci95": [
+            77.2,
+            86.8
+          ],
+          "se": 2.4282967143438814
+        },
+        "clean_exit/lower": {
+          "estimate": 67.2,
+          "ci95": [
+            61.6,
+            72.4
+          ],
+          "se": 2.7877981590239904
+        },
+        "clean_exit/upper": {
+          "estimate": 67.2,
+          "ci95": [
+            61.6,
+            72.4
+          ],
+          "se": 2.7877981590239904
+        },
+        "anytime_incumbent/lower": {
+          "estimate": 93.2,
+          "ci95": [
+            90.0,
+            96.0
+          ],
+          "se": 1.5943795351829568
+        },
+        "anytime_incumbent/upper": {
+          "estimate": 93.2,
+          "ci95": [
+            90.0,
+            96.0
+          ],
+          "se": 1.5943795351829568
+        }
+      },
+      "by_stratum": {
+        "10": {
+          "archived/lower": {
+            "estimate": 86.0,
+            "ci95": [
+              76.0,
+              94.0
+            ],
+            "se": 4.8738282674093085
+          },
+          "archived/upper": {
+            "estimate": 86.0,
+            "ci95": [
+              76.0,
+              94.0
+            ],
+            "se": 4.8738282674093085
+          },
+          "clean_exit/lower": {
+            "estimate": 92.0,
+            "ci95": [
+              84.0,
+              98.0
+            ],
+            "se": 3.8707826257507114
+          },
+          "clean_exit/upper": {
+            "estimate": 92.0,
+            "ci95": [
+              84.0,
+              98.0
+            ],
+            "se": 3.8707826257507114
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 98.0,
+            "ci95": [
+              94.0,
+              100.0
+            ],
+            "se": 1.9565808393363384
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 98.0,
+            "ci95": [
+              94.0,
+              100.0
+            ],
+            "se": 1.9565808393363384
+          }
+        },
+        "30": {
+          "archived/lower": {
+            "estimate": 86.0,
+            "ci95": [
+              76.0,
+              94.0
+            ],
+            "se": 4.915690820385693
+          },
+          "archived/upper": {
+            "estimate": 86.0,
+            "ci95": [
+              76.0,
+              94.0
+            ],
+            "se": 4.915690820385693
+          },
+          "clean_exit/lower": {
+            "estimate": 62.0,
+            "ci95": [
+              48.0,
+              74.0
+            ],
+            "se": 6.818604835095646
+          },
+          "clean_exit/upper": {
+            "estimate": 62.0,
+            "ci95": [
+              48.0,
+              74.0
+            ],
+            "se": 6.818604835095646
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 90.0,
+            "ci95": [
+              80.0,
+              98.0
+            ],
+            "se": 4.253194282672802
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 90.0,
+            "ci95": [
+              80.0,
+              98.0
+            ],
+            "se": 4.253194282672802
+          }
+        },
+        "50": {
+          "archived/lower": {
+            "estimate": 76.0,
+            "ci95": [
+              64.0,
+              88.0
+            ],
+            "se": 5.984868689062655
+          },
+          "archived/upper": {
+            "estimate": 76.0,
+            "ci95": [
+              64.0,
+              88.0
+            ],
+            "se": 5.984868689062655
+          },
+          "clean_exit/lower": {
+            "estimate": 74.0,
+            "ci95": [
+              62.0,
+              86.0
+            ],
+            "se": 6.154211597925375
+          },
+          "clean_exit/upper": {
+            "estimate": 74.0,
+            "ci95": [
+              62.0,
+              86.0
+            ],
+            "se": 6.154211597925375
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 96.0,
+            "ci95": [
+              90.0,
+              100.0
+            ],
+            "se": 2.745663094150966
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 96.0,
+            "ci95": [
+              90.0,
+              100.0
+            ],
+            "se": 2.745663094150966
+          }
+        },
+        "70": {
+          "archived/lower": {
+            "estimate": 84.0,
+            "ci95": [
+              74.0,
+              94.0
+            ],
+            "se": 5.2339521802880995
+          },
+          "archived/upper": {
+            "estimate": 84.0,
+            "ci95": [
+              74.0,
+              94.0
+            ],
+            "se": 5.2339521802880995
+          },
+          "clean_exit/lower": {
+            "estimate": 54.0,
+            "ci95": [
+              40.0,
+              68.0
+            ],
+            "se": 7.040710205655393
+          },
+          "clean_exit/upper": {
+            "estimate": 54.0,
+            "ci95": [
+              40.0,
+              68.0
+            ],
+            "se": 7.040710205655393
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 92.0,
+            "ci95": [
+              84.0,
+              98.0
+            ],
+            "se": 3.9049214078032484
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 92.0,
+            "ci95": [
+              84.0,
+              98.0
+            ],
+            "se": 3.9049214078032484
+          }
+        },
+        "100": {
+          "archived/lower": {
+            "estimate": 78.0,
+            "ci95": [
+              66.0,
+              88.0
+            ],
+            "se": 5.8977563015895536
+          },
+          "archived/upper": {
+            "estimate": 78.0,
+            "ci95": [
+              66.0,
+              88.0
+            ],
+            "se": 5.8977563015895536
+          },
+          "clean_exit/lower": {
+            "estimate": 54.0,
+            "ci95": [
+              40.0,
+              68.0
+            ],
+            "se": 7.044555728826457
+          },
+          "clean_exit/upper": {
+            "estimate": 54.0,
+            "ci95": [
+              40.0,
+              68.0
+            ],
+            "se": 7.044555728826457
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 90.0,
+            "ci95": [
+              80.0,
+              98.0
+            ],
+            "se": 4.278387572441515
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 90.0,
+            "ci95": [
+              80.0,
+              98.0
+            ],
+            "se": 4.278387572441515
+          }
+        }
+      },
+      "task_clusters": 250,
+      "replicates": 10000,
+      "seed": 42,
+      "interpretation": "CI for confirmed success or the explicitly named unknown-as-success endpoint"
+    },
+    "robo_offline": {
+      "aggregate": {
+        "archived/lower": {
+          "estimate": 51.07142857142857,
+          "ci95": [
+            49.10267857142857,
+            53.035714285714285
+          ],
+          "se": 1.0378705351912394
+        },
+        "archived/upper": {
+          "estimate": 51.07142857142857,
+          "ci95": [
+            49.10267857142857,
+            53.035714285714285
+          ],
+          "se": 1.0378705351912394
+        },
+        "clean_exit/lower": {
+          "estimate": 28.035714285714285,
+          "ci95": [
+            27.321428571428573,
+            28.57142857142857
+          ],
+          "se": 0.298645710573417
+        },
+        "clean_exit/upper": {
+          "estimate": 28.035714285714285,
+          "ci95": [
+            27.321428571428573,
+            28.57142857142857
+          ],
+          "se": 0.298645710573417
+        },
+        "anytime_incumbent/lower": {
+          "estimate": 51.24999999999999,
+          "ci95": [
+            49.28571428571429,
+            53.214285714285715
+          ],
+          "se": 1.00488644259968
+        },
+        "anytime_incumbent/upper": {
+          "estimate": 51.24999999999999,
+          "ci95": [
+            49.28571428571429,
+            53.214285714285715
+          ],
+          "se": 1.00488644259968
+        }
+      },
+      "by_stratum": {
+        "easy": {
+          "archived/lower": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          },
+          "archived/upper": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          },
+          "clean_exit/lower": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          },
+          "clean_exit/upper": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 98.75,
+            "ci95": [
+              96.25,
+              100.0
+            ],
+            "se": 1.2206670319134048
+          }
+        },
+        "hard_high_speedup": {
+          "archived/lower": {
+            "estimate": 37.5,
+            "ci95": [
+              30.0,
+              46.25
+            ],
+            "se": 4.177325159587639
+          },
+          "archived/upper": {
+            "estimate": 37.5,
+            "ci95": [
+              30.0,
+              46.25
+            ],
+            "se": 4.177325159587639
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 38.75,
+            "ci95": [
+              31.25,
+              46.25
+            ],
+            "se": 3.7569134670970166
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 38.75,
+            "ci95": [
+              31.25,
+              46.25
+            ],
+            "se": 3.7569134670970166
+          }
+        },
+        "hard_multiagent": {
+          "archived/lower": {
+            "estimate": 6.25,
+            "ci95": [
+              1.25,
+              11.25
+            ],
+            "se": 2.4314277562974005
+          },
+          "archived/upper": {
+            "estimate": 6.25,
+            "ci95": [
+              1.25,
+              11.25
+            ],
+            "se": 2.4314277562974005
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 6.25,
+            "ci95": [
+              1.25,
+              11.25
+            ],
+            "se": 2.4314277562974005
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 6.25,
+            "ci95": [
+              1.25,
+              11.25
+            ],
+            "se": 2.4314277562974005
+          }
+        },
+        "hard_optimization": {
+          "archived/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "archived/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          }
+        },
+        "hard_station": {
+          "archived/lower": {
+            "estimate": 68.75,
+            "ci95": [
+              63.74999999999999,
+              73.75
+            ],
+            "se": 2.413240530357622
+          },
+          "archived/upper": {
+            "estimate": 68.75,
+            "ci95": [
+              63.74999999999999,
+              73.75
+            ],
+            "se": 2.413240530357622
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 68.75,
+            "ci95": [
+              63.74999999999999,
+              73.75
+            ],
+            "se": 2.413240530357622
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 68.75,
+            "ci95": [
+              63.74999999999999,
+              73.75
+            ],
+            "se": 2.413240530357622
+          }
+        },
+        "hard_temporal": {
+          "archived/lower": {
+            "estimate": 48.75,
+            "ci95": [
+              40.0,
+              57.49999999999999
+            ],
+            "se": 4.513989593220699
+          },
+          "archived/upper": {
+            "estimate": 48.75,
+            "ci95": [
+              40.0,
+              57.49999999999999
+            ],
+            "se": 4.513989593220699
+          },
+          "clean_exit/lower": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "clean_exit/upper": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "se": 0.0
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 48.75,
+            "ci95": [
+              40.0,
+              57.49999999999999
+            ],
+            "se": 4.513989593220699
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 48.75,
+            "ci95": [
+              40.0,
+              57.49999999999999
+            ],
+            "se": 4.513989593220699
+          }
+        },
+        "medium": {
+          "archived/lower": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          },
+          "archived/upper": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          },
+          "clean_exit/lower": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          },
+          "clean_exit/upper": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          },
+          "anytime_incumbent/lower": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          },
+          "anytime_incumbent/upper": {
+            "estimate": 97.5,
+            "ci95": [
+              93.75,
+              100.0
+            ],
+            "se": 1.6913626326517077
+          }
+        }
+      },
+      "task_clusters": 140,
+      "replicates": 10000,
+      "seed": 42,
+      "interpretation": "CI for confirmed success or the explicitly named unknown-as-success endpoint"
+    }
+  },
+  "main_text_pddl_policy": "anytime_incumbent",
+  "main_figure_labels": [
+    "Planner",
+    "PDDL2.1",
+    "CP-SAT"
+  ],
+  "main_figure_provenance": {
+    "figure3_pddl": "fixed_final_pddl_replay_confirmed_success",
+    "figure4_offline_pddl": "fixed_final_pddl_replay_confirmed_success",
+    "figure4_online": "retained_full_episodes_true_event_validation",
+    "policy_selection": "post_run"
+  },
+  "aggregates": {
+    "AsyncPlan-XXL, main": {
+      "archived": {
+        "n": 2400,
+        "success": 663,
+        "unscorable": 0,
+        "lower_percent": 27.625,
+        "upper_percent": 27.625
+      },
+      "clean_exit": {
+        "n": 2400,
+        "success": 191,
+        "unscorable": 0,
+        "lower_percent": 7.958333333333333,
+        "upper_percent": 7.958333333333333
+      },
+      "anytime_incumbent": {
+        "n": 2400,
+        "success": 739,
+        "unscorable": 0,
+        "lower_percent": 30.791666666666668,
+        "upper_percent": 30.791666666666668
+      }
+    },
+    "AsyncPlan-XXL, strong model": {
+      "archived": {
+        "n": 250,
+        "success": 205,
+        "unscorable": 0,
+        "lower_percent": 82.0,
+        "upper_percent": 82.0
+      },
+      "clean_exit": {
+        "n": 250,
+        "success": 168,
+        "unscorable": 0,
+        "lower_percent": 67.2,
+        "upper_percent": 67.2
+      },
+      "anytime_incumbent": {
+        "n": 250,
+        "success": 233,
+        "unscorable": 0,
+        "lower_percent": 93.2,
+        "upper_percent": 93.2
+      }
+    },
+    "Direct, zero retry": {
+      "archived": {
+        "n": 1000,
+        "success": 43,
+        "unscorable": 0,
+        "lower_percent": 4.3,
+        "upper_percent": 4.3
+      },
+      "clean_exit": {
+        "n": 1000,
+        "success": 5,
+        "unscorable": 0,
+        "lower_percent": 0.5,
+        "upper_percent": 0.5
+      },
+      "anytime_incumbent": {
+        "n": 1000,
+        "success": 54,
+        "unscorable": 0,
+        "lower_percent": 5.4,
+        "upper_percent": 5.4
+      }
+    },
+    "Direct, three retries (five sizes)": {
+      "archived": {
+        "n": 1000,
+        "success": 254,
+        "unscorable": 0,
+        "lower_percent": 25.4,
+        "upper_percent": 25.4
+      },
+      "clean_exit": {
+        "n": 1000,
+        "success": 72,
+        "unscorable": 0,
+        "lower_percent": 7.2,
+        "upper_percent": 7.2
+      },
+      "anytime_incumbent": {
+        "n": 1000,
+        "success": 275,
+        "unscorable": 0,
+        "lower_percent": 27.5,
+        "upper_percent": 27.5
+      }
+    },
+    "Few-shot, 0 exemplars": {
+      "archived": {
+        "n": 450,
+        "success": 133,
+        "unscorable": 0,
+        "lower_percent": 29.555555555555557,
+        "upper_percent": 29.555555555555557
+      },
+      "clean_exit": {
+        "n": 450,
+        "success": 59,
+        "unscorable": 0,
+        "lower_percent": 13.11111111111111,
+        "upper_percent": 13.11111111111111
+      },
+      "anytime_incumbent": {
+        "n": 450,
+        "success": 151,
+        "unscorable": 0,
+        "lower_percent": 33.55555555555556,
+        "upper_percent": 33.55555555555556
+      }
+    },
+    "Few-shot, 1 exemplars": {
+      "archived": {
+        "n": 450,
+        "success": 174,
+        "unscorable": 3,
+        "lower_percent": 38.666666666666664,
+        "upper_percent": 39.333333333333336
+      },
+      "clean_exit": {
+        "n": 450,
+        "success": 83,
+        "unscorable": 0,
+        "lower_percent": 18.444444444444443,
+        "upper_percent": 18.444444444444443
+      },
+      "anytime_incumbent": {
+        "n": 450,
+        "success": 200,
+        "unscorable": 3,
+        "lower_percent": 44.44444444444444,
+        "upper_percent": 45.111111111111114
+      }
+    },
+    "Few-shot, 2 exemplars": {
+      "archived": {
+        "n": 450,
+        "success": 165,
+        "unscorable": 0,
+        "lower_percent": 36.666666666666664,
+        "upper_percent": 36.666666666666664
+      },
+      "clean_exit": {
+        "n": 450,
+        "success": 90,
+        "unscorable": 0,
+        "lower_percent": 20.0,
+        "upper_percent": 20.0
+      },
+      "anytime_incumbent": {
+        "n": 450,
+        "success": 192,
+        "unscorable": 0,
+        "lower_percent": 42.666666666666664,
+        "upper_percent": 42.666666666666664
+      }
+    },
+    "AsyncHow, saved-plan makespan": {
+      "archived": {
+        "n": 1280,
+        "success": 929,
+        "unscorable": 0,
+        "lower_percent": 72.578125,
+        "upper_percent": 72.578125
+      },
+      "clean_exit": {
+        "n": 1280,
+        "success": 739,
+        "unscorable": 0,
+        "lower_percent": 57.734375,
+        "upper_percent": 57.734375
+      },
+      "anytime_incumbent": {
+        "n": 1280,
+        "success": 1014,
+        "unscorable": 0,
+        "lower_percent": 79.21875,
+        "upper_percent": 79.21875
+      }
+    },
+    "Robotouille, simulator success": {
+      "archived": {
+        "n": 40,
+        "success": 7,
+        "unscorable": 0,
+        "lower_percent": 17.5,
+        "upper_percent": 17.5
+      },
+      "clean_exit": {
+        "n": 40,
+        "success": 0,
+        "unscorable": 0,
+        "lower_percent": 0.0,
+        "upper_percent": 0.0
+      },
+      "anytime_incumbent": {
+        "n": 40,
+        "success": 4,
+        "unscorable": 0,
+        "lower_percent": 10.0,
+        "upper_percent": 10.0
+      }
+    },
+    "Robo Challenge, offline": {
+      "archived": {
+        "n": 560,
+        "success": 286,
+        "unscorable": 0,
+        "lower_percent": 51.07142857142857,
+        "upper_percent": 51.07142857142857
+      },
+      "clean_exit": {
+        "n": 560,
+        "success": 157,
+        "unscorable": 0,
+        "lower_percent": 28.035714285714285,
+        "upper_percent": 28.035714285714285
+      },
+      "anytime_incumbent": {
+        "n": 560,
+        "success": 287,
+        "unscorable": 0,
+        "lower_percent": 51.25,
+        "upper_percent": 51.25
+      }
+    }
+  },
+  "joint_diagnostic_success": {
+    "all_five_scorable": {
+      "archived": {
+        "n": 823,
+        "success": 426,
+        "unscorable": 0,
+        "lower_percent": 51.76184690157959,
+        "upper_percent": 51.76184690157959
+      },
+      "clean_exit": {
+        "n": 823,
+        "success": 138,
+        "unscorable": 0,
+        "lower_percent": 16.767922235722963,
+        "upper_percent": 16.767922235722963
+      },
+      "anytime_incumbent": {
+        "n": 823,
+        "success": 506,
+        "unscorable": 0,
+        "lower_percent": 61.482381530984206,
+        "upper_percent": 61.482381530984206
+      }
+    },
+    "all_five_pass": {
+      "archived": {
+        "n": 400,
+        "success": 335,
+        "unscorable": 0,
+        "lower_percent": 83.75,
+        "upper_percent": 83.75
+      },
+      "clean_exit": {
+        "n": 400,
+        "success": 112,
+        "unscorable": 0,
+        "lower_percent": 28.0,
+        "upper_percent": 28.0
+      },
+      "anytime_incumbent": {
+        "n": 400,
+        "success": 400,
+        "unscorable": 0,
+        "lower_percent": 100.0,
+        "upper_percent": 100.0
+      }
+    }
+  },
+  "primary_table_rows": {
+    "tab:asyncplanxxl_scaling_results": [
+      "Model & 5 & 10 & 15 & 20 & 30 & 40 & 50 & 60 & 70 & 80 & 90 & 100 & Avg. \\\\",
+      "Gemini 3 Flash & 96.0 & 94.0 & 100.0 & 98.0 & 98.0 & 94.0 & 94.0 & 92.0 & 84.0 & 90.0 & 84.0 & 80.0 & 92.0 \\\\",
+      "GPT-5-mini & 98.0 & 100.0 & 98.0 & 96.0 & 96.0 & 84.0 & 66.0 & 72.0 & 56.0 & 52.0 & 18.0 & 12.0 & 70.7 \\\\",
+      "DeepSeek-V4-Flash & 98.0 & 98.0 & 100.0 & 100.0 & 100.0 & 92.0 & 96.0 & 94.0 & 74.0 & 56.0 & 20.0 & 10.0 & 78.2 \\\\",
+      "Qwen3.6 35B A3B & 98.0 & 84.0 & 98.0 & 100.0 & 94.0 & 86.0 & 80.0 & 88.0 & 82.0 & 82.0 & 62.0 & 76.0 & 85.8 \\\\",
+      "Gemini 3 Flash & 72.0 & 88.0 & 80.0 & 84.0 & 6.0 & 42.0 & 54.0 & 54.0 & 34.0 & 42.0 & 12.0 & 10.0 & 48.2 \\\\",
+      "GPT-5-mini & 42.0 & 56.0 & 46.0 & 36.0 & 22.0 & 22.0 & 30.0 & 10.0 & 4.0 & 0.0 & 0.0 & 0.0 & 22.3 \\\\",
+      "DeepSeek-V4-Flash & 66.0 & 64.0 & 60.0 & 54.0 & 48.0 & 48.0 & 44.0 & 30.0 & 34.0 & 30.0 & 16.0 & 26.0 & 43.3 \\\\",
+      "Qwen3.6 35B A3B & 30.0 & 20.0 & 18.0 & 12.0 & 4.0 & 4.0 & 2.0 & 6.0 & 4.0 & 6.0 & 6.0 & 0.0 & 9.3 \\\\",
+      "Gemini 3 Flash & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 96.0 & 98.0 & 100.0 & 92.0 & 96.0 & 94.0 & 94.0 & 97.3 \\\\",
+      "GPT-5-mini & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 96.0 & 98.0 & 96.0 & 82.0 & 76.0 & 44.0 & 40.0 & 85.8 \\\\",
+      "DeepSeek-V4-Flash & 94.0 & 100.0 & 100.0 & 100.0 & 100.0 & 96.0 & 98.0 & 98.0 & 94.0 & 98.0 & 92.0 & 96.0 & 97.2 \\\\",
+      "Qwen3.6 35B A3B & 84.0 & 98.0 & 94.0 & 98.0 & 98.0 & 92.0 & 96.0 & 100.0 & 94.0 & 100.0 & 94.0 & 100.0 & 95.7 \\\\"
+    ],
+    "tab:asyncplanxxl_makespan_results": [
+      "Model & 5 & 10 & 15 & 20 & 30 & 40 & 50 & 60 & 70 & 80 & 90 & 100 & Avg. \\\\",
+      "Gemini 3 Flash & 96.0 & 94.0 & 100.0 & 98.0 & 98.0 & 96.0 & 94.0 & 96.0 & 90.0 & 94.0 & 88.0 & 84.0 & 94.0 \\\\",
+      "GPT-5-mini & 98.0 & 100.0 & 100.0 & 96.0 & 98.0 & 90.0 & 76.0 & 86.0 & 82.0 & 78.0 & 58.0 & 50.0 & 84.3 \\\\",
+      "DeepSeek-V4-Flash & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 98.0 & 98.0 & 78.0 & 62.0 & 20.0 & 16.0 & 80.7 \\\\",
+      "Qwen3.6 35B A3B & 98.0 & 84.0 & 98.0 & 100.0 & 94.0 & 90.0 & 88.0 & 88.0 & 84.0 & 90.0 & 68.0 & 80.0 & 88.5 \\\\",
+      "Gemini 3 Flash & 76.0 & 96.0 & 86.0 & 92.0 & 6.0 & 44.0 & 64.0 & 56.0 & 38.0 & 52.0 & 26.0 & 26.0 & 55.2 \\\\",
+      "GPT-5-mini & 70.0 & 66.0 & 56.0 & 40.0 & 26.0 & 34.0 & 50.0 & 38.0 & 20.0 & 24.0 & 10.0 & 10.0 & 37.0 \\\\",
+      "DeepSeek-V4-Flash & 82.0 & 80.0 & 66.0 & 58.0 & 52.0 & 56.0 & 64.0 & 48.0 & 48.0 & 42.0 & 40.0 & 44.0 & 56.7 \\\\",
+      "Qwen3.6 35B A3B & 54.0 & 44.0 & 42.0 & 40.0 & 14.0 & 4.0 & 2.0 & 10.0 & 14.0 & 10.0 & 6.0 & 0.0 & 20.0 \\\\",
+      "Gemini 3 Flash & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 98.0 & 100.0 & 96.0 & 100.0 & 96.0 & 96.0 & 98.5 \\\\",
+      "GPT-5-mini & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 98.0 & 100.0 & 96.0 & 98.0 & 88.0 & 86.0 & 96.8 \\\\",
+      "DeepSeek-V4-Flash & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 98.0 & 100.0 & 96.0 & 100.0 & 96.0 & 100.0 & 98.8 \\\\",
+      "Qwen3.6 35B A3B & 98.0 & 100.0 & 100.0 & 100.0 & 100.0 & 98.0 & 98.0 & 100.0 & 96.0 & 100.0 & 96.0 & 100.0 & 98.8 \\\\"
+    ],
+    "tab:async_robo_full_results": [
+      "& \\multicolumn{3}{c}{\\textbf{AsyncHow: makespan accuracy}} & \\multicolumn{3}{c}{\\textbf{Robotouille: simulator success}} \\\\",
+      "Gemini-3-flash & 88.75 & 95.94 & 96.88 & 0.0 & 10.0 & 0.0 \\\\",
+      "GPT-5-mini & 96.56 & 85.00 & 97.50 & 0.0 & 10.0 & 0.0 \\\\",
+      "DeepSeek-V4-Flash & 96.56 & 80.00 & 98.44 & 0.0 & 10.0 & 0.0 \\\\",
+      "Qwen3.6 35B A3B & 95.63 & 55.94 & 97.19 & 0.0 & 10.0 & 0.0 \\\\"
+    ],
+    "tab:robo_challenge_combined": [
+      "Model & Off. Planner & Off. PDDL & Off. CP & On. Planner & On. PDDL & On. CP & On. repair \\\\",
+      "Gemini 3 Flash & 40.7 & 52.9 & 100.0 & 15.0 & 1.4 & 71.4 & 82.9 \\\\",
+      "GPT-5-mini & 73.6 & 55.7 & 99.3 & 33.6 & 0.0 & 25.0 & 80.7 \\\\",
+      "DeepSeek-V4-Flash & 17.1 & 27.9 & 97.9 & 4.3 & 0.0 & 3.6 & 80.7 \\\\",
+      "Qwen3.6 35B A3B & 59.3 & 68.6 & 97.9 & 27.9 & 0.0 & 66.4 & 82.1 \\\\",
+      "Average & 47.7 & 51.2 & 98.8 & 20.2 & 0.4 & 41.6 & 81.6 \\\\"
+    ],
+    "tab:robo_challenge_per_split": [
+      "Split & Planner & PDDL2.1 & CP-SAT \\\\",
+      "Easy & 100.0 & 98.8 & 100.0 \\\\",
+      "Hard High Speedup & 26.2 & 38.8 & 96.2 \\\\",
+      "Hard Multiagent & 27.5 & 6.2 & 97.5 \\\\",
+      "Hard Optimization & 3.8 & 0.0 & 100.0 \\\\",
+      "Hard Station & 41.2 & 68.8 & 97.5 \\\\",
+      "Hard Temporal & 58.8 & 48.8 & 100.0 \\\\",
+      "Medium & 76.2 & 97.5 & 100.0 \\\\",
+      "Average & 47.7 & 51.2 & 98.8 \\\\",
+      "Easy & 66.2 & 0.0 & 70.0 \\\\",
+      "Hard High Speedup & 8.8 & 0.0 & 55.0 \\\\",
+      "Hard Multiagent & 1.2 & 0.0 & 56.2 \\\\",
+      "Hard Optimization & 0.0 & 0.0 & 0.0 \\\\",
+      "Hard Station & 18.8 & 1.2 & 52.5 \\\\",
+      "Hard Temporal & 8.8 & 1.2 & 0.0 \\\\",
+      "Medium & 37.5 & 0.0 & 57.5 \\\\",
+      "Average & 20.2 & 0.4 & 41.6 \\\\"
+    ],
+    "tab:stepwise-diagnostics": [
+      "Actions & Planner recall & PDDL recall & CP recall & Planner obj. & PDDL obj. & CP obj. \\\\",
+      "5 & 100.0 [100.0] & 99.2 [77.0] & 95.0 [100.0] & 97.5 & 70.5 & 98.0 \\\\",
+      "10 & 99.4 [95.0] & 100.0 [77.5] & 99.5 [100.0] & 94.5 & 71.5 & 100.0 \\\\",
+      "15 & 100.0 [99.5] & 99.2 [73.0] & 98.5 [100.0] & 99.5 & 62.5 & 100.0 \\\\",
+      "20 & 100.0 [99.5] & 99.7 [74.5] & 99.5 [100.0] & 98.5 & 57.5 & 100.0 \\\\",
+      "30 & 100.0 [98.0] & 99.2 [65.0] & 99.5 [100.0] & 97.5 & 24.5 & 100.0 \\\\",
+      "40 & 99.3 [96.5] & 99.3 [61.0] & 99.0 [100.0] & 93.5 & 34.5 & 98.0 \\\\",
+      "50 & 98.0 [94.5] & 98.4 [62.5] & 99.5 [100.0] & 89.0 & 45.0 & 98.0 \\\\",
+      "60 & 98.6 [94.0] & 98.6 [49.0] & 100.0 [100.0] & 92.0 & 38.0 & 100.0 \\\\",
+      "70 & 99.7 [90.0] & 96.7 [52.0] & 99.5 [100.0] & 83.5 & 30.0 & 96.0 \\\\",
+      "80 & 99.8 [85.5] & 96.0 [48.5] & 100.0 [100.0] & 81.0 & 32.0 & 99.5 \\\\",
+      "90 & 99.8 [67.0] & 95.3 [48.0] & 100.0 [99.5] & 58.5 & 20.5 & 94.0 \\\\",
+      "100 & 99.9 [67.0] & 94.5 [43.5] & 100.0 [99.5] & 57.5 & 20.0 & 95.5 \\\\"
+    ],
+    "tab:strong_model_scaling": [
+      "Method & Model & 10 & 30 & 50 & 70 & 100 & Avg. \\\\",
+      "Planner & 4-model avg. & 94.0 & 97.0 & 84.0 & 74.0 & 44.5 & 78.7 \\\\",
+      "Planner & GPT-5.6 Sol & 100.0 & 100.0 & 98.0 & 94.0 & 98.0 & 98.0 \\\\",
+      "PDDL2.1 & 4-model avg. & 57.0 & 20.0 & 32.5 & 19.0 & 9.0 & 27.5 \\\\",
+      "PDDL2.1 & GPT-5.6 Sol & 98.0 & 90.0 & 96.0 & 92.0 & 90.0 & 93.2 \\\\",
+      "CP-SAT & 4-model avg. & 99.5 & 99.5 & 97.5 & 90.5 & 82.5 & 93.9 \\\\",
+      "CP-SAT & GPT-5.6 Sol & 100.0 & 100.0 & 96.0 & 94.0 & 100.0 & 98.0 \\\\"
+    ],
+    "tab:fewshot_pddl": [
+      "Model & Actions & 0-shot & 1-shot & 2-shot \\\\",
+      "Gemini 3 Flash & 10 & 76.0 & 66.0 & 62.0 \\\\",
+      "Gemini 3 Flash & 50 & 6.0 & 44.0 & 64.0 \\\\",
+      "Gemini 3 Flash & 100 & 0.0 & 20.0 & 24.0 \\\\",
+      "GPT-5-mini & 10 & 56.0 & 68.0 & 66.0 \\\\",
+      "GPT-5-mini & 50 & 8.0 & 10.0 & 2.0 \\\\",
+      "GPT-5-mini & 100 & 0.0 & 0.0 & 0.0 \\\\",
+      "DeepSeek-V4-Flash & 10 & 74.0 & 98.0 & 90.0 \\\\",
+      "DeepSeek-V4-Flash & 50 & 52.0 & 62.0 & 56.0 \\\\",
+      "DeepSeek-V4-Flash & 100 & 30.0 & 32.0 & 20.0 \\\\",
+      "Average &  & 33.6 & 44.4 & 42.7 \\\\"
+    ],
+    "tab:uncertainty": [
+      "Method & Plan acc. & 95\\% CI & SE \\\\",
+      "Planner & 81.7 & [80.2, 83.0] & 0.71 \\\\",
+      "PDDL2.1 & 30.8 & [29.2, 32.4] & 0.84 \\\\",
+      "CP-SAT & 94.0 & [92.8, 95.1] & 0.60 \\\\",
+      "Planner & 47.7 & [45.5, 49.8] & 1.09 \\\\",
+      "PDDL2.1 & 51.2 & [49.3, 53.2] & 1.00 \\\\",
+      "CP-SAT & 98.8 & [97.9, 99.5] & 0.44 \\\\",
+      "Planner & 20.2 & [17.9, 22.7] & 1.23 \\\\",
+      "PDDL2.1 & 0.4 & [0.0, 0.9] & 0.25 \\\\",
+      "CP-SAT & 41.6 & [39.6, 43.6] & 0.97 \\\\",
+      "State-aware repair & 81.6 & [78.8, 84.1] & 1.36 \\\\"
+    ]
+  },
+  "robo_primary_statistics": {
+    "task_clusters": 140,
+    "models": 4,
+    "aggregate": {
+      "Planner": {
+        "estimate": 47.67857142857143,
+        "ci95": [
+          45.535714285714285,
+          49.82142857142857
+        ],
+        "se": 1.092598350199117
+      },
+      "PDDL2.1": {
+        "estimate": 51.24999999999999,
+        "ci95": [
+          49.28571428571429,
+          53.214285714285715
+        ],
+        "se": 1.00488644259968
+      },
+      "CP-SAT": {
+        "estimate": 98.75,
+        "ci95": [
+          97.85714285714285,
+          99.46428571428572
+        ],
+        "se": 0.4430848821370702
+      }
+    },
+    "differences": {
+      "CP-SAT - PDDL2.1": {
+        "estimate": 47.5,
+        "ci95": [
+          45.357142857142854,
+          49.64285714285715
+        ],
+        "se": 1.135316991949635
+      },
+      "CP-SAT - Planner": {
+        "estimate": 51.07142857142857,
+        "ci95": [
+          48.74999999999999,
+          53.39285714285715
+        ],
+        "se": 1.210823088982843
+      },
+      "PDDL2.1 - Planner": {
+        "estimate": 3.571428571428564,
+        "ci95": [
+          0.8928571428571452,
+          6.25
+        ],
+        "se": 1.3620376104003935
+      }
+    },
+    "by_stratum": {
+      "easy": {
+        "Planner": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        },
+        "PDDL2.1": {
+          "estimate": 98.75,
+          "ci95": [
+            96.25,
+            100.0
+          ],
+          "se": 1.2206670319134043
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "hard_high_speedup": {
+        "Planner": {
+          "estimate": 26.25,
+          "ci95": [
+            22.5,
+            31.25
+          ],
+          "se": 2.1445332014835365
+        },
+        "PDDL2.1": {
+          "estimate": 38.75,
+          "ci95": [
+            31.25,
+            46.25
+          ],
+          "se": 3.7569134670970166
+        },
+        "CP-SAT": {
+          "estimate": 96.25,
+          "ci95": [
+            92.5,
+            100.0
+          ],
+          "se": 2.003677596294122
+        }
+      },
+      "hard_multiagent": {
+        "Planner": {
+          "estimate": 27.500000000000004,
+          "ci95": [
+            18.75,
+            36.25
+          ],
+          "se": 4.280296262364249
+        },
+        "PDDL2.1": {
+          "estimate": 6.25,
+          "ci95": [
+            1.25,
+            11.25
+          ],
+          "se": 2.4314277562974
+        },
+        "CP-SAT": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6860024450751785
+        }
+      },
+      "hard_optimization": {
+        "Planner": {
+          "estimate": 3.75,
+          "ci95": [
+            0.0,
+            7.5
+          ],
+          "se": 2.000477174393031
+        },
+        "PDDL2.1": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "se": 0.0
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "hard_station": {
+        "Planner": {
+          "estimate": 41.25,
+          "ci95": [
+            33.75,
+            47.5
+          ],
+          "se": 3.625031287476498
+        },
+        "PDDL2.1": {
+          "estimate": 68.75,
+          "ci95": [
+            63.74999999999999,
+            73.75
+          ],
+          "se": 2.4132405303576223
+        },
+        "CP-SAT": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.6651188760752627
+        }
+      },
+      "hard_temporal": {
+        "Planner": {
+          "estimate": 58.75,
+          "ci95": [
+            52.5,
+            65.0
+          ],
+          "se": 3.2189761827546213
+        },
+        "PDDL2.1": {
+          "estimate": 48.75,
+          "ci95": [
+            40.0,
+            57.49999999999999
+          ],
+          "se": 4.513989593220699
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      },
+      "medium": {
+        "Planner": {
+          "estimate": 76.25,
+          "ci95": [
+            71.25,
+            81.25
+          ],
+          "se": 2.7881311800061868
+        },
+        "PDDL2.1": {
+          "estimate": 97.5,
+          "ci95": [
+            93.75,
+            100.0
+          ],
+          "se": 1.691362632651707
+        },
+        "CP-SAT": {
+          "estimate": 100.0,
+          "ci95": [
+            100.0,
+            100.0
+          ],
+          "se": 0.0
+        }
+      }
+    },
+    "by_model": {
+      "Planner": [
+        40.714285714285715,
+        73.57142857142858,
+        17.142857142857142,
+        59.285714285714285
+      ],
+      "PDDL2.1": [
+        52.85714285714286,
+        55.714285714285715,
+        27.857142857142858,
+        68.57142857142857
+      ],
+      "CP-SAT": [
+        100.0,
+        99.28571428571429,
+        97.85714285714285,
+        97.85714285714285
+      ]
+    }
+  },
+  "outputs_sha256": {
+    "overleaf/tables/pddl_zero_retry_results.tex": "3ac90016c471c803bfb18915447c80c9c0a6f989eefdd9e5325ef34f2c708b81",
+    "docs/pddl_replay_fig3.pdf": "be8d962e506e0ef865d58547eb90d415afbd7c75ca1a098c560abf22cb8fc4bc",
+    "docs/pddl_replay_fig4.pdf": "41a2feed5ea5784812af30c43f50f8f535f2261dd444b2e3abe359d2a404cbba"
+  }
+}

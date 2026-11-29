@@ -1,2 +1,0 @@
-0.000: (do_research s1) [432000.000]
-432000.001: (decide_performance s2) [172800.000]

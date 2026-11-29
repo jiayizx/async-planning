@@ -1,0 +1,53 @@
+{
+  "model": "openai/gpt-5-mini",
+  "n_tasks": 140,
+  "n_success": 103,
+  "success_rate": 0.7357,
+  "avg_makespan_ratio": 1.0488,
+  "n_parse_error": 10,
+  "n_eval_error": 27,
+  "by_tag": {
+    "easy": {
+      "n": 20,
+      "n_success": 20,
+      "success_rate": 1.0,
+      "avg_makespan_ratio": 1.0
+    },
+    "medium": {
+      "n": 20,
+      "n_success": 20,
+      "success_rate": 1.0,
+      "avg_makespan_ratio": 1.0539
+    },
+    "hard_station": {
+      "n": 20,
+      "n_success": 18,
+      "success_rate": 0.9,
+      "avg_makespan_ratio": 1.0867
+    },
+    "hard_temporal": {
+      "n": 20,
+      "n_success": 20,
+      "success_rate": 1.0,
+      "avg_makespan_ratio": 1.019
+    },
+    "hard_multiagent": {
+      "n": 20,
+      "n_success": 8,
+      "success_rate": 0.4,
+      "avg_makespan_ratio": 1.1676
+    },
+    "hard_optimization": {
+      "n": 20,
+      "n_success": 0,
+      "success_rate": 0.0,
+      "avg_makespan_ratio": 0
+    },
+    "hard_high_speedup": {
+      "n": 20,
+      "n_success": 17,
+      "success_rate": 0.85,
+      "avg_makespan_ratio": 1.0392
+    }
+  }
+}

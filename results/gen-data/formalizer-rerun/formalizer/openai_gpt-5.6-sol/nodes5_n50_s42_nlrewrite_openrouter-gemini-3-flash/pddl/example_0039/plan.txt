@@ -1,5 +1,0 @@
-0.000: (remove_outer_clothing step5) [60.000]
-0.000: (watch_measurement_tutorial step3) [600.000]
-0.000: (locate_measuring_tape step1) [120.000]
-60.001: (measure_waist_and_hips step4) [180.000]
-600.001: (record_final_dimensions step2) [300.000]

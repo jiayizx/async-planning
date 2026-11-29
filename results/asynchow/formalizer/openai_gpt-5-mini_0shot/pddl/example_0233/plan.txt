@@ -1,3 +1,0 @@
-0.000: (do_step2_shampoo_only_roots) [120.000]
-0.000: (do_step1_cut_down_on_shampooing) [180.000]
-120.001: (do_step3_comb_in_shower) [300.000]

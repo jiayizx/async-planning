@@ -25,7 +25,7 @@ load_dotenv()
 
 from src.evaluation.accuracy_metrics import exact_match, parse_gold_seconds
 from src.evaluation.plan_validity import check_plan_validity
-from src.experiments.utils import build_llm_client, clean_question
+from src.experiments.utils import build_llm_client, clean_question, summarize_token_usage
 from src.llms.base import BaseLLM
 from src.method.cpsat_scheduler import parse_schedule_spec, solve_schedule
 
@@ -366,7 +366,7 @@ def run_task(llm_client: BaseLLM, eval_dataset, args: argparse.Namespace):
             jsonl_f.write(json.dumps(rec, indent=2, ensure_ascii=False) + "\n")
             jsonl_f.flush()
 
-    _save_summary(records, args)
+    _save_summary(records, args, llm_client)
     return records
 
 
@@ -385,7 +385,7 @@ def _save_example(schedule_dir: Path, idx: int, rec: dict) -> None:
             json.dump(rec["chat_history"], f, indent=2, ensure_ascii=False)
 
 
-def _save_summary(records: list[dict], args: argparse.Namespace) -> None:
+def _save_summary(records: list[dict], args: argparse.Namespace, llm_client=None) -> None:
     save_path = Path(args.save_path)
     correct = sum(1 for r in records if r["correct"])
     syntax_errors = sum(1 for r in records if r.get("error_type") == "syntax_error")
@@ -411,6 +411,7 @@ def _save_summary(records: list[dict], args: argparse.Namespace) -> None:
         "num_data_points": len(records),
         "plan_valid_rate": plan_valid_rate,
         "num_plan_valid": plan_valid_count if solved_with_graph else None,
+        "token_usage": summarize_token_usage(llm_client) if llm_client is not None else None,
     }
     with (save_path / "summary_results.json").open("w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2)

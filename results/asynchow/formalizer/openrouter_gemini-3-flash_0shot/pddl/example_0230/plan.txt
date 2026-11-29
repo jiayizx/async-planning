@@ -1,5 +1,0 @@
-0.000: (watch_out_fake_accounts step1) [60.000]
-60.001: (message_reddit step2) [120.000]
-60.001: (comment_facebook step3) [120.000]
-60.001: (comment_instagram step4) [120.000]
-60.001: (tweet_leah step5) [120.000]

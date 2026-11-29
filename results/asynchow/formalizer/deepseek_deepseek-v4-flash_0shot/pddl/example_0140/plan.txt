@@ -1,3 +1,0 @@
-0.000: (do_find_lab step1) [86400.000]
-0.000: (do_collect_samples step3) [3600.000]
-86400.001: (do_take_to_lab step2) [604800.000]

@@ -1,5 +1,0 @@
-0.000: (shower_hang) [600.000]
-0.000: (hang_item) [60.000]
-0.000: (buy_steamer) [600.000]
-600.001: (fill_steamer) [120.000]
-720.002: (steam_wrinkles) [600.000]

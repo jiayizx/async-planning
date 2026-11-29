@@ -1,5 +1,0 @@
-0.000: (do_search step1) [120.000]
-0.000: (do_search step5) [120.000]
-120.001: (do_drive step2) [1200.000]
-1320.002: (do_rent step3) [300.000]
-1620.003: (do_put_right_on step4) [30.000]

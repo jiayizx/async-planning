@@ -1,0 +1,5258 @@
+{
+  "87183a86e789a4f81286eba1b2e31d0583ba1fec7c3e3477dfbac87db5ad7a35:3d44b52858ecbee4e90c2c3facd646305fcec0ab93ed8f15e874bee0adce59f2": {
+    "step_actions": [
+      "send_invite",
+      "research_restaurant",
+      "create_chat",
+      "make_reservation",
+      "host_party"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Send out a group calendar invite",
+        "schema": "send_invite"
+      },
+      {
+        "step": 2,
+        "description": "Research a lively local restaurant",
+        "schema": "research_restaurant"
+      },
+      {
+        "step": 3,
+        "description": "Create a group chat for the initial introductions",
+        "schema": "create_chat"
+      },
+      {
+        "step": 4,
+        "description": "Call the restaurant to make a reservation",
+        "schema": "make_reservation"
+      },
+      {
+        "step": 5,
+        "description": "Host the dinner party and facilitate introductions",
+        "schema": "host_party"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "28a5462726d8d3609edd0d964ad3dbf5ada5a72ae8218b3c19a4ca117088195a:559546a98d6495172dc5dbe9457953fcef1972798a8f3d753c597dadf67e7aac": {
+    "step_actions": [
+      "look_up_numbers",
+      "record_speech",
+      "correct_errors",
+      "write_flashcards",
+      "memorize_numbers"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Look up the Finnish numbers 1-10 in a translation dictionary",
+        "schema": "look_up_numbers"
+      },
+      {
+        "step": 2,
+        "description": "Record yourself speaking the numbers to check pronunciation",
+        "schema": "record_speech"
+      },
+      {
+        "step": 3,
+        "description": "Listen back to the recording and correct any errors",
+        "schema": "correct_errors"
+      },
+      {
+        "step": 4,
+        "description": "Write out the numbers phonetically on flashcards",
+        "schema": "write_flashcards"
+      },
+      {
+        "step": 5,
+        "description": "Memorize the numbers 1-5",
+        "schema": "memorize_numbers"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "2c130524268e990e05ee7780660cabe236142b52d0a2478e59ef57d1532264f5:9c85d355726dbf4e5da651a3f6d358027f12c7013855433c759b212b593f4403": {
+    "step_actions": [
+      "tie_tassel",
+      "secure_hook",
+      "cut_cord",
+      "purchase_rope",
+      "locate_stud"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Tie the final decorative tassel at the bottom of the rope",
+        "schema": "tie_tassel"
+      },
+      {
+        "step": 2,
+        "description": "Secure the heavy-duty hook into the ceiling joist",
+        "schema": "secure_hook"
+      },
+      {
+        "step": 3,
+        "description": "Measure and cut four equal lengths of cotton cord",
+        "schema": "cut_cord"
+      },
+      {
+        "step": 4,
+        "description": "Purchase a spool of macrame rope from the craft store",
+        "schema": "purchase_rope"
+      },
+      {
+        "step": 5,
+        "description": "Locate a sturdy stud in the ceiling using a sensor",
+        "schema": "locate_stud"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "6f92175f6468302855a1c3995f6ed9258f54e462c5ed0da09a26840d58208add:0239c5eb98a58db676056e54c2b9f4350d2dd8edf842daffdf6d5892ed064434": {
+    "step_actions": [
+      "measure_grains",
+      "boil_water",
+      "whisk_grains",
+      "prepare_table",
+      "simmer_mixture"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Measure out the dry farina grains",
+        "schema": "measure_grains"
+      },
+      {
+        "step": 2,
+        "description": "Bring a pot of salted water to a boil",
+        "schema": "boil_water"
+      },
+      {
+        "step": 3,
+        "description": "Slowly whisk the grains into the boiling water",
+        "schema": "whisk_grains"
+      },
+      {
+        "step": 4,
+        "description": "Set the table and prepare the toppings",
+        "schema": "prepare_table"
+      },
+      {
+        "step": 5,
+        "description": "Simmer the mixture until thickened",
+        "schema": "simmer_mixture"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "c2b4005b8f3751d230e42f48949fef5d1c80524b63bfdab436a35432d5a4c3cb:362c455e6e7e6bd10bff4333e7411a7c6d1823b5c083c2a1b53f8c082df7d4f4": {
+    "step_actions": [
+      "season_steak",
+      "rest_steak",
+      "remove_packaging",
+      "pat_dry",
+      "sear_steak"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Season the steak generously with kosher salt",
+        "schema": "season_steak"
+      },
+      {
+        "step": 2,
+        "description": "Let the steak rest and reach room temperature",
+        "schema": "rest_steak"
+      },
+      {
+        "step": 3,
+        "description": "Remove the steak from its packaging",
+        "schema": "remove_packaging"
+      },
+      {
+        "step": 4,
+        "description": "Pat the surface of the meat dry with paper towels",
+        "schema": "pat_dry"
+      },
+      {
+        "step": 5,
+        "description": "Sear the steak in a hot cast-iron skillet",
+        "schema": "sear_steak"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "044d172b91bd075629ba88a7820667e0e434eeb99facd62b1b80d8d6c16b27e3:c79875527aa3e55dda501424f9d2f5e05988e2767bab3106f774f2a82de36cea": {
+    "step_actions": [
+      "slice_beef",
+      "chop_veg",
+      "sear_beef",
+      "simmer_sauce",
+      "saute_veg"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Slice the beef into thin strips",
+        "schema": "slice_beef"
+      },
+      {
+        "step": 2,
+        "description": "Chop the onions and mushrooms",
+        "schema": "chop_veg"
+      },
+      {
+        "step": 3,
+        "description": "Sear the beef in a hot skillet",
+        "schema": "sear_beef"
+      },
+      {
+        "step": 4,
+        "description": "Simmer everything together in the cream sauce",
+        "schema": "simmer_sauce"
+      },
+      {
+        "step": 5,
+        "description": "Saut\u00e9 the vegetables until softened",
+        "schema": "saute_veg"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "f4ba5d55951e6138acdec6c764a70d00590dfda1ce07d85b403dea122ea27e06:a599b53cf2c6b6813e9f4025c0c5c5ee87b5247c9bfd3ead0c5502ec37878249": {
+    "step_actions": [
+      "put_on_shoes",
+      "lock_door",
+      "grab_keys",
+      "open_garage",
+      "check_stove_lights"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Put on your shoes and tie the laces",
+        "schema": "put_on_shoes"
+      },
+      {
+        "step": 2,
+        "description": "Walk out the front door and lock it",
+        "schema": "lock_door"
+      },
+      {
+        "step": 3,
+        "description": "Grab your car keys from the hook",
+        "schema": "grab_keys"
+      },
+      {
+        "step": 4,
+        "description": "Open the garage door using the wall button",
+        "schema": "open_garage"
+      },
+      {
+        "step": 5,
+        "description": "Check that the stove and lights are turned off",
+        "schema": "check_stove_lights"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "edbad158059131063d6fbb01c76f1ac82c642772a03c03c371b074442d1b1776:66831636c2a123908002d270d9876748fc7e8c5781bd80599bec1288d06369f8": {
+    "step_actions": [
+      "put_on_clothes",
+      "text_neighbor",
+      "pack_bag",
+      "walk_across",
+      "ask_permission"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Put on your shoes and jacket",
+        "schema": "put_on_clothes"
+      },
+      {
+        "step": 2,
+        "description": "Text the neighbor's parents to see if they are home",
+        "schema": "text_neighbor"
+      },
+      {
+        "step": 3,
+        "description": "Pack a bag with snacks and toys",
+        "schema": "pack_bag"
+      },
+      {
+        "step": 4,
+        "description": "Walk across the street to their front door",
+        "schema": "walk_across"
+      },
+      {
+        "step": 5,
+        "description": "Ask your own parents for permission",
+        "schema": "ask_permission"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a5dcece8bcc66e75b52888b62c6781624f058fbb22e473dc626415c1c951097c:8a54c1ed30e3060a8f8385147e7671358424edf150d9926f7902a6d8ecbbce8d": {
+    "step_actions": [
+      "research_models",
+      "measure_wall",
+      "drive_to_store",
+      "purchase_tv",
+      "withdraw_cash"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research different models and read expert reviews",
+        "schema": "research_models"
+      },
+      {
+        "step": 2,
+        "description": "Measure the wall space in the living room",
+        "schema": "measure_wall"
+      },
+      {
+        "step": 3,
+        "description": "Drive to the electronics store",
+        "schema": "drive_to_store"
+      },
+      {
+        "step": 4,
+        "description": "Purchase the television and load it into the car",
+        "schema": "purchase_tv"
+      },
+      {
+        "step": 5,
+        "description": "Withdraw the necessary cash from the bank",
+        "schema": "withdraw_cash"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "de358f98f6efa648e2954ef5f29a29de29f0710099fa981f799a22489c6906de:42cd235217c77b5f9da955e7aa5616ce0e37c8234e98b33458a6c88cb79757e6": {
+    "step_actions": [
+      "purchase_pass",
+      "download_app",
+      "create_profile",
+      "withdraw_cash",
+      "find_bank"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase the pass at the transit kiosk",
+        "schema": "purchase_pass"
+      },
+      {
+        "step": 2,
+        "description": "Download the transit mobile app",
+        "schema": "download_app"
+      },
+      {
+        "step": 3,
+        "description": "Create a digital rider profile",
+        "schema": "create_profile"
+      },
+      {
+        "step": 4,
+        "description": "Withdraw cash from an ATM",
+        "schema": "withdraw_cash"
+      },
+      {
+        "step": 5,
+        "description": "Find a nearby bank branch",
+        "schema": "find_bank"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "3ac80d5ae9d91975b41cb6f683230e884bfd3f408395860f8d1ea8389a91f76b:7a23b20a0ebccd35dccae6a4df1cb4c10d64f6864c51a6508b296ec3c709c1bf": {
+    "step_actions": [
+      "take_shower",
+      "get_dressed",
+      "wake_up",
+      "pack_lunch",
+      "walk_to_bus"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Take a quick morning shower",
+        "schema": "take_shower"
+      },
+      {
+        "step": 2,
+        "description": "Get dressed in school clothes",
+        "schema": "get_dressed"
+      },
+      {
+        "step": 3,
+        "description": "Wake up and turn off the alarm",
+        "schema": "wake_up"
+      },
+      {
+        "step": 4,
+        "description": "Pack a healthy lunch",
+        "schema": "pack_lunch"
+      },
+      {
+        "step": 5,
+        "description": "Walk to the bus stop",
+        "schema": "walk_to_bus"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "f5a5c9c44a22948ed4aef36827be2b3985b5e9fcd95c02406d0e377a25e9e277:f108328e2f39216d8d86f230a06dd228b4aba5ea5b4e3cd52d0e5f96277aea42": {
+    "step_actions": [
+      "tape_paper",
+      "apply_varnish",
+      "sketch_horizon",
+      "sharpen_pencils",
+      "layer_washes"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Tape the watercolor paper to a drawing board",
+        "schema": "tape_paper"
+      },
+      {
+        "step": 2,
+        "description": "Apply a final protective varnish over the dried painting",
+        "schema": "apply_varnish"
+      },
+      {
+        "step": 3,
+        "description": "Sketch the horizon line and vanishing points",
+        "schema": "sketch_horizon"
+      },
+      {
+        "step": 4,
+        "description": "Sharpen a set of graphite pencils for detailing",
+        "schema": "sharpen_pencils"
+      },
+      {
+        "step": 5,
+        "description": "Layer the watercolor washes for the cabin walls and roof",
+        "schema": "layer_washes"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "c9aa7ce97df87e9014754bde189eeb7dc0e92ad123f6bf11d6138e053175f3a8:8dd524660001ce8a6b04193e0ff1de1d2f7b2a8bc502829c6f5a5e6e6096c4fb": {
+    "step_actions": [
+      "rinse_mouthwash",
+      "drink_water",
+      "brush_teeth",
+      "chew_gum",
+      "eat_meal"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Rinse with an alcohol-free mouthwash",
+        "schema": "rinse_mouthwash"
+      },
+      {
+        "step": 2,
+        "description": "Drink a large glass of water to hydrate",
+        "schema": "drink_water"
+      },
+      {
+        "step": 3,
+        "description": "Thoroughly brush teeth and tongue",
+        "schema": "brush_teeth"
+      },
+      {
+        "step": 4,
+        "description": "Chew on a piece of sugar-free menthol gum",
+        "schema": "chew_gum"
+      },
+      {
+        "step": 5,
+        "description": "Eat a meal containing fresh parsley or garlic-neutralizing foods",
+        "schema": "eat_meal"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a91d1e29e92dc75b5d3ccb88b43b218bf070a9c2777eeee1509e8e386f27afca:0490fe4af85601d63714668680465850d3f27dba9596c478df0567d7282e9970": {
+    "step_actions": [
+      "renew_license",
+      "purchase_bait",
+      "research_regulations",
+      "cast_line",
+      "load_gear"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Renew your annual fishing license",
+        "schema": "renew_license"
+      },
+      {
+        "step": 2,
+        "description": "Purchase fresh live bait from the tackle shop",
+        "schema": "purchase_bait"
+      },
+      {
+        "step": 3,
+        "description": "Research local fishing regulations and seasonal closures",
+        "schema": "research_regulations"
+      },
+      {
+        "step": 4,
+        "description": "Cast your line into the water at the lake",
+        "schema": "cast_line"
+      },
+      {
+        "step": 5,
+        "description": "Pack the cooler and load the gear into the truck",
+        "schema": "load_gear"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e8a474ae713e61c63b6a35b13f2eb3de9cf9ebbfd5ff269581bafb75270c2800:a3d7bba06bfa82d0d7661f07de0abe7860cf2f53e2a97bc4e399f7a91f0bf043": {
+    "step_actions": [
+      "centrifuge_biomass",
+      "refine_oil",
+      "harvest_microalgae",
+      "prepare_medium",
+      "solvent_extraction"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Centrifuge the algae biomass",
+        "schema": "centrifuge_biomass"
+      },
+      {
+        "step": 2,
+        "description": "Refine the extracted oil for purity",
+        "schema": "refine_oil"
+      },
+      {
+        "step": 3,
+        "description": "Harvest the microalgae from the bioreactor",
+        "schema": "harvest_microalgae"
+      },
+      {
+        "step": 4,
+        "description": "Prepare the nutrient growth medium",
+        "schema": "prepare_medium"
+      },
+      {
+        "step": 5,
+        "description": "Perform solvent extraction on the biomass",
+        "schema": "solvent_extraction"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "f5bc00efc76246e4be0d5ead089a54ff57c21e4a57bb16f9bff7240022fc3c19:8755f13118807ce673be01f912e41fb2fa8a0e2e6177062228af361314cefd78": {
+    "step_actions": [
+      "pour_yellow",
+      "locate_stick",
+      "prepare_workspace",
+      "add_red",
+      "purchase_colors"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pour a measured amount of yellow paint into a mixing bowl",
+        "schema": "pour_yellow"
+      },
+      {
+        "step": 2,
+        "description": "Locate a clean wooden stirring stick in the supply cabinet",
+        "schema": "locate_stick"
+      },
+      {
+        "step": 3,
+        "description": "Prepare the workspace with protective newspaper",
+        "schema": "prepare_workspace"
+      },
+      {
+        "step": 4,
+        "description": "Add a small drop of red pigment to the yellow paint",
+        "schema": "add_red"
+      },
+      {
+        "step": 5,
+        "description": "Purchase the primary paint colors from the art store",
+        "schema": "purchase_colors"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "6ce91039c9650afe90303a0d7a619ced76a4f3bf7e77888b540cc6b3e418ccb1:fe1c88aefae63da2e822d72ad9068daf6aef843000d95339656b9ff5827ccd8f": {
+    "step_actions": [
+      "install_lights",
+      "purchase_seeds",
+      "sow_seeds",
+      "transplant_seedlings",
+      "clear_space"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Install LED grow lights for winter use",
+        "schema": "install_lights"
+      },
+      {
+        "step": 2,
+        "description": "Research and purchase organic herb seeds",
+        "schema": "purchase_seeds"
+      },
+      {
+        "step": 3,
+        "description": "Sow seeds in starter trays and wait for germination",
+        "schema": "sow_seeds"
+      },
+      {
+        "step": 4,
+        "description": "Transplant seedlings into larger ceramic pots",
+        "schema": "transplant_seedlings"
+      },
+      {
+        "step": 5,
+        "description": "Clear a dedicated space on the sunny windowsill",
+        "schema": "clear_space"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "85e29a93742c07524712e9b7a1492d537b57c4b51b7b0550e0ac762f1d35f38d:8420a3619c9ad0abe67b90b3d35145b28a9d3195a0c8ffacfb33afe16a88f7b4": {
+    "step_actions": [
+      "saute_aromatics",
+      "simmer_curry",
+      "grind_spices",
+      "thaw_chicken",
+      "marinate_chicken"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Saut\u00e9 onions, ginger, and garlic",
+        "schema": "saute_aromatics"
+      },
+      {
+        "step": 2,
+        "description": "Simmer the chicken in the sauce",
+        "schema": "simmer_curry"
+      },
+      {
+        "step": 3,
+        "description": "Grind the whole spices into a powder",
+        "schema": "grind_spices"
+      },
+      {
+        "step": 4,
+        "description": "Thaw the frozen chicken",
+        "schema": "thaw_chicken"
+      },
+      {
+        "step": 5,
+        "description": "Marinate the chicken pieces",
+        "schema": "marinate_chicken"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "605eae44d7b883e6b463d59c8abff4cbd175075d2fbeec4b013e6e290fc3c5f4:6531c0a2971b5be5635dd378feb1097a64cd6b842c47b901119fc07388cecb49": {
+    "step_actions": [
+      "submit_application",
+      "enroll_program",
+      "complete_cpr",
+      "pass_radiography",
+      "pass_jurisprudence"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Submit final registration application to the State Board",
+        "schema": "submit_application"
+      },
+      {
+        "step": 2,
+        "description": "Enroll in a state-approved certificate program",
+        "schema": "enroll_program"
+      },
+      {
+        "step": 3,
+        "description": "Complete a mandatory Basic Life Support CPR course",
+        "schema": "complete_cpr"
+      },
+      {
+        "step": 4,
+        "description": "Attend and pass the dental radiography course",
+        "schema": "pass_radiography"
+      },
+      {
+        "step": 5,
+        "description": "Pass the Texas Jurisprudence Assessment exam",
+        "schema": "pass_jurisprudence"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "34522372e6c9971eda4de386a3bd723cf1a4d654f86d70ff48a3d24e392e02c9:838f280dc6d1c7d29f0cc1adc66fdc0b0200b62e13384348b7d6a61b481169df": {
+    "step_actions": [
+      "research_orgs",
+      "deliver_goods",
+      "register_child",
+      "design_flyers",
+      "collect_items"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research local non-profit organizations and volunteer opportunities",
+        "schema": "research_orgs"
+      },
+      {
+        "step": 2,
+        "description": "Deliver the final collection of donated goods to the community center",
+        "schema": "deliver_goods"
+      },
+      {
+        "step": 3,
+        "description": "Register your child for a specific neighborhood cleanup or donation drive",
+        "schema": "register_child"
+      },
+      {
+        "step": 4,
+        "description": "Design and print flyers to recruit other neighborhood kids",
+        "schema": "design_flyers"
+      },
+      {
+        "step": 5,
+        "description": "Set up a collection bin on the porch and gather items for one week",
+        "schema": "collect_items"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "cf173b5a5b9a79dd91d3862f1b1a27b4da0005aee204142314450a022a83377d:fdec81e94bda638ed5f0d2d2b2f2589e0150cd81aeb4177a9e0a6f161f1152fb": {
+    "step_actions": [
+      "soak_pieces",
+      "buff_metal",
+      "rinse_jewelry",
+      "prepare_workstation",
+      "scrub_crevices"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Soak the pieces in a warm soapy solution",
+        "schema": "soak_pieces"
+      },
+      {
+        "step": 2,
+        "description": "Buff the metal with a microfiber cloth",
+        "schema": "buff_metal"
+      },
+      {
+        "step": 3,
+        "description": "Rinse the jewelry under lukewarm water",
+        "schema": "rinse_jewelry"
+      },
+      {
+        "step": 4,
+        "description": "Prepare the cleaning workstation and tools",
+        "schema": "prepare_workstation"
+      },
+      {
+        "step": 5,
+        "description": "Gently scrub the crevices with a soft brush",
+        "schema": "scrub_crevices"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "42f20cfef27d753215051c70528e02a512a7fe604fefd0d4032f54572dfac837:cc89677367a6794d661f76f860d2a0a08d9d98ad1c406b9b8ad884b47ce9a805": {
+    "step_actions": [
+      "purchase_adapter",
+      "configure_ics",
+      "perform_connection_test",
+      "install_drivers",
+      "connect_hardware"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase a compatible USB Ethernet adapter",
+        "schema": "purchase_adapter"
+      },
+      {
+        "step": 2,
+        "description": "Configure the Internet Connection Sharing settings on your PC",
+        "schema": "configure_ics"
+      },
+      {
+        "step": 3,
+        "description": "Perform a connection test on the Wii console",
+        "schema": "perform_connection_test"
+      },
+      {
+        "step": 4,
+        "description": "Install the dial-up modem drivers on your laptop",
+        "schema": "install_drivers"
+      },
+      {
+        "step": 5,
+        "description": "Plug the adapter into the Wii and connect the crossover cable",
+        "schema": "connect_hardware"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "b3a13b3c256779414f02c6f5f18327c050e7889ca34b05146f4002c3b53dcb5d:98b8c0a098272e541b3e62c94da3564ab414e0bf5ebba5d48ba2cc37a8d6da50": {
+    "step_actions": [
+      "pour_mixture",
+      "measure_ingredients",
+      "melt_wax_oil",
+      "design_labels",
+      "apply_labels"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pour the mixture into small tins to set",
+        "schema": "pour_mixture"
+      },
+      {
+        "step": 2,
+        "description": "Measure out the beeswax pellets and carrier oil",
+        "schema": "measure_ingredients"
+      },
+      {
+        "step": 3,
+        "description": "Melt the wax and oil together in a double boiler",
+        "schema": "melt_wax_oil"
+      },
+      {
+        "step": 4,
+        "description": "Design and print custom labels for the containers",
+        "schema": "design_labels"
+      },
+      {
+        "step": 5,
+        "description": "Apply the labels to the finished tins",
+        "schema": "apply_labels"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a97d73551fef3efbe975527c96628b92c5ce07a633840b8a4facec67caab4e72:d16f60141f1d46acbf84e1d698d937f67342c8435ee3b3c1587902fa9cc7d7d7": {
+    "step_actions": [
+      "apply_varnish",
+      "source_cedar",
+      "assemble_hull",
+      "install_seats",
+      "sand_exterior"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Apply waterproof marine varnish",
+        "schema": "apply_varnish"
+      },
+      {
+        "step": 2,
+        "description": "Source and select cedar planks",
+        "schema": "source_cedar"
+      },
+      {
+        "step": 3,
+        "description": "Assemble the hull and gunwales",
+        "schema": "assemble_hull"
+      },
+      {
+        "step": 4,
+        "description": "Install the woven cane seats",
+        "schema": "install_seats"
+      },
+      {
+        "step": 5,
+        "description": "Sand the exterior surface",
+        "schema": "sand_exterior"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "45111ff2edb574f2bfc9414b5af080283f43cf0e85bda11153321dc37ac8e697:96a8ac7fa719af73cd40317a2914df7b589e14408077507be4168eb5bda2d1b6": {
+    "step_actions": [
+      "draw_face",
+      "twist_poodle",
+      "remove_balloon",
+      "inflate_balloon",
+      "select_marker"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Draw a face on the balloon with a marker",
+        "schema": "draw_face"
+      },
+      {
+        "step": 2,
+        "description": "Twist the inflated segments into a poodle shape",
+        "schema": "twist_poodle"
+      },
+      {
+        "step": 3,
+        "description": "Remove a fresh balloon from the package",
+        "schema": "remove_balloon"
+      },
+      {
+        "step": 4,
+        "description": "Inflate the balloon using a hand pump",
+        "schema": "inflate_balloon"
+      },
+      {
+        "step": 5,
+        "description": "Select a colored marker from the craft bin",
+        "schema": "select_marker"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "79e3956281174a4bd09cc013d6324f79c354f37dfc9c1e7aa7582d56c4b9a7f4:5024b060489c42133374c1b935dc4e4aa8d83c7565a1a01243c781b632b9f0ea": {
+    "step_actions": [
+      "reflect_memory",
+      "draft_opening",
+      "check_rhythm",
+      "select_theme",
+      "expand_metaphors"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Reflect on a personal memory for inspiration",
+        "schema": "reflect_memory"
+      },
+      {
+        "step": 2,
+        "description": "Draft the opening stanza on a notepad",
+        "schema": "draft_opening"
+      },
+      {
+        "step": 3,
+        "description": "Read the completed poem aloud to check the rhythm",
+        "schema": "check_rhythm"
+      },
+      {
+        "step": 4,
+        "description": "Select a central theme or emotion",
+        "schema": "select_theme"
+      },
+      {
+        "step": 5,
+        "description": "Expand the draft with sensory metaphors",
+        "schema": "expand_metaphors"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "44831aa29ee651cd78eff0545857c72c58caea47645e4ff57935c8d91a73fc20:5657ba80aaded1639f3388c4ff782a20687080237eb56e581fef0dfe8dc8d7eb": {
+    "step_actions": [
+      "walk_to_post_office",
+      "check_balance",
+      "affix_stamps",
+      "locate_wallet_keys",
+      "purchase_stamps"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Walk to the post office",
+        "schema": "walk_to_post_office"
+      },
+      {
+        "step": 2,
+        "description": "Check the balance on your debit card",
+        "schema": "check_balance"
+      },
+      {
+        "step": 3,
+        "description": "Affix the stamps to your envelopes",
+        "schema": "affix_stamps"
+      },
+      {
+        "step": 4,
+        "description": "Locate your wallet and keys",
+        "schema": "locate_wallet_keys"
+      },
+      {
+        "step": 5,
+        "description": "Purchase a book of stamps from the clerk",
+        "schema": "purchase_stamps"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "128334c44ed40c708da23d018f52131db371a6b68dcfbb018e80430fd03e5c65:effde78b9ddb1de33e584b4cc256cda7e6130a08c438dcc4c8939f44249e66b2": {
+    "step_actions": [
+      "research_health_needs",
+      "purchase_supplies",
+      "contact_vet",
+      "conduct_grooming_check",
+      "attend_consultation"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research specific health needs of the Manx breed",
+        "schema": "research_health_needs"
+      },
+      {
+        "step": 2,
+        "description": "Purchase high-quality feline nutrition and grooming tools",
+        "schema": "purchase_supplies"
+      },
+      {
+        "step": 3,
+        "description": "Contact a veterinarian specializing in Manx Syndrome",
+        "schema": "contact_vet"
+      },
+      {
+        "step": 4,
+        "description": "Conduct a thorough physical grooming and spinal check",
+        "schema": "conduct_grooming_check"
+      },
+      {
+        "step": 5,
+        "description": "Schedule and attend an initial wellness consultation",
+        "schema": "attend_consultation"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "34db184ededd2cc348af731da7532d2920e045851e45815b88c723bffcefbafe:ace13dfbbdefbf1be949d0f78f68f196dd8d2cc5183865555083e30dd4c811b8": {
+    "step_actions": [
+      "pound_meat",
+      "whisk_eggs",
+      "dip_meat",
+      "prepare_station",
+      "coat_and_fry"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pound the meat thin with a mallet",
+        "schema": "pound_meat"
+      },
+      {
+        "step": 2,
+        "description": "Whisk eggs with garlic and parsley",
+        "schema": "whisk_eggs"
+      },
+      {
+        "step": 3,
+        "description": "Dip the meat into the egg mixture",
+        "schema": "dip_meat"
+      },
+      {
+        "step": 4,
+        "description": "Prepare the breading station with breadcrumbs",
+        "schema": "prepare_station"
+      },
+      {
+        "step": 5,
+        "description": "Coat the meat in breadcrumbs and fry until golden",
+        "schema": "coat_and_fry"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "c715e159542da63cdc20308029f5e3ec6f1b293cbd494f57dfe5de6861ea43a2:fe97736f69b2e0fceafb5acf296456ad46aaa4b275c5018678bf92200102711b": {
+    "step_actions": [
+      "locate_tape",
+      "record_dimensions",
+      "watch_tutorial",
+      "measure_waist_hip",
+      "remove_clothing"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Locate a flexible measuring tape",
+        "schema": "locate_tape"
+      },
+      {
+        "step": 2,
+        "description": "Record the final dimensions on a chart",
+        "schema": "record_dimensions"
+      },
+      {
+        "step": 3,
+        "description": "Watch a tutorial on proper measurement techniques",
+        "schema": "watch_tutorial"
+      },
+      {
+        "step": 4,
+        "description": "Measure the waist and hip circumference",
+        "schema": "measure_waist_hip"
+      },
+      {
+        "step": 5,
+        "description": "Remove any bulky outer clothing",
+        "schema": "remove_clothing"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "ce87ce86c06c29005fae48b5c7657207e02024d2632dcdadd909f67df37f50e3:b2c603340fa2ec22c3495e79054c96c010e1bc64ff085046ffec041a5d233812": {
+    "step_actions": [
+      "wash_and_slice_fruit",
+      "pour_mixture",
+      "combine_juices",
+      "infuse_fruit",
+      "add_ice_rings"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Wash and slice the fresh strawberries and oranges",
+        "schema": "wash_and_slice_fruit"
+      },
+      {
+        "step": 2,
+        "description": "Pour the chilled mixture into the large crystal punch bowl",
+        "schema": "pour_mixture"
+      },
+      {
+        "step": 3,
+        "description": "Combine the fruit juices and ginger ale in a large pitcher",
+        "schema": "combine_juices"
+      },
+      {
+        "step": 4,
+        "description": "Place the sliced fruit into the juice mixture to infuse",
+        "schema": "infuse_fruit"
+      },
+      {
+        "step": 5,
+        "description": "Add decorative ice rings to the bowl just before serving",
+        "schema": "add_ice_rings"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "d952b454cbd369fce2246ced2bef7b7f01da7099d1be3191556c274786f7cda6:feacaf913f3981032cc26dec0bcaaaccb19d941fee6e19cbbf48600f0d6b94dd": {
+    "step_actions": [
+      "attend_seminar",
+      "review_case_studies",
+      "research_guidelines",
+      "download_checklist",
+      "cross_reference"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Attend a professional seminar on behavioral indicators",
+        "schema": "attend_seminar"
+      },
+      {
+        "step": 2,
+        "description": "Review case studies of grooming tactics",
+        "schema": "review_case_studies"
+      },
+      {
+        "step": 3,
+        "description": "Research reputable child safety organization guidelines",
+        "schema": "research_guidelines"
+      },
+      {
+        "step": 4,
+        "description": "Download a checklist of physical and emotional symptoms",
+        "schema": "download_checklist"
+      },
+      {
+        "step": 5,
+        "description": "Cross-reference the checklist with observed changes in behavior",
+        "schema": "cross_reference"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "538c0d64d432da018f1c97bfad9b31f999165fa45bec199714a8b031a1491fb2:6153475d25fdbffe510ee24711c83dc044e83c1c913f792754a67b40c7210397": {
+    "step_actions": [
+      "pack_backpack",
+      "turn_off_utilities",
+      "finalize_assignment",
+      "walk_to_parking",
+      "lock_door"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pack textbooks and laptop into your backpack",
+        "schema": "pack_backpack"
+      },
+      {
+        "step": 2,
+        "description": "Turn off the classroom lights and computer",
+        "schema": "turn_off_utilities"
+      },
+      {
+        "step": 3,
+        "description": "Finalize and submit your digital assignment",
+        "schema": "finalize_assignment"
+      },
+      {
+        "step": 4,
+        "description": "Walk from the classroom to the parking lot",
+        "schema": "walk_to_parking"
+      },
+      {
+        "step": 5,
+        "description": "Lock the classroom door with your key",
+        "schema": "lock_door"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "0e595bc93004cb4df54aae0e8be2e7f1e505cb69b38124f55680626ff8656693:26f3e8b9ad7a46884af8a6087d93c1ee4d291dd52b6c18095439757468afc1ca": {
+    "step_actions": [
+      "apply_moisturizer",
+      "set_primer",
+      "buff_powder",
+      "blend_foundation",
+      "spray_mist"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Apply a hydrating facial moisturizer",
+        "schema": "apply_moisturizer"
+      },
+      {
+        "step": 2,
+        "description": "Let the primer set on the skin",
+        "schema": "set_primer"
+      },
+      {
+        "step": 3,
+        "description": "Buff the setting powder onto the face",
+        "schema": "buff_powder"
+      },
+      {
+        "step": 4,
+        "description": "Blend the liquid foundation",
+        "schema": "blend_foundation"
+      },
+      {
+        "step": 5,
+        "description": "Spray a finishing mist to lock the look",
+        "schema": "spray_mist"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "0b67ecdb2fed886d1ad909b1ed8c556b4c2eeda422c5f1729c5842d8a7344eea:6d0343b36c2fef61516205fd9684b0a46d5d7b3c1b6c55927c51e64077572182": {
+    "step_actions": [
+      "book_cottage",
+      "research_hiking",
+      "watch_sunrise",
+      "drive_loop_road",
+      "drive_airport_to_park"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Book a scenic coastal rental cottage",
+        "schema": "book_cottage"
+      },
+      {
+        "step": 2,
+        "description": "Research the best hiking trails in Acadia National Park",
+        "schema": "research_hiking"
+      },
+      {
+        "step": 3,
+        "description": "Watch the sunrise from the summit of Cadillac Mountain",
+        "schema": "watch_sunrise"
+      },
+      {
+        "step": 4,
+        "description": "Drive the length of the Park Loop Road",
+        "schema": "drive_loop_road"
+      },
+      {
+        "step": 5,
+        "description": "Drive from the airport to the park entrance",
+        "schema": "drive_airport_to_park"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "7928c03cc4792c74ebe718ea34392e2efa0bc9054f9728d1502a154262742983:9254d885fb7e09f2f4516e6ab885f1d55a04722d0ddae3b15c827adcc940cda1": {
+    "step_actions": [
+      "review_records",
+      "define_values",
+      "purchase_notebook",
+      "write_report",
+      "schedule_session"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Review past journals and personal records",
+        "schema": "review_records"
+      },
+      {
+        "step": 2,
+        "description": "Create a list of core values and beliefs",
+        "schema": "define_values"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a dedicated reflection notebook",
+        "schema": "purchase_notebook"
+      },
+      {
+        "step": 4,
+        "description": "Write a summary report of personal strengths and weaknesses",
+        "schema": "write_report"
+      },
+      {
+        "step": 5,
+        "description": "Schedule a follow-up session with a life coach",
+        "schema": "schedule_session"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "2c130524268e990e05ee7780660cabe236142b52d0a2478e59ef57d1532264f5:9c774aa2b158951996854695011117387d9f71c7fc586d982a710722d5f2d606": {
+    "step_actions": [
+      "tie_tassel",
+      "secure_hook",
+      "cut_cords",
+      "buy_rope",
+      "find_stud"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Tie the final decorative tassel at the bottom of the rope",
+        "schema": "tie_tassel"
+      },
+      {
+        "step": 2,
+        "description": "Secure the heavy-duty hook into the ceiling joist",
+        "schema": "secure_hook"
+      },
+      {
+        "step": 3,
+        "description": "Measure and cut four equal lengths of cotton cord",
+        "schema": "cut_cords"
+      },
+      {
+        "step": 4,
+        "description": "Purchase a spool of macrame rope from the craft store",
+        "schema": "buy_rope"
+      },
+      {
+        "step": 5,
+        "description": "Locate a sturdy stud in the ceiling using a sensor",
+        "schema": "find_stud"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openai_gpt-5-mini/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "2c130524268e990e05ee7780660cabe236142b52d0a2478e59ef57d1532264f5:3a63e6708b01ad17399f6437abbd3b96ba0081ab12b396c5d614fed5cae9ae53": {
+    "step_actions": [
+      "tie_tassel",
+      "secure_hook",
+      "measure_cords",
+      "purchase_rope",
+      "locate_stud"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Tie the final decorative tassel at the bottom of the rope",
+        "schema": "tie_tassel"
+      },
+      {
+        "step": 2,
+        "description": "Secure the heavy-duty hook into the ceiling joist",
+        "schema": "secure_hook"
+      },
+      {
+        "step": 3,
+        "description": "Measure and cut four equal lengths of cotton cord",
+        "schema": "measure_cords"
+      },
+      {
+        "step": 4,
+        "description": "Purchase a spool of macrame rope from the craft store",
+        "schema": "purchase_rope"
+      },
+      {
+        "step": 5,
+        "description": "Locate a sturdy stud in the ceiling using a sensor",
+        "schema": "locate_stud"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "34522372e6c9971eda4de386a3bd723cf1a4d654f86d70ff48a3d24e392e02c9:13930c74d1528d4b07dc4ea2f7e7e852f35b802758613d725da0cad2955a4e40": {
+    "step_actions": [
+      "do_research",
+      "do_deliver",
+      "do_register",
+      "do_flyers",
+      "do_collection"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research local non-profit organizations and volunteer opportunities",
+        "schema": "do_research"
+      },
+      {
+        "step": 2,
+        "description": "Deliver the final collection of donated goods to the community center",
+        "schema": "do_deliver"
+      },
+      {
+        "step": 3,
+        "description": "Register your child for a specific neighborhood cleanup or donation drive",
+        "schema": "do_register"
+      },
+      {
+        "step": 4,
+        "description": "Design and print flyers to recruit other neighborhood kids",
+        "schema": "do_flyers"
+      },
+      {
+        "step": 5,
+        "description": "Set up a collection bin on the porch and gather items for one week",
+        "schema": "do_collection"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "128334c44ed40c708da23d018f52131db371a6b68dcfbb018e80430fd03e5c65:f641f87eabcda5cb0b48615a02f141bc402e31e32a560bed4818bb65b08c39cb": {
+    "step_actions": [
+      "do_research",
+      "do_purchase",
+      "do_contact",
+      "do_conduct",
+      "do_schedule"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research specific health needs of the Manx breed",
+        "schema": "do_research"
+      },
+      {
+        "step": 2,
+        "description": "Purchase high-quality feline nutrition and grooming tools",
+        "schema": "do_purchase"
+      },
+      {
+        "step": 3,
+        "description": "Contact a veterinarian specializing in Manx Syndrome",
+        "schema": "do_contact"
+      },
+      {
+        "step": 4,
+        "description": "Conduct a thorough physical grooming and spinal check",
+        "schema": "do_conduct"
+      },
+      {
+        "step": 5,
+        "description": "Schedule and attend an initial wellness consultation",
+        "schema": "do_schedule"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "34db184ededd2cc348af731da7532d2920e045851e45815b88c723bffcefbafe:0ea9e3077d7727ab58151eaf69731c1ee4c16872e729a59b7da6b1e371e1248f": {
+    "step_actions": [
+      "do_pound",
+      "do_whisk",
+      "do_dip",
+      "do_bread",
+      "do_fry"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pound the meat thin with a mallet",
+        "schema": "do_pound"
+      },
+      {
+        "step": 2,
+        "description": "Whisk eggs with garlic and parsley",
+        "schema": "do_whisk"
+      },
+      {
+        "step": 3,
+        "description": "Dip the meat into the egg mixture",
+        "schema": "do_dip"
+      },
+      {
+        "step": 4,
+        "description": "Prepare the breading station with breadcrumbs",
+        "schema": "do_bread"
+      },
+      {
+        "step": 5,
+        "description": "Coat the meat in breadcrumbs and fry until golden",
+        "schema": "do_fry"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "6ce91039c9650afe90303a0d7a619ced76a4f3bf7e77888b540cc6b3e418ccb1:670f7b87d43f49f2a50f74ec26250ce397f0bb80969da41bf22adeb9871520ca": {
+    "step_actions": [
+      "install_led",
+      "research_seeds",
+      "sow_seeds",
+      "transplant",
+      "clear_space"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Install LED grow lights for winter use",
+        "schema": "install_led"
+      },
+      {
+        "step": 2,
+        "description": "Research and purchase organic herb seeds",
+        "schema": "research_seeds"
+      },
+      {
+        "step": 3,
+        "description": "Sow seeds in starter trays and wait for germination",
+        "schema": "sow_seeds"
+      },
+      {
+        "step": 4,
+        "description": "Transplant seedlings into larger ceramic pots",
+        "schema": "transplant"
+      },
+      {
+        "step": 5,
+        "description": "Clear a dedicated space on the sunny windowsill",
+        "schema": "clear_space"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "0b67ecdb2fed886d1ad909b1ed8c556b4c2eeda422c5f1729c5842d8a7344eea:bf687cb5b84de5cde74352b1315e160efba62ef972d905efb27349ead270850f": {
+    "step_actions": [
+      "book_cottage",
+      "research_trails",
+      "watch_sunrise",
+      "drive_loop",
+      "drive_to_park"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Book a scenic coastal rental cottage",
+        "schema": "book_cottage"
+      },
+      {
+        "step": 2,
+        "description": "Research the best hiking trails in Acadia National Park",
+        "schema": "research_trails"
+      },
+      {
+        "step": 3,
+        "description": "Watch the sunrise from the summit of Cadillac Mountain",
+        "schema": "watch_sunrise"
+      },
+      {
+        "step": 4,
+        "description": "Drive the length of the Park Loop Road",
+        "schema": "drive_loop"
+      },
+      {
+        "step": 5,
+        "description": "Drive from the airport to the park entrance",
+        "schema": "drive_to_park"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes5_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e852bbe628d2e3687141cd28eb30765a6cb961fc7bbd9ffdf4e4b3a2f1116b4c:24e874b0fbbc026fb2c42321b5515c0ae9e329dcb2f44a4b498709954238ea7d": {
+    "step_actions": [
+      "schedule_consultation",
+      "attend_examination",
+      "research_centers",
+      "verify_insurance",
+      "fast_for_procedure",
+      "undergo_xray",
+      "receive_referral",
+      "travel_to_center",
+      "pick_up_medication",
+      "authorize_endoscopy"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Schedule an initial consultation with a general practitioner",
+        "schema": "schedule_consultation"
+      },
+      {
+        "step": 2,
+        "description": "Attend the physical examination and discuss symptoms",
+        "schema": "attend_examination"
+      },
+      {
+        "step": 3,
+        "description": "Research local diagnostic imaging centers",
+        "schema": "research_centers"
+      },
+      {
+        "step": 4,
+        "description": "Call to verify insurance coverage for a barium swallow test",
+        "schema": "verify_insurance"
+      },
+      {
+        "step": 5,
+        "description": "Fast for eight hours prior to the procedure",
+        "schema": "fast_for_procedure"
+      },
+      {
+        "step": 6,
+        "description": "Undergo the upper GI X-ray series",
+        "schema": "undergo_xray"
+      },
+      {
+        "step": 7,
+        "description": "Receive a referral for a specialist gastroenterologist",
+        "schema": "receive_referral"
+      },
+      {
+        "step": 8,
+        "description": "Travel to the outpatient surgical center",
+        "schema": "travel_to_center"
+      },
+      {
+        "step": 9,
+        "description": "Pick up prescription for acid-reducing medication",
+        "schema": "pick_up_medication"
+      },
+      {
+        "step": 10,
+        "description": "Consult with the gastroenterologist to authorize the endoscopy",
+        "schema": "authorize_endoscopy"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "b093066e8802c220bc7a52020126396f32f9d4965b0d047af2c381c12a293cef:f1c831c086293787fb6bd126604d4e0098b433baab88843f4da7013eaaa6621f": {
+    "step_actions": [
+      "research_location",
+      "recite_names",
+      "read_history",
+      "draw_map",
+      "take_quiz",
+      "watch_documentary",
+      "review_results",
+      "create_mnemonic",
+      "purchase_book",
+      "explain_acronym"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research the geographic location of each lake",
+        "schema": "research_location"
+      },
+      {
+        "step": 2,
+        "description": "Recite the names aloud from memory",
+        "schema": "recite_names"
+      },
+      {
+        "step": 3,
+        "description": "Read a brief history of the shipping industry on the lakes",
+        "schema": "read_history"
+      },
+      {
+        "step": 4,
+        "description": "Draw a color-coded map of the Great Lakes region",
+        "schema": "draw_map"
+      },
+      {
+        "step": 5,
+        "description": "Take a self-administered practice quiz on the lake names",
+        "schema": "take_quiz"
+      },
+      {
+        "step": 6,
+        "description": "Watch a documentary about the Great Lakes ecosystem",
+        "schema": "watch_documentary"
+      },
+      {
+        "step": 7,
+        "description": "Review the quiz results and correct any mistakes",
+        "schema": "review_results"
+      },
+      {
+        "step": 8,
+        "description": "Create a mnemonic device using the first letter of each lake",
+        "schema": "create_mnemonic"
+      },
+      {
+        "step": 9,
+        "description": "Purchase a reference book about North American geography",
+        "schema": "purchase_book"
+      },
+      {
+        "step": 10,
+        "description": "Explain the \"HOMES\" acronym to a friend to solidify memory",
+        "schema": "explain_acronym"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "90b904e0b246cbac3f3a09d80e8a04b9bc1485f5a12440059ec85db1122c2065:931d783e1f2aeb2e80658a497b36f65fe03ee5b493887e5e8122bc0198b8bb97": {
+    "step_actions": [
+      "set_table",
+      "rest_meat",
+      "preheat_oven",
+      "visit_butcher",
+      "polish_silver",
+      "roast_beef",
+      "carve_beef",
+      "transfer_meat",
+      "season_beef",
+      "remove_roast"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Set the dining table",
+        "schema": "set_table"
+      },
+      {
+        "step": 2,
+        "description": "Let the cooked roast rest on a cutting board",
+        "schema": "rest_meat"
+      },
+      {
+        "step": 3,
+        "description": "Preheat the oven to 325 degrees",
+        "schema": "preheat_oven"
+      },
+      {
+        "step": 4,
+        "description": "Drive to the local butcher shop",
+        "schema": "visit_butcher"
+      },
+      {
+        "step": 5,
+        "description": "Polish the silver cutlery",
+        "schema": "polish_silver"
+      },
+      {
+        "step": 6,
+        "description": "Roast the beef in the oven",
+        "schema": "roast_beef"
+      },
+      {
+        "step": 7,
+        "description": "Carve the beef into thin slices",
+        "schema": "carve_beef"
+      },
+      {
+        "step": 8,
+        "description": "Transfer the rested meat to a serving platter",
+        "schema": "transfer_meat"
+      },
+      {
+        "step": 9,
+        "description": "Season the beef with salt and herbs",
+        "schema": "season_beef"
+      },
+      {
+        "step": 10,
+        "description": "Remove the roast from the oven",
+        "schema": "remove_roast"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "c0a6ce55a4ec651b901280e8d9352863815b68328f27391dde2990f341d9dbcc:a19fe88e26d5ce3a1a9f5a6520984b89fb2113a7ec72029508394952367fc66b": {
+    "step_actions": [
+      "pack_gear",
+      "research_maps",
+      "check_weather",
+      "buy_groceries",
+      "reserve_campsite",
+      "pack_daybag",
+      "drive_to_trailhead",
+      "fill_gas",
+      "begin_hike",
+      "charge_gps"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Pack the camping gear into the car",
+        "schema": "pack_gear"
+      },
+      {
+        "step": 2,
+        "description": "Research national park trail maps",
+        "schema": "research_maps"
+      },
+      {
+        "step": 3,
+        "description": "Check the mountain weather forecast",
+        "schema": "check_weather"
+      },
+      {
+        "step": 4,
+        "description": "Buy a week's worth of groceries and supplies",
+        "schema": "buy_groceries"
+      },
+      {
+        "step": 5,
+        "description": "Reserve a specific campsite online",
+        "schema": "reserve_campsite"
+      },
+      {
+        "step": 6,
+        "description": "Pack a day bag with rain gear and snacks",
+        "schema": "pack_daybag"
+      },
+      {
+        "step": 7,
+        "description": "Drive from the city to the mountain trailhead",
+        "schema": "drive_to_trailhead"
+      },
+      {
+        "step": 8,
+        "description": "Fill the car's gas tank for the trip",
+        "schema": "fill_gas"
+      },
+      {
+        "step": 9,
+        "description": "Begin the hike into the wilderness",
+        "schema": "begin_hike"
+      },
+      {
+        "step": 10,
+        "description": "Charge the portable GPS and power banks",
+        "schema": "charge_gps"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "53189b3f9db48ddbcd46c6d9fd6fbb46f5f0dcb62eecfa7b35e47bebc4764c9a:f96ccef9c2e522ab44bec0dcf4ec9a0b77b7d54488df672649422900d736eb0e": {
+    "step_actions": [
+      "apply_cream",
+      "locate_gloves",
+      "check_gloves",
+      "turn_down_sheets",
+      "set_temp",
+      "place_water",
+      "wash_hands",
+      "wear_gloves",
+      "navigate_panel",
+      "retrieve_gloves"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Apply a thick layer of moisturizing hand cream",
+        "schema": "apply_cream"
+      },
+      {
+        "step": 2,
+        "description": "Locate the pair of cotton moisturizing gloves in the linen closet",
+        "schema": "locate_gloves"
+      },
+      {
+        "step": 3,
+        "description": "Check the gloves for any holes or loose threads",
+        "schema": "check_gloves"
+      },
+      {
+        "step": 4,
+        "description": "Turn down the bed sheets and fluff the pillows",
+        "schema": "turn_down_sheets"
+      },
+      {
+        "step": 5,
+        "description": "Set the bedroom thermostat to a comfortable sleeping temperature",
+        "schema": "set_temp"
+      },
+      {
+        "step": 6,
+        "description": "Place a glass of water on the nightstand",
+        "schema": "place_water"
+      },
+      {
+        "step": 7,
+        "description": "Wash and thoroughly dry your hands",
+        "schema": "wash_hands"
+      },
+      {
+        "step": 8,
+        "description": "Pull the gloves onto both hands",
+        "schema": "wear_gloves"
+      },
+      {
+        "step": 9,
+        "description": "Navigate to the smart home panel to adjust the climate",
+        "schema": "navigate_panel"
+      },
+      {
+        "step": 10,
+        "description": "Retrieve the gloves from the closet shelf",
+        "schema": "retrieve_gloves"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "b3c34470e67336605ac96a8a47c0e5652dd82677b4af8c5f7dfccccf61702b37:96e4a6e58a18a3635c8736a986aafc5d7f6162b139a6e00dde08b774a8c93627": {
+    "step_actions": [
+      "measure_space",
+      "research_movers",
+      "test_models",
+      "decide_budget",
+      "sign_contract",
+      "purchase_bench",
+      "compare_prices",
+      "schedule_delivery",
+      "arrange_tuning",
+      "select_model"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Measure the available floor space in your home",
+        "schema": "measure_space"
+      },
+      {
+        "step": 2,
+        "description": "Research local piano movers and delivery services",
+        "schema": "research_movers"
+      },
+      {
+        "step": 3,
+        "description": "Visit a music showroom to test different models",
+        "schema": "test_models"
+      },
+      {
+        "step": 4,
+        "description": "Decide on the maximum budget for the instrument",
+        "schema": "decide_budget"
+      },
+      {
+        "step": 5,
+        "description": "Sign the rental agreement or sales contract",
+        "schema": "sign_contract"
+      },
+      {
+        "step": 6,
+        "description": "Purchase a comfortable adjustable piano bench",
+        "schema": "purchase_bench"
+      },
+      {
+        "step": 7,
+        "description": "Compare rental prices versus long-term financing",
+        "schema": "compare_prices"
+      },
+      {
+        "step": 8,
+        "description": "Schedule the delivery date with the movers",
+        "schema": "schedule_delivery"
+      },
+      {
+        "step": 9,
+        "description": "Arrange for the first professional tuning session",
+        "schema": "arrange_tuning"
+      },
+      {
+        "step": 10,
+        "description": "Select the specific brand and model of the instrument",
+        "schema": "select_model"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a020b2d2345fc6f0835266e77571ed9c1c908ac9c01b9983b6b7c0805914a971:9f0e7cfa1e948e7900269473a455587164fdae11ada0b071d5bb89480832a681": {
+    "step_actions": [
+      "design_invitations",
+      "book_dj",
+      "order_catering",
+      "finalize_guest_count",
+      "create_poll",
+      "prepare_menu",
+      "confirm_venue",
+      "check_calendar",
+      "pick_up_food",
+      "purchase_decorations"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Design and send out digital invitations",
+        "schema": "design_invitations"
+      },
+      {
+        "step": 2,
+        "description": "Research and book a professional DJ",
+        "schema": "book_dj"
+      },
+      {
+        "step": 3,
+        "description": "Place an order for custom catering",
+        "schema": "order_catering"
+      },
+      {
+        "step": 4,
+        "description": "Finalize the guest count based on RSVPs",
+        "schema": "finalize_guest_count"
+      },
+      {
+        "step": 5,
+        "description": "Create a shared online poll for song requests",
+        "schema": "create_poll"
+      },
+      {
+        "step": 6,
+        "description": "Wait for the caterer to prepare the menu",
+        "schema": "prepare_menu"
+      },
+      {
+        "step": 7,
+        "description": "Confirm the party venue reservation",
+        "schema": "confirm_venue"
+      },
+      {
+        "step": 8,
+        "description": "Check the venue availability calendar",
+        "schema": "check_calendar"
+      },
+      {
+        "step": 9,
+        "description": "Pick up the food from the caterer",
+        "schema": "pick_up_food"
+      },
+      {
+        "step": 10,
+        "description": "Purchase decorations and party favors",
+        "schema": "purchase_decorations"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "8b7f33d69d8d7d98d6b030813f1e3c6d47c29eb2ccd248c83e2986867ecef8fd:70ce571bee3efe0c7978806a5c8813e8ca2030351b41809d37fe2b10e9a667db": {
+    "step_actions": [
+      "soak_chickpeas",
+      "dice_vegetables",
+      "whisk_dressing",
+      "chill_dressing",
+      "combine_chickpeas_beans",
+      "garnish_parsley",
+      "add_garlic",
+      "boil_chickpeas",
+      "toss_salad",
+      "wash_parsley"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Soak the dried chickpeas in a bowl of water",
+        "schema": "soak_chickpeas"
+      },
+      {
+        "step": 2,
+        "description": "Finely dice the red onions and bell peppers",
+        "schema": "dice_vegetables"
+      },
+      {
+        "step": 3,
+        "description": "Whisk together the olive oil, lemon juice, and spices for the dressing",
+        "schema": "whisk_dressing"
+      },
+      {
+        "step": 4,
+        "description": "Chill the dressing in the refrigerator to let flavors meld",
+        "schema": "chill_dressing"
+      },
+      {
+        "step": 5,
+        "description": "Combine the cooked chickpeas and beans in a large mixing bowl",
+        "schema": "combine_chickpeas_beans"
+      },
+      {
+        "step": 6,
+        "description": "Garnish the final dish with fresh parsley",
+        "schema": "garnish_parsley"
+      },
+      {
+        "step": 7,
+        "description": "Mince fresh garlic and add it to the chilled dressing",
+        "schema": "add_garlic"
+      },
+      {
+        "step": 8,
+        "description": "Boil the chickpeas until tender",
+        "schema": "boil_chickpeas"
+      },
+      {
+        "step": 9,
+        "description": "Pour the dressing over the vegetables and legumes and toss",
+        "schema": "toss_salad"
+      },
+      {
+        "step": 10,
+        "description": "Wash and dry the fresh parsley",
+        "schema": "wash_parsley"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "3abf6eddd177a8bc5ecaa7e2121980a5cdbb18e3045fe8e0d73ef8a353bb914f:5ca8f2ce478412d56208904869f9178138ec755c3e2c40aca1296212d3c5de82": {
+    "step_actions": [
+      "dechlorinate_water",
+      "acclimate_guppies",
+      "purchase_equipment",
+      "observe_fish",
+      "cycle_tank",
+      "test_water",
+      "introduce_guppies",
+      "change_water",
+      "setup_tank",
+      "research_requirements"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Treat the tap water with a dechlorinating solution",
+        "schema": "dechlorinate_water"
+      },
+      {
+        "step": 2,
+        "description": "Acclimate the guppies to the new water temperature",
+        "schema": "acclimate_guppies"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a high-quality aquarium and filtration system",
+        "schema": "purchase_equipment"
+      },
+      {
+        "step": 4,
+        "description": "Observe the fish for signs of stress or illness",
+        "schema": "observe_fish"
+      },
+      {
+        "step": 5,
+        "description": "Cycle the tank to establish beneficial bacteria",
+        "schema": "cycle_tank"
+      },
+      {
+        "step": 6,
+        "description": "Test the water parameters for ammonia and nitrites",
+        "schema": "test_water"
+      },
+      {
+        "step": 7,
+        "description": "Introduce the guppies into the cycled aquarium",
+        "schema": "introduce_guppies"
+      },
+      {
+        "step": 8,
+        "description": "Perform the first partial water change",
+        "schema": "change_water"
+      },
+      {
+        "step": 9,
+        "description": "Set up the tank and install the heater",
+        "schema": "setup_tank"
+      },
+      {
+        "step": 10,
+        "description": "Research specific guppy breed requirements",
+        "schema": "research_requirements"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "1f2fb268fb4b9a9862e5cb231b56c2756c2869c99a20aa6cc0aa4d22df211adc:52b430f061e5721892f042361e1c883bfe0daadce8e9ea2f88cc13c9724c4905": {
+    "step_actions": [
+      "research_exercises",
+      "complete_workout",
+      "apply_cream",
+      "purchase_dumbbells",
+      "install_mirror",
+      "consult_trainer",
+      "schedule_assessment",
+      "buy_bras",
+      "watch_videos",
+      "perform_warmup"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research specific chest-strengthening exercises",
+        "schema": "research_exercises"
+      },
+      {
+        "step": 2,
+        "description": "Complete a high-intensity pectoral workout session",
+        "schema": "complete_workout"
+      },
+      {
+        "step": 3,
+        "description": "Apply a firming topical cream or moisturizer",
+        "schema": "apply_cream"
+      },
+      {
+        "step": 4,
+        "description": "Purchase a set of adjustable dumbbells",
+        "schema": "purchase_dumbbells"
+      },
+      {
+        "step": 5,
+        "description": "Install a full-length mirror to monitor form",
+        "schema": "install_mirror"
+      },
+      {
+        "step": 6,
+        "description": "Consult with a fitness trainer for a personalized plan",
+        "schema": "consult_trainer"
+      },
+      {
+        "step": 7,
+        "description": "Schedule a physical assessment at the gym",
+        "schema": "schedule_assessment"
+      },
+      {
+        "step": 8,
+        "description": "Buy supportive high-impact sports bras",
+        "schema": "buy_bras"
+      },
+      {
+        "step": 9,
+        "description": "Watch instructional videos on proper lifting techniques",
+        "schema": "watch_videos"
+      },
+      {
+        "step": 10,
+        "description": "Perform a series of warm-up stretches",
+        "schema": "perform_warmup"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "1001b1c52886b263a3ad7417d059908b769bd0a8c46c52f8a5c0bacb41111240:8d2ea94bef0a68e16380335a51b5f54d8b811dd72b7a662b02b7e8b53cd8a6fe": {
+    "step_actions": [
+      "declutter_office",
+      "research_charity",
+      "purchase_planner",
+      "shred_documents",
+      "sort_clothes",
+      "clean_desk",
+      "load_car",
+      "drop_off_donations",
+      "organize_files",
+      "write_goals"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Declutter the home office",
+        "schema": "declutter_office"
+      },
+      {
+        "step": 2,
+        "description": "Research local charity donation centers",
+        "schema": "research_charity"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a new physical planner",
+        "schema": "purchase_planner"
+      },
+      {
+        "step": 4,
+        "description": "Shred old sensitive documents",
+        "schema": "shred_documents"
+      },
+      {
+        "step": 5,
+        "description": "Sort through clothes to give away",
+        "schema": "sort_clothes"
+      },
+      {
+        "step": 6,
+        "description": "Deep clean the empty desk and shelves",
+        "schema": "clean_desk"
+      },
+      {
+        "step": 7,
+        "description": "Load the car with donation bags",
+        "schema": "load_car"
+      },
+      {
+        "step": 8,
+        "description": "Drive to the donation center and drop off items",
+        "schema": "drop_off_donations"
+      },
+      {
+        "step": 9,
+        "description": "Organize remaining files into new folders",
+        "schema": "organize_files"
+      },
+      {
+        "step": 10,
+        "description": "Write down goals and schedule for January",
+        "schema": "write_goals"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "dbbbfe17c475666b98b157736d3515a33526e136e715238a02a681d845fdb5e5:2590f987dbc044df28a4af3bbb74deb4ad4152acdcc75c472852d1e0b3818d68": {
+    "step_actions": [
+      "launch_balloon",
+      "research_laws",
+      "purchase_helium",
+      "fill_balloon",
+      "attach_camera",
+      "design_parachute",
+      "rig_cord",
+      "program_gps",
+      "order_housing",
+      "secure_waiver"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Launch the experimental weather balloon",
+        "schema": "launch_balloon"
+      },
+      {
+        "step": 2,
+        "description": "Research local laws regarding high-altitude flight",
+        "schema": "research_laws"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a professional-grade helium tank",
+        "schema": "purchase_helium"
+      },
+      {
+        "step": 4,
+        "description": "Fill the massive latex balloon with gas",
+        "schema": "fill_balloon"
+      },
+      {
+        "step": 5,
+        "description": "Attach the high-resolution camera rig",
+        "schema": "attach_camera"
+      },
+      {
+        "step": 6,
+        "description": "Design a custom parachute recovery system",
+        "schema": "design_parachute"
+      },
+      {
+        "step": 7,
+        "description": "Rig the emergency descent cord",
+        "schema": "rig_cord"
+      },
+      {
+        "step": 8,
+        "description": "Program the GPS tracking module",
+        "schema": "program_gps"
+      },
+      {
+        "step": 9,
+        "description": "Order a specialized waterproof housing",
+        "schema": "order_housing"
+      },
+      {
+        "step": 10,
+        "description": "Secure the FAA flight waiver",
+        "schema": "secure_waiver"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e25b3599d14cb3150f5da9484c70467edc058ca6cec2242ca962086e380e6afc:7197bec47866b430bb24f18b87952ab64436c39776683b16322f147020fff7cb": {
+    "step_actions": [
+      "design_layout",
+      "print_words",
+      "assemble_mechanism",
+      "cut_slits",
+      "laminate_slider",
+      "mark_lines",
+      "cut_strips",
+      "select_words",
+      "write_words",
+      "thread_strips"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Design the cardboard base layout",
+        "schema": "design_layout"
+      },
+      {
+        "step": 2,
+        "description": "Print out the vocabulary word lists",
+        "schema": "print_words"
+      },
+      {
+        "step": 3,
+        "description": "Assemble the final slider mechanism",
+        "schema": "assemble_mechanism"
+      },
+      {
+        "step": 4,
+        "description": "Cut the horizontal viewing slits into the base",
+        "schema": "cut_slits"
+      },
+      {
+        "step": 5,
+        "description": "Laminate the completed slider for durability",
+        "schema": "laminate_slider"
+      },
+      {
+        "step": 6,
+        "description": "Measure and mark the cutting lines",
+        "schema": "mark_lines"
+      },
+      {
+        "step": 7,
+        "description": "Cut the paper strips for the words",
+        "schema": "cut_strips"
+      },
+      {
+        "step": 8,
+        "description": "Select the target vocabulary words",
+        "schema": "select_words"
+      },
+      {
+        "step": 9,
+        "description": "Write the words clearly onto the strips",
+        "schema": "write_words"
+      },
+      {
+        "step": 10,
+        "description": "Thread the word strips through the base slits",
+        "schema": "thread_strips"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "639e7a1ad93f653280aed4ecef418da2b095db7e75719555d9e9c713c6a877a8:151ca87a1bf3c27f3e9e8aa01fe7bebf53cd21c6c746fd42dbb96fd7782284b6": {
+    "step_actions": [
+      "present_speech",
+      "research_origins",
+      "gather_symbols",
+      "write_script",
+      "create_handouts",
+      "draft_outline",
+      "consult_historian",
+      "rehearse_presentation",
+      "finalize_slides",
+      "write_summary"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Present the final speech to the community group",
+        "schema": "present_speech"
+      },
+      {
+        "step": 2,
+        "description": "Research the historical origins of the holiday",
+        "schema": "research_origins"
+      },
+      {
+        "step": 3,
+        "description": "Gather traditional symbols like the Kinara and Mazao",
+        "schema": "gather_symbols"
+      },
+      {
+        "step": 4,
+        "description": "Write a detailed script for each of the seven days",
+        "schema": "write_script"
+      },
+      {
+        "step": 5,
+        "description": "Create educational handouts for the audience",
+        "schema": "create_handouts"
+      },
+      {
+        "step": 6,
+        "description": "Draft an outline of the Nguzo Saba principles",
+        "schema": "draft_outline"
+      },
+      {
+        "step": 7,
+        "description": "Consult with a cultural historian",
+        "schema": "consult_historian"
+      },
+      {
+        "step": 8,
+        "description": "Rehearse the oral presentation",
+        "schema": "rehearse_presentation"
+      },
+      {
+        "step": 9,
+        "description": "Finalize the visual presentation slides",
+        "schema": "finalize_slides"
+      },
+      {
+        "step": 10,
+        "description": "Write a summary of the holiday's Pan-African significance",
+        "schema": "write_summary"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "1ed9433b106a90975663d97f33d9daa0ab8e1250d2f2bc6e33dbbc6ed8f70e53:9ad8992e57d005241466b79284bb3ef0c19e3749109dc43d33cc610db9d2e800": {
+    "step_actions": [
+      "perform_cable_rows",
+      "research_techniques",
+      "purchase_bands",
+      "complete_stretches",
+      "consult_therapist",
+      "watch_video",
+      "record_workout",
+      "practice_motion",
+      "perform_warmup",
+      "adjust_equipment"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Perform three sets of seated cable rows",
+        "schema": "perform_cable_rows"
+      },
+      {
+        "step": 2,
+        "description": "Research proper scapular retraction techniques",
+        "schema": "research_techniques"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a set of resistance bands",
+        "schema": "purchase_bands"
+      },
+      {
+        "step": 4,
+        "description": "Complete a series of doorway chest stretches",
+        "schema": "complete_stretches"
+      },
+      {
+        "step": 5,
+        "description": "Consult with a physical therapist for a baseline assessment",
+        "schema": "consult_therapist"
+      },
+      {
+        "step": 6,
+        "description": "Watch an instructional video on rowing form",
+        "schema": "watch_video"
+      },
+      {
+        "step": 7,
+        "description": "Record a video of your workout for form review",
+        "schema": "record_workout"
+      },
+      {
+        "step": 8,
+        "description": "Practice the rowing motion with no weight to build muscle memory",
+        "schema": "practice_motion"
+      },
+      {
+        "step": 9,
+        "description": "Perform a warm-up of face pulls with light resistance",
+        "schema": "perform_warmup"
+      },
+      {
+        "step": 10,
+        "description": "Adjust the gym equipment to your height and reach",
+        "schema": "adjust_equipment"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "9b12e6bd9d4f6fad8197718811b3e4d50d25f769a870453e7c14e7ef1618caf9:afa36046333255f9adf9144e733da37e441bdd5afe641e21944ac7f70e3f994b": {
+    "step_actions": [
+      "sharpen_knife",
+      "garnish_plate",
+      "toss_fish",
+      "cure_fish",
+      "wash_aromatics",
+      "mince_aromatics",
+      "source_fish",
+      "slice_onions",
+      "plate_ceviche",
+      "dice_fish"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Sharpen the chef's knife",
+        "schema": "sharpen_knife"
+      },
+      {
+        "step": 2,
+        "description": "Garnish the plate with sweet potato and corn",
+        "schema": "garnish_plate"
+      },
+      {
+        "step": 3,
+        "description": "Toss the fish in the citrus marinade",
+        "schema": "toss_fish"
+      },
+      {
+        "step": 4,
+        "description": "Let the fish cure in the refrigerator",
+        "schema": "cure_fish"
+      },
+      {
+        "step": 5,
+        "description": "Wash the fresh cilantro and chilies",
+        "schema": "wash_aromatics"
+      },
+      {
+        "step": 6,
+        "description": "Mince the aromatics and peppers",
+        "schema": "mince_aromatics"
+      },
+      {
+        "step": 7,
+        "description": "Source fresh sea bass from the market",
+        "schema": "source_fish"
+      },
+      {
+        "step": 8,
+        "description": "Finely slice the red onions",
+        "schema": "slice_onions"
+      },
+      {
+        "step": 9,
+        "description": "Plate the finished ceviche",
+        "schema": "plate_ceviche"
+      },
+      {
+        "step": 10,
+        "description": "Clean and dice the fish into cubes",
+        "schema": "dice_fish"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "b8dee4cb5c20ac42f6a10cd40dc5a26fd9c7bd8930bbbaad840c9183a3f8c7d7:be9f2127cfb30c59f4c4a4b0e017d6d9503bbe5954d29dc3149d8a7a598aa9cf": {
+    "step_actions": [
+      "whisk_dry_ingredients",
+      "grease_dish",
+      "melt_butter",
+      "pour_batter",
+      "microwave_brownies",
+      "stir_butter_sugar_cocoa",
+      "gather_tools",
+      "locate_spray",
+      "take_out_fridge_items",
+      "crack_eggs"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Whisk the dry ingredients together in a bowl",
+        "schema": "whisk_dry_ingredients"
+      },
+      {
+        "step": 2,
+        "description": "Grease the microwave-safe glass dish",
+        "schema": "grease_dish"
+      },
+      {
+        "step": 3,
+        "description": "Melt the butter in a separate container",
+        "schema": "melt_butter"
+      },
+      {
+        "step": 4,
+        "description": "Pour the finished batter into the prepared dish",
+        "schema": "pour_batter"
+      },
+      {
+        "step": 5,
+        "description": "Microwave on high power",
+        "schema": "microwave_brownies"
+      },
+      {
+        "step": 6,
+        "description": "Stir the melted butter into the sugar and cocoa powder",
+        "schema": "stir_butter_sugar_cocoa"
+      },
+      {
+        "step": 7,
+        "description": "Gather the measuring cups and spoons",
+        "schema": "gather_tools"
+      },
+      {
+        "step": 8,
+        "description": "Locate the cooking spray in the pantry",
+        "schema": "locate_spray"
+      },
+      {
+        "step": 9,
+        "description": "Take the eggs and butter out of the refrigerator",
+        "schema": "take_out_fridge_items"
+      },
+      {
+        "step": 10,
+        "description": "Crack the eggs into a small prep bowl",
+        "schema": "crack_eggs"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "5097b018f7504ea9a8a6829b9dcc24a6912957290ce482b8a7380f0366135ed6:6eafd4e1c294f79cf2f1c523169e9f54f531d869a133ee4e93fc8e17d4f0a0e7": {
+    "step_actions": [
+      "research_models",
+      "transfer_funds",
+      "visit_shop",
+      "order_online",
+      "wait_transfer",
+      "buy_accessories",
+      "comparison_shop",
+      "wait_delivery",
+      "unbox_test",
+      "charge_battery"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research different camera models and read professional reviews",
+        "schema": "research_models"
+      },
+      {
+        "step": 2,
+        "description": "Transfer funds from a high-yield savings account to checking",
+        "schema": "transfer_funds"
+      },
+      {
+        "step": 3,
+        "description": "Visit a local photography shop to handle the floor models",
+        "schema": "visit_shop"
+      },
+      {
+        "step": 4,
+        "description": "Order the camera body and a versatile prime lens online",
+        "schema": "order_online"
+      },
+      {
+        "step": 5,
+        "description": "Wait for the bank transfer to clear and reflect in the balance",
+        "schema": "wait_transfer"
+      },
+      {
+        "step": 6,
+        "description": "Purchase a high-speed memory card and a protective carrying case",
+        "schema": "buy_accessories"
+      },
+      {
+        "step": 7,
+        "description": "Comparison shop across different retailers for the best price",
+        "schema": "comparison_shop"
+      },
+      {
+        "step": 8,
+        "description": "Wait for the shipping carrier to deliver the package to your door",
+        "schema": "wait_delivery"
+      },
+      {
+        "step": 9,
+        "description": "Unbox the equipment and take the first test shots",
+        "schema": "unbox_test"
+      },
+      {
+        "step": 10,
+        "description": "Charge the new lithium-ion battery to full capacity",
+        "schema": "charge_battery"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "08a001d6a13d556dfd1075199cd61d7cb5847d3ea92034bb698d2ba815379f23:f907e313c79c631dbf52cfb46d869845f217a20ec595fbaf85507ae996614c94": {
+    "step_actions": [
+      "drain_tuna",
+      "dice_vegetables",
+      "flake_tuna",
+      "whisk_eggs",
+      "mix_breadcrumbs",
+      "combine_tuna_veg",
+      "form_patties",
+      "hydrate_mixture",
+      "fry_patties",
+      "prepare_sauce"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Drain the liquid from the canned tuna",
+        "schema": "drain_tuna"
+      },
+      {
+        "step": 2,
+        "description": "Finely dice the celery and onions",
+        "schema": "dice_vegetables"
+      },
+      {
+        "step": 3,
+        "description": "Flake the tuna into a large mixing bowl",
+        "schema": "flake_tuna"
+      },
+      {
+        "step": 4,
+        "description": "Whisk eggs and lemon juice in a small bowl",
+        "schema": "whisk_eggs"
+      },
+      {
+        "step": 5,
+        "description": "Mix the egg wash with breadcrumbs and spices",
+        "schema": "mix_breadcrumbs"
+      },
+      {
+        "step": 6,
+        "description": "Combine the tuna and diced vegetables",
+        "schema": "combine_tuna_veg"
+      },
+      {
+        "step": 7,
+        "description": "Form the mixture into small round patties",
+        "schema": "form_patties"
+      },
+      {
+        "step": 8,
+        "description": "Let the breadcrumb mixture hydrate",
+        "schema": "hydrate_mixture"
+      },
+      {
+        "step": 9,
+        "description": "Pan-fry the patties until golden brown",
+        "schema": "fry_patties"
+      },
+      {
+        "step": 10,
+        "description": "Prepare the dipping sauce",
+        "schema": "prepare_sauce"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a8c540d4bde7124a6d7b1d21759dfb746d309565f59abfe76c6fdb6944af25c0:404ac9ac73c06852e61fb8dfe025da1e069d8043dd2a56ee2a776e2bcbd10c2e": {
+    "step_actions": [
+      "choose_pattern",
+      "purchase_needles",
+      "knit_body",
+      "cast_on",
+      "weave_ends",
+      "buy_yarn",
+      "wind_yarn",
+      "research_blocking",
+      "wash_swatch",
+      "steam_block"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Choose a pattern and calculate yarn requirements",
+        "schema": "choose_pattern"
+      },
+      {
+        "step": 2,
+        "description": "Purchase circular knitting needles",
+        "schema": "purchase_needles"
+      },
+      {
+        "step": 3,
+        "description": "Knit the main body of the blanket",
+        "schema": "knit_body"
+      },
+      {
+        "step": 4,
+        "description": "Cast on the initial row of stitches",
+        "schema": "cast_on"
+      },
+      {
+        "step": 5,
+        "description": "Weave in the loose ends with a tapestry needle",
+        "schema": "weave_ends"
+      },
+      {
+        "step": 6,
+        "description": "Buy the required wool yarn from the craft store",
+        "schema": "buy_yarn"
+      },
+      {
+        "step": 7,
+        "description": "Wind the hanks of yarn into center-pull balls",
+        "schema": "wind_yarn"
+      },
+      {
+        "step": 8,
+        "description": "Research blocking techniques for different fibers",
+        "schema": "research_blocking"
+      },
+      {
+        "step": 9,
+        "description": "Wash the finished sample swatch to check for shrinkage",
+        "schema": "wash_swatch"
+      },
+      {
+        "step": 10,
+        "description": "Steam block the finished blanket to set the shape",
+        "schema": "steam_block"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e1ab2ff3a8119f6817cff1bd0a30a37d2470405016c19a0eddc2ba3d63f988fc:125144ad5099e5fa00ba56ea4bc1c649ecd7058f06f2a27a86c3a781ea2253dc": {
+    "step_actions": [
+      "toss_vegetables",
+      "purchase_vegetables",
+      "spread_vegetables",
+      "roast_vegetables",
+      "preheat_oven",
+      "wash_and_peel",
+      "chop_vegetables",
+      "line_tray",
+      "place_tray",
+      "deglaze_pan"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Toss the chopped vegetables with olive oil and salt",
+        "schema": "toss_vegetables"
+      },
+      {
+        "step": 2,
+        "description": "Purchase fresh squash and carrots from the market",
+        "schema": "purchase_vegetables"
+      },
+      {
+        "step": 3,
+        "description": "Spread the seasoned vegetables evenly across a baking sheet",
+        "schema": "spread_vegetables"
+      },
+      {
+        "step": 4,
+        "description": "Roast the vegetables in the oven until tender",
+        "schema": "roast_vegetables"
+      },
+      {
+        "step": 5,
+        "description": "Preheat the oven to 425 degrees Fahrenheit",
+        "schema": "preheat_oven"
+      },
+      {
+        "step": 6,
+        "description": "Wash and peel the root vegetables",
+        "schema": "wash_and_peel"
+      },
+      {
+        "step": 7,
+        "description": "Chop the vegetables into bite-sized cubes",
+        "schema": "chop_vegetables"
+      },
+      {
+        "step": 8,
+        "description": "Line the baking tray with parchment paper",
+        "schema": "line_tray"
+      },
+      {
+        "step": 9,
+        "description": "Place the tray into the center rack of the oven",
+        "schema": "place_tray"
+      },
+      {
+        "step": 10,
+        "description": "Deglaze the roasting pan for a balsamic reduction",
+        "schema": "deglaze_pan"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "cfb4123ad1e302cc7b5fa7c3d94a813fa1e44b9416fcf9d1a6364c2e8d2627e3:0ea73875ac26b06f01fa4d81ad863b70cf790a873d91102d1edd39567e7b8133": {
+    "step_actions": [
+      "choose_destination",
+      "book_tickets",
+      "purchase_camera",
+      "pack_backpack",
+      "drive_to_airport",
+      "learn_camera",
+      "apply_visa",
+      "research_landmarks",
+      "create_itinerary",
+      "wash_clothes"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Choose a remote destination",
+        "schema": "choose_destination"
+      },
+      {
+        "step": 2,
+        "description": "Book international flight tickets",
+        "schema": "book_tickets"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a high-quality camera",
+        "schema": "purchase_camera"
+      },
+      {
+        "step": 4,
+        "description": "Pack the rugged hiking backpack",
+        "schema": "pack_backpack"
+      },
+      {
+        "step": 5,
+        "description": "Drive to the airport",
+        "schema": "drive_to_airport"
+      },
+      {
+        "step": 6,
+        "description": "Learn how to use the manual camera settings",
+        "schema": "learn_camera"
+      },
+      {
+        "step": 7,
+        "description": "Apply for a travel visa",
+        "schema": "apply_visa"
+      },
+      {
+        "step": 8,
+        "description": "Research local landmarks to photograph",
+        "schema": "research_landmarks"
+      },
+      {
+        "step": 9,
+        "description": "Create a detailed daily itinerary",
+        "schema": "create_itinerary"
+      },
+      {
+        "step": 10,
+        "description": "Wash and dry all travel clothes",
+        "schema": "wash_clothes"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "47a798b66260b640ca81238cb8229c8a45d44137d09fb9ae8e84d22e654fab14:d1bb643b3c875f3a284fd191029dbf099cd7b3b1badd91aa6f21700dd2d577ea": {
+    "step_actions": [
+      "research_history",
+      "draft_script",
+      "collect_symbols",
+      "create_slides",
+      "rent_hall",
+      "read_heritage",
+      "design_handout",
+      "deliver_presentation",
+      "outline_themes",
+      "consult_historian"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research the history of the Nguzo Saba principles",
+        "schema": "research_history"
+      },
+      {
+        "step": 2,
+        "description": "Draft a script for the presentation",
+        "schema": "draft_script"
+      },
+      {
+        "step": 3,
+        "description": "Collect traditional symbols like the Kinara and Mazao",
+        "schema": "collect_symbols"
+      },
+      {
+        "step": 4,
+        "description": "Create visual slides to accompany the talk",
+        "schema": "create_slides"
+      },
+      {
+        "step": 5,
+        "description": "Rent a community hall for the event",
+        "schema": "rent_hall"
+      },
+      {
+        "step": 6,
+        "description": "Read a comprehensive book on African American heritage",
+        "schema": "read_heritage"
+      },
+      {
+        "step": 7,
+        "description": "Design a handout summarizing the holiday's origins",
+        "schema": "design_handout"
+      },
+      {
+        "step": 8,
+        "description": "Deliver the final presentation to the audience",
+        "schema": "deliver_presentation"
+      },
+      {
+        "step": 9,
+        "description": "Outline the key themes of the presentation",
+        "schema": "outline_themes"
+      },
+      {
+        "step": 10,
+        "description": "Consult with a cultural historian for accuracy",
+        "schema": "consult_historian"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e56cbf0b0df2bca2e09caf546ed125d2f78df95827463585ff50e7cb06522143:eec274179d535f80d6d5862a5fd06dc4f78c49dad939242652ecedc99df5ac17": {
+    "step_actions": [
+      "draw_conclusion",
+      "evaluate_validity",
+      "identify_terms",
+      "gather_observations",
+      "define_scope",
+      "structure_argument",
+      "draft_premises",
+      "filter_data",
+      "verify_premises",
+      "establish_principle"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Draw a final logical conclusion",
+        "schema": "draw_conclusion"
+      },
+      {
+        "step": 2,
+        "description": "Evaluate the validity of the syllogism",
+        "schema": "evaluate_validity"
+      },
+      {
+        "step": 3,
+        "description": "Identify the major and minor terms",
+        "schema": "identify_terms"
+      },
+      {
+        "step": 4,
+        "description": "Gather initial observations",
+        "schema": "gather_observations"
+      },
+      {
+        "step": 5,
+        "description": "Define the scope of the inquiry",
+        "schema": "define_scope"
+      },
+      {
+        "step": 6,
+        "description": "Structure the formal argument",
+        "schema": "structure_argument"
+      },
+      {
+        "step": 7,
+        "description": "Draft the categorical premises",
+        "schema": "draft_premises"
+      },
+      {
+        "step": 8,
+        "description": "Filter out irrelevant data points",
+        "schema": "filter_data"
+      },
+      {
+        "step": 9,
+        "description": "Verify the truth of the premises",
+        "schema": "verify_premises"
+      },
+      {
+        "step": 10,
+        "description": "Establish a general principle",
+        "schema": "establish_principle"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "acf817c5f1435e1dbe41da2dda82c7be78e6de32e20e964b23f3675792590bb7:7dcbbe2ac642c6c9b5fb5ea24e25e015b32b6acebb7f8cc345ba4aec5020a851": {
+    "step_actions": [
+      "dice_tomatoes",
+      "wash_produce",
+      "mince_onion",
+      "chill_mixture",
+      "juice_lime",
+      "season_mixture",
+      "chop_cilantro",
+      "mince_jalapeno",
+      "combine_ingredients",
+      "toss_ingredients"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Finely dice the Roma tomatoes",
+        "schema": "dice_tomatoes"
+      },
+      {
+        "step": 2,
+        "description": "Wash all fresh produce under cold water",
+        "schema": "wash_produce"
+      },
+      {
+        "step": 3,
+        "description": "Mince the white onion",
+        "schema": "mince_onion"
+      },
+      {
+        "step": 4,
+        "description": "Chill the mixture in the refrigerator to let flavors marry",
+        "schema": "chill_mixture"
+      },
+      {
+        "step": 5,
+        "description": "Juice a fresh lime",
+        "schema": "juice_lime"
+      },
+      {
+        "step": 6,
+        "description": "Season with sea salt and black pepper",
+        "schema": "season_mixture"
+      },
+      {
+        "step": 7,
+        "description": "Finely chop a bunch of fresh cilantro",
+        "schema": "chop_cilantro"
+      },
+      {
+        "step": 8,
+        "description": "Seed and mince a large jalape\u00f1o",
+        "schema": "mince_jalapeno"
+      },
+      {
+        "step": 9,
+        "description": "Combine the lime juice with the chopped vegetables in a bowl",
+        "schema": "combine_ingredients"
+      },
+      {
+        "step": 10,
+        "description": "Toss the tomatoes and onions together",
+        "schema": "toss_ingredients"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "1353790c03107c79b852c7c1cc5c90f7a12d8ee0dd574b4975c0bf4191c61684:f136d285890b5e402d471a51d5a727b8a71d5ec8cec3c9e672e8905707ad0bff": {
+    "step_actions": [
+      "purchase_turnips",
+      "preheat_oven",
+      "garnish_dish",
+      "toss_turnips",
+      "whisk_mixture",
+      "wash_turnips",
+      "grease_sheet",
+      "dice_turnips",
+      "roast_turnips",
+      "dry_turnips"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase fresh turnips from the farmer's market",
+        "schema": "purchase_turnips"
+      },
+      {
+        "step": 2,
+        "description": "Preheat the oven to 400 degrees Fahrenheit",
+        "schema": "preheat_oven"
+      },
+      {
+        "step": 3,
+        "description": "Garnish the finished dish with fresh parsley",
+        "schema": "garnish_dish"
+      },
+      {
+        "step": 4,
+        "description": "Toss the turnips in the oil and spice mixture",
+        "schema": "toss_turnips"
+      },
+      {
+        "step": 5,
+        "description": "Whisk together olive oil, salt, and rosemary in a bowl",
+        "schema": "whisk_mixture"
+      },
+      {
+        "step": 6,
+        "description": "Wash and scrub the turnips to remove dirt",
+        "schema": "wash_turnips"
+      },
+      {
+        "step": 7,
+        "description": "Lightly grease a large rimmed baking sheet",
+        "schema": "grease_sheet"
+      },
+      {
+        "step": 8,
+        "description": "Peel and dice the turnips into uniform cubes",
+        "schema": "dice_turnips"
+      },
+      {
+        "step": 9,
+        "description": "Roast the turnips in the oven until golden brown",
+        "schema": "roast_turnips"
+      },
+      {
+        "step": 10,
+        "description": "Pat the turnips dry with a clean kitchen towel",
+        "schema": "dry_turnips"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "d2e08884fa6d8f74ba64c02d56778a226a7ba7cba1cfa520251d1ab5d860d870:f456fb9a48aaa685736a21ff747471b4ef6583be828c4ef311ef71ac6b5b0dfb": {
+    "step_actions": [
+      "locate_scale",
+      "record_log",
+      "open_app",
+      "type_factor",
+      "read_kg",
+      "search_formula",
+      "multiply_values",
+      "check_calibration",
+      "clear_history",
+      "find_log"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Locate the digital scale",
+        "schema": "locate_scale"
+      },
+      {
+        "step": 2,
+        "description": "Record the final weight in the fitness log",
+        "schema": "record_log"
+      },
+      {
+        "step": 3,
+        "description": "Open the calculator app on your phone",
+        "schema": "open_app"
+      },
+      {
+        "step": 4,
+        "description": "Type the conversion factor 2.20462 into the calculator",
+        "schema": "type_factor"
+      },
+      {
+        "step": 5,
+        "description": "Place the object on the scale and read the kilogram value",
+        "schema": "read_kg"
+      },
+      {
+        "step": 6,
+        "description": "Search for the standard conversion formula online",
+        "schema": "search_formula"
+      },
+      {
+        "step": 7,
+        "description": "Multiply the kilogram reading by the conversion factor",
+        "schema": "multiply_values"
+      },
+      {
+        "step": 8,
+        "description": "Double-check the scale's calibration setting",
+        "schema": "check_calibration"
+      },
+      {
+        "step": 9,
+        "description": "Clear the calculation history for the next use",
+        "schema": "clear_history"
+      },
+      {
+        "step": 10,
+        "description": "Find a pen and the fitness logbook",
+        "schema": "find_log"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e3f5eb653b20f6125916582c38ccb6e197646c1945788809dab2b6eded989131:526be59373432b17421623ac214dea2ce5e93df36ed91317a5e6a89cc578ceb1": {
+    "step_actions": [
+      "collect_specimens",
+      "purchase_supplies",
+      "research_flora",
+      "prepare_adhesive",
+      "store_sheets",
+      "press_plants",
+      "label_specimens",
+      "arrange_layout",
+      "trim_specimens",
+      "secure_plants"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Collect plant specimens from the field",
+        "schema": "collect_specimens"
+      },
+      {
+        "step": 2,
+        "description": "Purchase acid-free mounting paper and archival glue",
+        "schema": "purchase_supplies"
+      },
+      {
+        "step": 3,
+        "description": "Research local flora and identification keys",
+        "schema": "research_flora"
+      },
+      {
+        "step": 4,
+        "description": "Prepare the mounting adhesive and tools",
+        "schema": "prepare_adhesive"
+      },
+      {
+        "step": 5,
+        "description": "Store the finished sheets in a climate-controlled cabinet",
+        "schema": "store_sheets"
+      },
+      {
+        "step": 6,
+        "description": "Press and dry the collected plants in a heavy press",
+        "schema": "press_plants"
+      },
+      {
+        "step": 7,
+        "description": "Label the specimens with date and location data",
+        "schema": "label_specimens"
+      },
+      {
+        "step": 8,
+        "description": "Arrange the layout of the plants on the paper",
+        "schema": "arrange_layout"
+      },
+      {
+        "step": 9,
+        "description": "Clean and trim the specimens for display",
+        "schema": "trim_specimens"
+      },
+      {
+        "step": 10,
+        "description": "Secure the plants to the mounting paper",
+        "schema": "secure_plants"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "08a001d6a13d556dfd1075199cd61d7cb5847d3ea92034bb698d2ba815379f23:9a85fef421170dfe7b8fc5c510cbed0247bca26c7b0da381b7aa2cf0be50ed08": {
+    "step_actions": [
+      "drain",
+      "dice",
+      "flake",
+      "whisk",
+      "mix_egg",
+      "combine",
+      "form",
+      "hydrate",
+      "pan_fry",
+      "sauce"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Drain the liquid from the canned tuna",
+        "schema": "drain"
+      },
+      {
+        "step": 2,
+        "description": "Finely dice the celery and onions",
+        "schema": "dice"
+      },
+      {
+        "step": 3,
+        "description": "Flake the tuna into a large mixing bowl",
+        "schema": "flake"
+      },
+      {
+        "step": 4,
+        "description": "Whisk eggs and lemon juice in a small bowl",
+        "schema": "whisk"
+      },
+      {
+        "step": 5,
+        "description": "Mix the egg wash with breadcrumbs and spices",
+        "schema": "mix_egg"
+      },
+      {
+        "step": 6,
+        "description": "Combine the tuna and diced vegetables",
+        "schema": "combine"
+      },
+      {
+        "step": 7,
+        "description": "Form the mixture into small round patties",
+        "schema": "form"
+      },
+      {
+        "step": 8,
+        "description": "Let the breadcrumb mixture hydrate",
+        "schema": "hydrate"
+      },
+      {
+        "step": 9,
+        "description": "Pan-fry the patties until golden brown",
+        "schema": "pan_fry"
+      },
+      {
+        "step": 10,
+        "description": "Prepare the dipping sauce",
+        "schema": "sauce"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e1ab2ff3a8119f6817cff1bd0a30a37d2470405016c19a0eddc2ba3d63f988fc:2ce25774b747dd3642a37e93a3f25c58f2b64346232e2e653b3906003e6e2ec5": {
+    "step_actions": [
+      "toss_vegetables",
+      "purchase_squash_carrots",
+      "spread_vegetables",
+      "roast_vegetables",
+      "preheat_oven",
+      "wash_peel_vegetables",
+      "chop_vegetables",
+      "line_baking_tray",
+      "place_tray_in_oven",
+      "deglaze_pan"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Toss the chopped vegetables with olive oil and salt",
+        "schema": "toss_vegetables"
+      },
+      {
+        "step": 2,
+        "description": "Purchase fresh squash and carrots from the market",
+        "schema": "purchase_squash_carrots"
+      },
+      {
+        "step": 3,
+        "description": "Spread the seasoned vegetables evenly across a baking sheet",
+        "schema": "spread_vegetables"
+      },
+      {
+        "step": 4,
+        "description": "Roast the vegetables in the oven until tender",
+        "schema": "roast_vegetables"
+      },
+      {
+        "step": 5,
+        "description": "Preheat the oven to 425 degrees Fahrenheit",
+        "schema": "preheat_oven"
+      },
+      {
+        "step": 6,
+        "description": "Wash and peel the root vegetables",
+        "schema": "wash_peel_vegetables"
+      },
+      {
+        "step": 7,
+        "description": "Chop the vegetables into bite-sized cubes",
+        "schema": "chop_vegetables"
+      },
+      {
+        "step": 8,
+        "description": "Line the baking tray with parchment paper",
+        "schema": "line_baking_tray"
+      },
+      {
+        "step": 9,
+        "description": "Place the tray into the center rack of the oven",
+        "schema": "place_tray_in_oven"
+      },
+      {
+        "step": 10,
+        "description": "Deglaze the roasting pan for a balsamic reduction",
+        "schema": "deglaze_pan"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "1001b1c52886b263a3ad7417d059908b769bd0a8c46c52f8a5c0bacb41111240:4880c97c4c1e8503819994a795dd07f7685a5d49d21f9dc191a7e58e83da36e7": {
+    "step_actions": [
+      "do_declutter",
+      "do_research",
+      "do_purchase",
+      "do_shred",
+      "do_sort",
+      "do_clean",
+      "do_load",
+      "do_drive",
+      "do_organize",
+      "do_write"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Declutter the home office",
+        "schema": "do_declutter"
+      },
+      {
+        "step": 2,
+        "description": "Research local charity donation centers",
+        "schema": "do_research"
+      },
+      {
+        "step": 3,
+        "description": "Purchase a new physical planner",
+        "schema": "do_purchase"
+      },
+      {
+        "step": 4,
+        "description": "Shred old sensitive documents",
+        "schema": "do_shred"
+      },
+      {
+        "step": 5,
+        "description": "Sort through clothes to give away",
+        "schema": "do_sort"
+      },
+      {
+        "step": 6,
+        "description": "Deep clean the empty desk and shelves",
+        "schema": "do_clean"
+      },
+      {
+        "step": 7,
+        "description": "Load the car with donation bags",
+        "schema": "do_load"
+      },
+      {
+        "step": 8,
+        "description": "Drive to the donation center and drop off items",
+        "schema": "do_drive"
+      },
+      {
+        "step": 9,
+        "description": "Organize remaining files into new folders",
+        "schema": "do_organize"
+      },
+      {
+        "step": 10,
+        "description": "Write down goals and schedule for January",
+        "schema": "do_write"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/qwen3.6-35b-a3b/nodes10_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "e7eab06f26d6d8b96f545b9b3f41c58ef2eb93143de65beabd67252a222cc067:b632ef44dd27f86cd75821f7b618bc8eadbb82b2c655930a48535f7e75eeed6c": {
+    "step_actions": [
+      "research_maps",
+      "download_data",
+      "pack_backpack",
+      "charge_powerbank",
+      "load_gear",
+      "check_weather",
+      "book_campsite",
+      "purchase_snacks",
+      "set_alarm",
+      "check_fire_bans",
+      "create_list",
+      "fill_gas",
+      "inspect_boots",
+      "wash_clothes",
+      "withdraw_cash"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research national park trail maps",
+        "schema": "research_maps"
+      },
+      {
+        "step": 2,
+        "description": "Download offline navigation data",
+        "schema": "download_data"
+      },
+      {
+        "step": 3,
+        "description": "Pack a waterproof backpack",
+        "schema": "pack_backpack"
+      },
+      {
+        "step": 4,
+        "description": "Charge the portable power bank",
+        "schema": "charge_powerbank"
+      },
+      {
+        "step": 5,
+        "description": "Load the gear into the car",
+        "schema": "load_gear"
+      },
+      {
+        "step": 6,
+        "description": "Check the local weather forecast",
+        "schema": "check_weather"
+      },
+      {
+        "step": 7,
+        "description": "Book a nearby campsite",
+        "schema": "book_campsite"
+      },
+      {
+        "step": 8,
+        "description": "Purchase high-protein trail snacks",
+        "schema": "purchase_snacks"
+      },
+      {
+        "step": 9,
+        "description": "Set the morning alarm",
+        "schema": "set_alarm"
+      },
+      {
+        "step": 10,
+        "description": "Check for any active fire bans",
+        "schema": "check_fire_bans"
+      },
+      {
+        "step": 11,
+        "description": "Create a comprehensive supply list",
+        "schema": "create_list"
+      },
+      {
+        "step": 12,
+        "description": "Fill up the car's gas tank",
+        "schema": "fill_gas"
+      },
+      {
+        "step": 13,
+        "description": "Inspect hiking boots for wear",
+        "schema": "inspect_boots"
+      },
+      {
+        "step": 14,
+        "description": "Wash and dry hiking clothes",
+        "schema": "wash_clothes"
+      },
+      {
+        "step": 15,
+        "description": "Withdraw emergency cash from an ATM",
+        "schema": "withdraw_cash"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "483326bc913a9ef1b1bb0ea58f96f187a3f3dd3df029d3a46c76634ac77c1563:89dfe53e6bbe270cc8ebb34f616c8f8b3a1cc0b18c53fb3ec141fd0a371aea9c": {
+    "step_actions": [
+      "sketch_layouts",
+      "research_aesthetics",
+      "draft_dialogue",
+      "finalize_strip",
+      "brainstorm_theme",
+      "design_monster",
+      "letter_bubbles",
+      "review_composition",
+      "create_profile",
+      "purchase_supplies",
+      "select_palette",
+      "refine_monster",
+      "setup_tablet",
+      "find_inspiration",
+      "clean_workspace"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Sketch the rough pencil layouts for the panels",
+        "schema": "sketch_layouts"
+      },
+      {
+        "step": 2,
+        "description": "Research nostalgic toys and 90s playground aesthetics",
+        "schema": "research_aesthetics"
+      },
+      {
+        "step": 3,
+        "description": "Draft the dialogue for the main characters",
+        "schema": "draft_dialogue"
+      },
+      {
+        "step": 4,
+        "description": "Apply final ink and digital colors to the strip",
+        "schema": "finalize_strip"
+      },
+      {
+        "step": 5,
+        "description": "Brainstorm the central theme of the story",
+        "schema": "brainstorm_theme"
+      },
+      {
+        "step": 6,
+        "description": "Design the visual look of the imaginary monster",
+        "schema": "design_monster"
+      },
+      {
+        "step": 7,
+        "description": "Letter the speech bubbles and sound effects",
+        "schema": "letter_bubbles"
+      },
+      {
+        "step": 8,
+        "description": "Review the final composition for visual flow",
+        "schema": "review_composition"
+      },
+      {
+        "step": 9,
+        "description": "Create a character profile for the protagonist",
+        "schema": "create_profile"
+      },
+      {
+        "step": 10,
+        "description": "Purchase high-quality bristol board and ink pens",
+        "schema": "purchase_supplies"
+      },
+      {
+        "step": 11,
+        "description": "Select a vibrant color palette for the dream sequences",
+        "schema": "select_palette"
+      },
+      {
+        "step": 12,
+        "description": "Refine the monster's textures and shadows",
+        "schema": "refine_monster"
+      },
+      {
+        "step": 13,
+        "description": "Set up the digital drawing tablet and software",
+        "schema": "setup_tablet"
+      },
+      {
+        "step": 14,
+        "description": "Look through old childhood photo albums for inspiration",
+        "schema": "find_inspiration"
+      },
+      {
+        "step": 15,
+        "description": "Clean the workspace and sharpen all pencils",
+        "schema": "clean_workspace"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "fdc2b29f6cbee35ab2d6e5b8f2d5a5581d2e00b5d5cba1295b7c776c4d322a1e:5b98ad2da86ef6c067788cc163bbfde95d63f418c815b7fc3228cb5d4e2c6c2f": {
+    "step_actions": [
+      "purchase_tickets",
+      "charge_power_bank",
+      "check_showtimes",
+      "decide_movie",
+      "watch_trailer",
+      "invite_friends",
+      "renew_internet",
+      "read_reviews",
+      "drive_to_theater",
+      "research_theater",
+      "browse_theories",
+      "ask_day_off",
+      "check_balance",
+      "coordinate_date",
+      "pack_bag"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase the cinema tickets online",
+        "schema": "purchase_tickets"
+      },
+      {
+        "step": 2,
+        "description": "Charge the portable power bank",
+        "schema": "charge_power_bank"
+      },
+      {
+        "step": 3,
+        "description": "Check the local theater showtimes",
+        "schema": "check_showtimes"
+      },
+      {
+        "step": 4,
+        "description": "Decide which superhero movie to watch",
+        "schema": "decide_movie"
+      },
+      {
+        "step": 5,
+        "description": "Watch the movie trailer on YouTube",
+        "schema": "watch_trailer"
+      },
+      {
+        "step": 6,
+        "description": "Invite a group of friends via text",
+        "schema": "invite_friends"
+      },
+      {
+        "step": 7,
+        "description": "Renew the monthly internet subscription",
+        "schema": "renew_internet"
+      },
+      {
+        "step": 8,
+        "description": "Read professional critic reviews",
+        "schema": "read_reviews"
+      },
+      {
+        "step": 9,
+        "description": "Drive to the movie theater",
+        "schema": "drive_to_theater"
+      },
+      {
+        "step": 10,
+        "description": "Research which theater has the best screen",
+        "schema": "research_theater"
+      },
+      {
+        "step": 11,
+        "description": "Browse fan theories on movie forums",
+        "schema": "browse_theories"
+      },
+      {
+        "step": 12,
+        "description": "Ask for a day off from work",
+        "schema": "ask_day_off"
+      },
+      {
+        "step": 13,
+        "description": "Check the bank account balance",
+        "schema": "check_balance"
+      },
+      {
+        "step": 14,
+        "description": "Coordinate the best date for the outing",
+        "schema": "coordinate_date"
+      },
+      {
+        "step": 15,
+        "description": "Pack a bag with snacks and the power bank",
+        "schema": "pack_bag"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "04003c73beddf45ca81092378c25fae2672ac1d640e6a7c78bb223deff7250c0:0e958bd1014456063049176df23c7d3239f695c839b8cf1f4048efef751c3bff": {
+    "step_actions": [
+      "purchase_parchment",
+      "draft_outlines",
+      "color_code_points",
+      "research_meridians",
+      "consult_instructor",
+      "install_software",
+      "locate_store",
+      "setup_table",
+      "finalize_layout",
+      "proofread_labels",
+      "print_copies",
+      "apply_laminate",
+      "sketch_concepts",
+      "schedule_appointment",
+      "withdraw_cash"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase high-quality parchment paper",
+        "schema": "purchase_parchment"
+      },
+      {
+        "step": 2,
+        "description": "Draft the anatomical outlines for the foot zones",
+        "schema": "draft_outlines"
+      },
+      {
+        "step": 3,
+        "description": "Color-code the organ pressure points",
+        "schema": "color_code_points"
+      },
+      {
+        "step": 4,
+        "description": "Research traditional Chinese meridian correlations",
+        "schema": "research_meridians"
+      },
+      {
+        "step": 5,
+        "description": "Consult with a certified reflexology instructor",
+        "schema": "consult_instructor"
+      },
+      {
+        "step": 6,
+        "description": "Install professional graphic design software",
+        "schema": "install_software"
+      },
+      {
+        "step": 7,
+        "description": "Locate a specialty art supply store",
+        "schema": "locate_store"
+      },
+      {
+        "step": 8,
+        "description": "Set up the drafting table and lighting",
+        "schema": "setup_table"
+      },
+      {
+        "step": 9,
+        "description": "Finalize the digital layout of the charts",
+        "schema": "finalize_layout"
+      },
+      {
+        "step": 10,
+        "description": "Proofread the terminology and labels",
+        "schema": "proofread_labels"
+      },
+      {
+        "step": 11,
+        "description": "Print the high-resolution master copies",
+        "schema": "print_copies"
+      },
+      {
+        "step": 12,
+        "description": "Apply a protective laminate coating to the charts",
+        "schema": "apply_laminate"
+      },
+      {
+        "step": 13,
+        "description": "Sketch the initial design concepts digitally",
+        "schema": "sketch_concepts"
+      },
+      {
+        "step": 14,
+        "description": "Schedule an appointment with a specialist",
+        "schema": "schedule_appointment"
+      },
+      {
+        "step": 15,
+        "description": "Withdraw cash for supplies",
+        "schema": "withdraw_cash"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a24df3fc4a538e122d0d1ccfe0c9b01b4adc37b3b91eb701b7973c79263b3c5c:d791fc780fb0fad34ff423d54c799e8c2af7e196d7fd089f90d39570c0022986": {
+    "step_actions": [
+      "measure_dimensions",
+      "finalize_purchase",
+      "research_dimmer",
+      "sketch_layout",
+      "look_inspiration",
+      "determine_function",
+      "compare_prices",
+      "select_style",
+      "create_mood_board",
+      "consult_electrician",
+      "calculate_lumens",
+      "read_reviews",
+      "order_hardware",
+      "draft_maintenance",
+      "set_budget"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Measure the ceiling height and cabinet dimensions",
+        "schema": "measure_dimensions"
+      },
+      {
+        "step": 2,
+        "description": "Finalize the purchase of the light fixtures",
+        "schema": "finalize_purchase"
+      },
+      {
+        "step": 3,
+        "description": "Research compatible LED dimmer switches",
+        "schema": "research_dimmer"
+      },
+      {
+        "step": 4,
+        "description": "Sketch a lighting layout for task and ambient zones",
+        "schema": "sketch_layout"
+      },
+      {
+        "step": 5,
+        "description": "Look for inspiration in interior design magazines",
+        "schema": "look_inspiration"
+      },
+      {
+        "step": 6,
+        "description": "Determine the primary function of the kitchen space",
+        "schema": "determine_function"
+      },
+      {
+        "step": 7,
+        "description": "Compare prices between different lighting showrooms",
+        "schema": "compare_prices"
+      },
+      {
+        "step": 8,
+        "description": "Select the specific style of pendant lights and recessed cans",
+        "schema": "select_style"
+      },
+      {
+        "step": 9,
+        "description": "Create a mood board for the kitchen aesthetic",
+        "schema": "create_mood_board"
+      },
+      {
+        "step": 10,
+        "description": "Consult with an electrician about wiring capacity",
+        "schema": "consult_electrician"
+      },
+      {
+        "step": 11,
+        "description": "Calculate the total lumens required for the room",
+        "schema": "calculate_lumens"
+      },
+      {
+        "step": 12,
+        "description": "Read online reviews for various bulb color temperatures",
+        "schema": "read_reviews"
+      },
+      {
+        "step": 13,
+        "description": "Order the matching dimmer switches and hardware",
+        "schema": "order_hardware"
+      },
+      {
+        "step": 14,
+        "description": "Draft a maintenance plan for cleaning the fixtures",
+        "schema": "draft_maintenance"
+      },
+      {
+        "step": 15,
+        "description": "Set a total budget for the lighting project",
+        "schema": "set_budget"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "05b10549ac89530acafeff96ea2c91dc8ffdba87f6be42811bcb0fe8fc7e1ebe:565600edf53bf8f1819aa3286f80f65967a138959f120580c4f7508ff4eceaee": {
+    "step_actions": [
+      "locate_gown",
+      "warm_iron",
+      "iron_gown",
+      "layout_suit",
+      "run_bath",
+      "wash_collar",
+      "fasten_booties",
+      "put_on_shoes_coat",
+      "dress_baby",
+      "steam_ribbon",
+      "polish_jewelry",
+      "bathe_baby",
+      "get_dressed_self",
+      "gather_necklace",
+      "pack_bag"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Locate the heirloom baptismal gown in the attic",
+        "schema": "locate_gown"
+      },
+      {
+        "step": 2,
+        "description": "Warm up the iron",
+        "schema": "warm_iron"
+      },
+      {
+        "step": 3,
+        "description": "Iron the baby's gown and bonnet",
+        "schema": "iron_gown"
+      },
+      {
+        "step": 4,
+        "description": "Layout your own formal suit and accessories",
+        "schema": "layout_suit"
+      },
+      {
+        "step": 5,
+        "description": "Run a warm bath for the baby",
+        "schema": "run_bath"
+      },
+      {
+        "step": 6,
+        "description": "Hand-wash the delicate lace collar",
+        "schema": "wash_collar"
+      },
+      {
+        "step": 7,
+        "description": "Fasten the baby's silk booties",
+        "schema": "fasten_booties"
+      },
+      {
+        "step": 8,
+        "description": "Put on your own dress shoes and coat",
+        "schema": "put_on_shoes_coat"
+      },
+      {
+        "step": 9,
+        "description": "Carefully dress the baby in the gown",
+        "schema": "dress_baby"
+      },
+      {
+        "step": 10,
+        "description": "Steam the wrinkles out of the gown's ribbon",
+        "schema": "steam_ribbon"
+      },
+      {
+        "step": 11,
+        "description": "Polish your jewelry",
+        "schema": "polish_jewelry"
+      },
+      {
+        "step": 12,
+        "description": "Bathe and dry the baby",
+        "schema": "bathe_baby"
+      },
+      {
+        "step": 13,
+        "description": "Get dressed in your formal attire",
+        "schema": "get_dressed_self"
+      },
+      {
+        "step": 14,
+        "description": "Gather the silver cross necklace",
+        "schema": "gather_necklace"
+      },
+      {
+        "step": 15,
+        "description": "Pack the diaper bag with essentials",
+        "schema": "pack_bag"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "3e3bac96adba180ec0638c7c234761872076b81b7f5ba3dd72bc5d7e4f503f2c:5293e5891733083a37d29162ba892bf560897cf0b3c7b4ad9704a799245b66c2": {
+    "step_actions": [
+      "do_finalize_contract",
+      "do_schedule_home_visit",
+      "do_research_breeds",
+      "do_purchase_food",
+      "do_submit_application",
+      "do_visit_shelter",
+      "do_buy_carrier",
+      "do_read_books",
+      "do_purchase_bed",
+      "do_call_vet",
+      "do_clear_space",
+      "do_host_inspection",
+      "do_pick_up_pet",
+      "do_wait_background",
+      "do_prepare_budget"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Finalize the adoption contract",
+        "schema": "do_finalize_contract"
+      },
+      {
+        "step": 2,
+        "description": "Schedule the home visit with the rescue agency",
+        "schema": "do_schedule_home_visit"
+      },
+      {
+        "step": 3,
+        "description": "Research different animal breeds",
+        "schema": "do_research_breeds"
+      },
+      {
+        "step": 4,
+        "description": "Purchase pet food and water bowls",
+        "schema": "do_purchase_food"
+      },
+      {
+        "step": 5,
+        "description": "Submit the initial online application",
+        "schema": "do_submit_application"
+      },
+      {
+        "step": 6,
+        "description": "Visit a local animal shelter to meet candidates",
+        "schema": "do_visit_shelter"
+      },
+      {
+        "step": 7,
+        "description": "Buy a secure pet carrier for transport",
+        "schema": "do_buy_carrier"
+      },
+      {
+        "step": 8,
+        "description": "Read books on pet training and behavior",
+        "schema": "do_read_books"
+      },
+      {
+        "step": 9,
+        "description": "Purchase a comfortable pet bed",
+        "schema": "do_purchase_bed"
+      },
+      {
+        "step": 10,
+        "description": "Call a local veterinarian to set up a first check-up",
+        "schema": "do_call_vet"
+      },
+      {
+        "step": 11,
+        "description": "Clear a dedicated space in the living room",
+        "schema": "do_clear_space"
+      },
+      {
+        "step": 12,
+        "description": "Host the rescue volunteer for a home inspection",
+        "schema": "do_host_inspection"
+      },
+      {
+        "step": 13,
+        "description": "Pick up the pet and bring them home",
+        "schema": "do_pick_up_pet"
+      },
+      {
+        "step": 14,
+        "description": "Wait for the application background check",
+        "schema": "do_wait_background"
+      },
+      {
+        "step": 15,
+        "description": "Prepare the \"New Pet\" budget spreadsheet",
+        "schema": "do_prepare_budget"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/deepseek_deepseek-v4-flash/nodes15_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "a7c09f914da7a91c5b479239457f11e44c72b0aff95f122f7054dc07390092f7:ecaa0b7a01a634e7483787f02a96c45bd9d980f283274d9b801e41641f7d81b4": {
+    "step_actions": [
+      "purchase_map",
+      "study_thumb_head",
+      "memorize_digestive",
+      "practice_gallbladder",
+      "wash_hands",
+      "identify_distinction",
+      "lay_chart_flat",
+      "cross_reference_lungs",
+      "learn_color_coding",
+      "apply_oil",
+      "read_legend",
+      "compare_finger_zones",
+      "trace_spinal_line",
+      "locate_solar_plexus",
+      "set_timer",
+      "map_heart_area",
+      "verify_kidney_bladder",
+      "note_endocrine_points",
+      "clear_workspace",
+      "position_hands"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Purchase a high-resolution anatomical reflexology map",
+        "schema": "purchase_map"
+      },
+      {
+        "step": 2,
+        "description": "Study the relationship between the thumb and the head/neck region",
+        "schema": "study_thumb_head"
+      },
+      {
+        "step": 3,
+        "description": "Memorize the specific pressure points for the digestive tract",
+        "schema": "memorize_digestive"
+      },
+      {
+        "step": 4,
+        "description": "Practice locating the gallbladder point on the right palm",
+        "schema": "practice_gallbladder"
+      },
+      {
+        "step": 5,
+        "description": "Wash and dry your hands thoroughly",
+        "schema": "wash_hands"
+      },
+      {
+        "step": 6,
+        "description": "Identify the distinction between the left and right hand charts",
+        "schema": "identify_distinction"
+      },
+      {
+        "step": 7,
+        "description": "Lay the chart flat on a well-lit surface",
+        "schema": "lay_chart_flat"
+      },
+      {
+        "step": 8,
+        "description": "Cross-reference the lung zones on both hands",
+        "schema": "cross_reference_lungs"
+      },
+      {
+        "step": 9,
+        "description": "Learn the color-coding system for different organ groups",
+        "schema": "learn_color_coding"
+      },
+      {
+        "step": 10,
+        "description": "Apply a small amount of massage oil to the hands",
+        "schema": "apply_oil"
+      },
+      {
+        "step": 11,
+        "description": "Read the introductory legend on the chart's margin",
+        "schema": "read_legend"
+      },
+      {
+        "step": 12,
+        "description": "Compare the chart's finger zones to your own fingertips",
+        "schema": "compare_finger_zones"
+      },
+      {
+        "step": 13,
+        "description": "Trace the spinal line along the outer edge of the thumb",
+        "schema": "trace_spinal_line"
+      },
+      {
+        "step": 14,
+        "description": "Locate the solar plexus point in the center of the palm",
+        "schema": "locate_solar_plexus"
+      },
+      {
+        "step": 15,
+        "description": "Set a relaxing timer for the practice session",
+        "schema": "set_timer"
+      },
+      {
+        "step": 16,
+        "description": "Map the heart reflex area on the left hand specifically",
+        "schema": "map_heart_area"
+      },
+      {
+        "step": 17,
+        "description": "Verify the kidney and bladder locations near the wrist",
+        "schema": "verify_kidney_bladder"
+      },
+      {
+        "step": 18,
+        "description": "Note the endocrine system points on the thumb joints",
+        "schema": "note_endocrine_points"
+      },
+      {
+        "step": 19,
+        "description": "Clear a comfortable workspace",
+        "schema": "clear_workspace"
+      },
+      {
+        "step": 20,
+        "description": "Position your hands comfortably under a magnifying lamp",
+        "schema": "position_hands"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "666276247eb640e3a44dfcd050e04c43e19d9d315641003b6201035325201828:70fe8b365ef31d8f75be40df7397ff8b629fe378b556153925d235732cb9cc72": {
+    "step_actions": [
+      "buy_pencils",
+      "watch_tutorial",
+      "research_wildflowers",
+      "purchase_sketchbook",
+      "compile_portfolio",
+      "practice_strokes",
+      "sketch_outlines",
+      "apply_ink",
+      "join_masterclass",
+      "master_ellipses",
+      "blend_gradients",
+      "gather_flowers",
+      "arrange_flowers",
+      "add_watercolor",
+      "erase_pencil",
+      "draw_textures",
+      "spray_fixative",
+      "study_anatomy",
+      "clean_workspace",
+      "sharpen_tools"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Buy a set of professional graphite pencils",
+        "schema": "buy_pencils"
+      },
+      {
+        "step": 2,
+        "description": "Watch an online tutorial on petal shading",
+        "schema": "watch_tutorial"
+      },
+      {
+        "step": 3,
+        "description": "Research different species of wildflowers for inspiration",
+        "schema": "research_wildflowers"
+      },
+      {
+        "step": 4,
+        "description": "Purchase a high-quality sketchbook",
+        "schema": "purchase_sketchbook"
+      },
+      {
+        "step": 5,
+        "description": "Compile a final portfolio of floral sketches",
+        "schema": "compile_portfolio"
+      },
+      {
+        "step": 6,
+        "description": "Practice basic circular strokes",
+        "schema": "practice_strokes"
+      },
+      {
+        "step": 7,
+        "description": "Sketch the initial outlines of a garden scene",
+        "schema": "sketch_outlines"
+      },
+      {
+        "step": 8,
+        "description": "Apply fine-liner ink to the pencil sketches",
+        "schema": "apply_ink"
+      },
+      {
+        "step": 9,
+        "description": "Sign up for a digital illustration masterclass",
+        "schema": "join_masterclass"
+      },
+      {
+        "step": 10,
+        "description": "Master the art of drawing perfect ellipses",
+        "schema": "master_ellipses"
+      },
+      {
+        "step": 11,
+        "description": "Practice blending gradients on a test sheet",
+        "schema": "blend_gradients"
+      },
+      {
+        "step": 12,
+        "description": "Gather fresh lilies and roses from the florist",
+        "schema": "gather_flowers"
+      },
+      {
+        "step": 13,
+        "description": "Arrange the flowers in a vase for a still-life study",
+        "schema": "arrange_flowers"
+      },
+      {
+        "step": 14,
+        "description": "Add watercolor washes to the inked drawings",
+        "schema": "add_watercolor"
+      },
+      {
+        "step": 15,
+        "description": "Erase the underlying pencil marks",
+        "schema": "erase_pencil"
+      },
+      {
+        "step": 16,
+        "description": "Draw detailed botanical textures",
+        "schema": "draw_textures"
+      },
+      {
+        "step": 17,
+        "description": "Spray the finished work with fixative",
+        "schema": "spray_fixative"
+      },
+      {
+        "step": 18,
+        "description": "Study the anatomy of a stamen and pistil",
+        "schema": "study_anatomy"
+      },
+      {
+        "step": 19,
+        "description": "Clean and organize your workspace",
+        "schema": "clean_workspace"
+      },
+      {
+        "step": 20,
+        "description": "Sharpen all drawing tools",
+        "schema": "sharpen_tools"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "b3af1a62160bc789f44149dc0b3315c2743352b74c68cca2c4d15ee4de7e2944:562549330bcc741e4805f7a0e95649924071798750f51fedeab2ce73f62153d3": {
+    "step_actions": [
+      "locate_lemon_juice",
+      "scrub_lemon_juice",
+      "apply_cream",
+      "prepare_paste",
+      "rinse_cold",
+      "slice_orange",
+      "rub_orange",
+      "pour_vinegar",
+      "final_rinse",
+      "massage_paste",
+      "wipe_counter",
+      "locate_towel",
+      "wash_soap",
+      "pat_dry",
+      "soak_fingertips",
+      "inspect_odor",
+      "air_dry",
+      "submerge_hands",
+      "rub_spoon",
+      "open_bottle"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Locate a bottle of concentrated lemon juice",
+        "schema": "locate_lemon_juice"
+      },
+      {
+        "step": 2,
+        "description": "Thoroughly scrub the lemon juice into your palms and fingers",
+        "schema": "scrub_lemon_juice"
+      },
+      {
+        "step": 3,
+        "description": "Apply a thick layer of moisturizing hand cream",
+        "schema": "apply_cream"
+      },
+      {
+        "step": 4,
+        "description": "Prepare a small bowl of baking soda paste",
+        "schema": "prepare_paste"
+      },
+      {
+        "step": 5,
+        "description": "Rinse your hands under cold running water",
+        "schema": "rinse_cold"
+      },
+      {
+        "step": 6,
+        "description": "Slice a fresh orange into halves",
+        "schema": "slice_orange"
+      },
+      {
+        "step": 7,
+        "description": "Rub the orange peels over your skin to release citrus oils",
+        "schema": "rub_orange"
+      },
+      {
+        "step": 8,
+        "description": "Pour a small amount of white vinegar into a shallow dish",
+        "schema": "pour_vinegar"
+      },
+      {
+        "step": 9,
+        "description": "Rinse your hands one final time with warm water",
+        "schema": "final_rinse"
+      },
+      {
+        "step": 10,
+        "description": "Massage the baking soda paste onto the affected areas",
+        "schema": "massage_paste"
+      },
+      {
+        "step": 11,
+        "description": "Wipe down the kitchen counter to clear the workspace",
+        "schema": "wipe_counter"
+      },
+      {
+        "step": 12,
+        "description": "Locate a clean microfiber hand towel",
+        "schema": "locate_towel"
+      },
+      {
+        "step": 13,
+        "description": "Wash your hands with mild dish soap",
+        "schema": "wash_soap"
+      },
+      {
+        "step": 14,
+        "description": "Pat your hands dry with the microfiber towel",
+        "schema": "pat_dry"
+      },
+      {
+        "step": 15,
+        "description": "Soak your fingertips in the vinegar for a deep deodorizing",
+        "schema": "soak_fingertips"
+      },
+      {
+        "step": 16,
+        "description": "Inspect your hands for any remaining bleach odor",
+        "schema": "inspect_odor"
+      },
+      {
+        "step": 17,
+        "description": "Let the skin air dry completely",
+        "schema": "air_dry"
+      },
+      {
+        "step": 18,
+        "description": "Submerge your hands in the vinegar dish",
+        "schema": "submerge_hands"
+      },
+      {
+        "step": 19,
+        "description": "Rub a stainless steel spoon between your wet hands",
+        "schema": "rub_spoon"
+      },
+      {
+        "step": 20,
+        "description": "Open the lemon juice bottle",
+        "schema": "open_bottle"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "7adc1c5181e9d68c5b24675234f5dbdbd24359b85103f4c2657a66a1ceb6fc99:51025cbb8a7c8fcf985688a1ad5142508e0fc92249d481055b5d54e052fdc746": {
+    "step_actions": [
+      "research_projects",
+      "print_resume",
+      "iron_outfit",
+      "pack_briefcase",
+      "set_alarm",
+      "map_route",
+      "put_shoes_out",
+      "charge_phone",
+      "shower_and_dress",
+      "eat_breakfast",
+      "check_weather",
+      "confirm_details",
+      "apply_deodorant",
+      "check_id",
+      "locate_wallet_keys",
+      "review_linkedin",
+      "mirror_check",
+      "shine_shoes",
+      "drive_to_office",
+      "brush_teeth"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Research the company's recent projects",
+        "schema": "research_projects"
+      },
+      {
+        "step": 2,
+        "description": "Print out five copies of the updated resume",
+        "schema": "print_resume"
+      },
+      {
+        "step": 3,
+        "description": "Select and iron a professional outfit",
+        "schema": "iron_outfit"
+      },
+      {
+        "step": 4,
+        "description": "Pack a briefcase with a notepad and pens",
+        "schema": "pack_briefcase"
+      },
+      {
+        "step": 5,
+        "description": "Set a backup alarm on your phone",
+        "schema": "set_alarm"
+      },
+      {
+        "step": 6,
+        "description": "Map out the driving route and check for road closures",
+        "schema": "map_route"
+      },
+      {
+        "step": 7,
+        "description": "Put the dress shoes out by the front door",
+        "schema": "put_shoes_out"
+      },
+      {
+        "step": 8,
+        "description": "Charge your phone to full capacity",
+        "schema": "charge_phone"
+      },
+      {
+        "step": 9,
+        "description": "Shower and get dressed in the ironed outfit",
+        "schema": "shower_and_dress"
+      },
+      {
+        "step": 10,
+        "description": "Eat a light, energizing breakfast",
+        "schema": "eat_breakfast"
+      },
+      {
+        "step": 11,
+        "description": "Check the weather forecast",
+        "schema": "check_weather"
+      },
+      {
+        "step": 12,
+        "description": "Confirm the interview time and suite number",
+        "schema": "confirm_details"
+      },
+      {
+        "step": 13,
+        "description": "Apply deodorant and cologne/perfume",
+        "schema": "apply_deodorant"
+      },
+      {
+        "step": 14,
+        "description": "Double-check that you have your photo ID",
+        "schema": "check_id"
+      },
+      {
+        "step": 15,
+        "description": "Locate your wallet and keys",
+        "schema": "locate_wallet_keys"
+      },
+      {
+        "step": 16,
+        "description": "Review the interviewer's LinkedIn profile",
+        "schema": "review_linkedin"
+      },
+      {
+        "step": 17,
+        "description": "Perform a final mirror check for stray hairs",
+        "schema": "mirror_check"
+      },
+      {
+        "step": 18,
+        "description": "Shine your dress shoes",
+        "schema": "shine_shoes"
+      },
+      {
+        "step": 19,
+        "description": "Drive to the office building",
+        "schema": "drive_to_office"
+      },
+      {
+        "step": 20,
+        "description": "Brush your teeth and use mouthwash",
+        "schema": "brush_teeth"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "45bd95568ea5ac4c6835b01fd20c695c1d85fd54be1d40082d100b4901fcb47c:3d42e471028cd134a6e22989bfe46c7e9d0f077d6613605c0a35809d47d596f8": {
+    "step_actions": [
+      "fill_water",
+      "research_diet",
+      "drive_to_park",
+      "schedule_vet",
+      "prepare_meal",
+      "purchase_bowls",
+      "clean_area",
+      "receive_clearance",
+      "play_fetch",
+      "purchase_kibble",
+      "sanitize_unit",
+      "attend_vet",
+      "apply_flea_preventative",
+      "setup_station",
+      "brush_coat",
+      "measure_weight",
+      "monitor_eating",
+      "pack_bag",
+      "consult_nutritionist",
+      "order_kit"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Fill water bowls with fresh water",
+        "schema": "fill_water"
+      },
+      {
+        "step": 2,
+        "description": "Research high-protein dietary requirements",
+        "schema": "research_diet"
+      },
+      {
+        "step": 3,
+        "description": "Drive to the local dog park",
+        "schema": "drive_to_park"
+      },
+      {
+        "step": 4,
+        "description": "Schedule a veterinary wellness exam",
+        "schema": "schedule_vet"
+      },
+      {
+        "step": 5,
+        "description": "Prepare a specialized raw food meal",
+        "schema": "prepare_meal"
+      },
+      {
+        "step": 6,
+        "description": "Purchase heavy-duty ceramic bowls",
+        "schema": "purchase_bowls"
+      },
+      {
+        "step": 7,
+        "description": "Clean up the feeding area",
+        "schema": "clean_area"
+      },
+      {
+        "step": 8,
+        "description": "Receive the dog's medical clearance",
+        "schema": "receive_clearance"
+      },
+      {
+        "step": 9,
+        "description": "Engage in a high-energy game of fetch",
+        "schema": "play_fetch"
+      },
+      {
+        "step": 10,
+        "description": "Purchase premium kibble and supplements",
+        "schema": "purchase_kibble"
+      },
+      {
+        "step": 11,
+        "description": "Sanitize the water dispensing unit",
+        "schema": "sanitize_unit"
+      },
+      {
+        "step": 12,
+        "description": "Attend the veterinary appointment",
+        "schema": "attend_vet"
+      },
+      {
+        "step": 13,
+        "description": "Apply flea and tick preventative",
+        "schema": "apply_flea_preventative"
+      },
+      {
+        "step": 14,
+        "description": "Set up a designated indoor feeding station",
+        "schema": "setup_station"
+      },
+      {
+        "step": 15,
+        "description": "Brush the dog's short coat",
+        "schema": "brush_coat"
+      },
+      {
+        "step": 16,
+        "description": "Measure the dog's current weight",
+        "schema": "measure_weight"
+      },
+      {
+        "step": 17,
+        "description": "Monitor the dog while eating",
+        "schema": "monitor_eating"
+      },
+      {
+        "step": 18,
+        "description": "Pack a bag with leashes and water",
+        "schema": "pack_bag"
+      },
+      {
+        "step": 19,
+        "description": "Consult with a canine nutritionist",
+        "schema": "consult_nutritionist"
+      },
+      {
+        "step": 20,
+        "description": "Order a grooming and medical kit",
+        "schema": "order_kit"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes20_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  },
+  "74d80bb9bec4d34bc080c008d8433b6df6110a1791e379bd7a87ee3996f5d129:6a4539a196f5b5c404b95e0a4a8abc31bdce9a49b52933a0523b80218b6b0697": {
+    "step_actions": [
+      "review_graph",
+      "gather_data",
+      "save_pdf",
+      "calc_fixed_costs",
+      "print_hard_copy",
+      "research_market",
+      "identify_overhead",
+      "categorize_costs",
+      "download_reports",
+      "verify_formula",
+      "calc_avg_var_cost",
+      "determine_margin",
+      "sum_fixed_costs",
+      "add_labels",
+      "calc_be_ratio",
+      "input_data",
+      "format_cells",
+      "calc_be_units",
+      "cross_reference_invoices",
+      "calibrate_printer",
+      "set_price",
+      "calc_be_dollars",
+      "analyze_competitor",
+      "verify_fixed_sum",
+      "generate_scatter_plot",
+      "calc_max_var_cost",
+      "analyze_seasonal",
+      "plot_lines",
+      "adjust_axes",
+      "write_summary"
+    ],
+    "evidence": [
+      {
+        "step": 1,
+        "description": "Review the final plotted graph for accuracy",
+        "schema": "review_graph"
+      },
+      {
+        "step": 2,
+        "description": "Gather raw manufacturing cost data",
+        "schema": "gather_data"
+      },
+      {
+        "step": 3,
+        "description": "Save the final chart as a PDF",
+        "schema": "save_pdf"
+      },
+      {
+        "step": 4,
+        "description": "Calculate total fixed costs",
+        "schema": "calc_fixed_costs"
+      },
+      {
+        "step": 5,
+        "description": "Print a hard copy of the break-even analysis",
+        "schema": "print_hard_copy"
+      },
+      {
+        "step": 6,
+        "description": "Research current market price for similar products",
+        "schema": "research_market"
+      },
+      {
+        "step": 7,
+        "description": "Identify all overhead expenses",
+        "schema": "identify_overhead"
+      },
+      {
+        "step": 8,
+        "description": "Categorize costs into variable and fixed components",
+        "schema": "categorize_costs"
+      },
+      {
+        "step": 9,
+        "description": "Download historical sales volume reports",
+        "schema": "download_reports"
+      },
+      {
+        "step": 10,
+        "description": "Verify the break-even formula results",
+        "schema": "verify_formula"
+      },
+      {
+        "step": 11,
+        "description": "Calculate the average variable cost per unit",
+        "schema": "calc_avg_var_cost"
+      },
+      {
+        "step": 12,
+        "description": "Determine the contribution margin",
+        "schema": "determine_margin"
+      },
+      {
+        "step": 13,
+        "description": "Sum all fixed cost line items",
+        "schema": "sum_fixed_costs"
+      },
+      {
+        "step": 14,
+        "description": "Add data labels to the graph",
+        "schema": "add_labels"
+      },
+      {
+        "step": 15,
+        "description": "Divide total fixed costs by the contribution margin",
+        "schema": "calc_be_ratio"
+      },
+      {
+        "step": 16,
+        "description": "Input data into the spreadsheet software",
+        "schema": "input_data"
+      },
+      {
+        "step": 17,
+        "description": "Format the spreadsheet cells for currency",
+        "schema": "format_cells"
+      },
+      {
+        "step": 18,
+        "description": "Calculate the break-even point in units",
+        "schema": "calc_be_units"
+      },
+      {
+        "step": 19,
+        "description": "Cross-reference variable costs with supplier invoices",
+        "schema": "cross_reference_invoices"
+      },
+      {
+        "step": 20,
+        "description": "Calibrate the printer for the final report",
+        "schema": "calibrate_printer"
+      },
+      {
+        "step": 21,
+        "description": "Set the projected unit selling price",
+        "schema": "set_price"
+      },
+      {
+        "step": 22,
+        "description": "Calculate the break-even point in sales dollars",
+        "schema": "calc_be_dollars"
+      },
+      {
+        "step": 23,
+        "description": "Conduct a competitor pricing analysis",
+        "schema": "analyze_competitor"
+      },
+      {
+        "step": 24,
+        "description": "Double-check the total fixed cost sum",
+        "schema": "verify_fixed_sum"
+      },
+      {
+        "step": 25,
+        "description": "Generate a scatter plot with a trend line",
+        "schema": "generate_scatter_plot"
+      },
+      {
+        "step": 26,
+        "description": "Calculate total variable costs at maximum capacity",
+        "schema": "calc_max_var_cost"
+      },
+      {
+        "step": 27,
+        "description": "Analyze seasonal sales fluctuations",
+        "schema": "analyze_seasonal"
+      },
+      {
+        "step": 28,
+        "description": "Plot the total cost and total revenue lines",
+        "schema": "plot_lines"
+      },
+      {
+        "step": 29,
+        "description": "Adjust the graph axes and scale",
+        "schema": "adjust_axes"
+      },
+      {
+        "step": 30,
+        "description": "Write a brief summary of the findings",
+        "schema": "write_summary"
+      }
+    ],
+    "source": "results/gen-data/pddl_formalizer/openrouter_gemini-3-flash/nodes30_n50_s42_nlrewrite_openrouter-gemini-3-flash/full_results.jsonl",
+    "review_method": "Assistant semantic inspection of numbered input descriptions and saved schema names; no duration, graph, or schedule matching."
+  }
+}

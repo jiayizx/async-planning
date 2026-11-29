@@ -1,6 +1,0 @@
-0.000: (light_stimulus step1) [120.000]
-0.000: (prevent_uncomfortable step2) [300.000]
-0.000: (mild_technique step3) [1800.000]
-0.000: (wear_watch step4) [600.000]
-0.000: (realize_dreaming step6) [30.000]
-1800.001: (combine_techniques step5) [900.000]

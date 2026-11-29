@@ -39,7 +39,7 @@ from src.experiments.robo_async.tag_filter import (
 )
 from src.method.pddl_solver import solve, batch_solve, SolverResult
 from src.method.nl_to_pddl import _truncate_solver_error
-from src.envs.robo_async.engine import Task, evaluate_from_text
+from src.envs.robo_async.engine import EVALUATION_VERSION, Task, evaluate_from_text
 from src.envs.robo_async.nl_generator import task_to_nl
 from src.envs.robo_async.tasks import load_all_tasks
 
@@ -509,6 +509,7 @@ def run_task(task: Task, task_dict: dict, llm, solver_timeout: float) -> dict:
     nl = task_to_nl(task_dict)
 
     result = {
+        "evaluation_version": EVALUATION_VERSION,
         "id":                  task.id,
         "difficulty":          task_dict.get("difficulty"),
         "speedup_ratio":       task_dict.get("speedup_ratio"),
@@ -563,6 +564,7 @@ def run_task(task: Task, task_dict: dict, llm, solver_timeout: float) -> dict:
     eval_result = evaluate_from_text(plan_text, task)
 
     result["success"]        = eval_result.success
+    result["evaluated_reward"] = eval_result.selected_reward
     result["makespan"]       = eval_result.makespan
     result["makespan_ratio"] = round(eval_result.makespan_ratio, 4)
     if not eval_result.success:
@@ -677,6 +679,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
         sr    = solver_outputs[i]
 
         r = {
+            "evaluation_version": EVALUATION_VERSION,
             "id":                  task.id,
             "difficulty":          td.get("difficulty"),
             "speedup_ratio":       td.get("speedup_ratio"),
@@ -705,6 +708,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
             r["solver_plan"] = plan_text
             eval_result = evaluate_from_text(plan_text, task)
             r["success"]        = eval_result.success
+            r["evaluated_reward"] = eval_result.selected_reward
             r["makespan"]       = eval_result.makespan
             r["makespan_ratio"] = round(eval_result.makespan_ratio, 4)
             if not eval_result.success:
@@ -779,6 +783,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
                 new_r["solver_plan"] = plan_text
                 eval_result = evaluate_from_text(plan_text, task)
                 new_r["success"] = eval_result.success
+                new_r["evaluated_reward"] = eval_result.selected_reward
                 new_r["makespan"] = eval_result.makespan
                 new_r["makespan_ratio"] = round(eval_result.makespan_ratio, 4)
                 if not eval_result.success:
@@ -841,6 +846,7 @@ def run(model_name: str, out_dir: str, task_dir: str,
     avg_ratio = sum(ratios) / len(ratios) if ratios else 0.0
 
     summary = {
+        "evaluation_version": EVALUATION_VERSION,
         "model":            model_name,
         "n_tasks":          n,
         "n_success":        n_success,

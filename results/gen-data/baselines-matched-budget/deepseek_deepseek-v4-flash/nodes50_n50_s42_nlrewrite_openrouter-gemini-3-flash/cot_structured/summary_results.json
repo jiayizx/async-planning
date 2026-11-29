@@ -1,0 +1,17 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "deepseek/deepseek-v4-flash",
+  "icl_examples": 0,
+  "cot": true,
+  "structured_output": true,
+  "max_tokens": 32768,
+  "script_makespan_accuracy": 0.98,
+  "plan_accuracy": 0.96,
+  "num_plan_correct": 48,
+  "emission_rate": 1.0,
+  "llm_reported_makespan_accuracy": 0.98,
+  "accuracy": 0.98,
+  "num_correct": 49,
+  "num_data_points": 50,
+  "token_usage": null
+}

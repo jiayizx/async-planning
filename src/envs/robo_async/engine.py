@@ -14,8 +14,12 @@ OPTIC plan format (one action per line):
 
 import re
 import heapq
+import math
 from dataclasses import dataclass, field
 from typing import Optional
+
+EVALUATION_VERSION = "robo-offline-v2"
+TIME_TOLERANCE = 1e-6
 
 
 # ── Task spec ─────────────────────────────────────────────────────────────────
@@ -32,6 +36,10 @@ class Task:
     temporal_constraints: list[dict] = field(default_factory=list)
     robots: list[str] = field(default_factory=list)
     deadline: float | None = None
+    objective_type: str = "minimize_makespan"
+    candidate_goals: list[dict] = field(default_factory=list)
+    inventory_limits: dict[str, int] = field(default_factory=dict)
+    optimal_reward: float | None = None
 
     @classmethod
     def from_dict(cls, d: dict) -> "Task":
@@ -46,6 +54,10 @@ class Task:
             temporal_constraints=d.get("temporal_constraints", []),
             robots=d.get("robots", []),
             deadline=d.get("deadline"),
+            objective_type=d.get("objective_type", "minimize_makespan"),
+            candidate_goals=d.get("candidate_goals", []),
+            inventory_limits=d.get("inventory_limits", {}),
+            optimal_reward=d.get("optimal_reward"),
         )
 
 
@@ -359,6 +371,49 @@ def check_temporal_constraints(
 
 # ── Engine ────────────────────────────────────────────────────────────────────
 
+def check_plan_timing(plan: list[PlanStep], task: Task) -> tuple[bool, str]:
+    """Validate emitted seconds against the task before simulating any effects."""
+    for step in plan:
+        if (not math.isfinite(step.t_start) or step.t_start < 0
+                or not math.isfinite(step.duration) or step.duration <= 0):
+            return False, "invalid action time or duration"
+        expected = task.action_durations.get(step.action)
+        if expected is None:
+            return False, f"no task duration for action '{step.action}'"
+        expected = float(expected)
+        if not math.isfinite(expected) or expected <= 0:
+            return False, f"invalid task duration for action '{step.action}'"
+        if abs(step.duration - expected) > TIME_TOLERANCE:
+            return False, (
+                f"duration mismatch for '{_step_id(step.action, step.args)}': "
+                f"got {step.duration:g}s, expected {expected:g}s"
+            )
+    return True, ""
+
+
+def check_reward_goal(state: WorldState, task: Task) -> tuple[bool, str, float, dict]:
+    """Score actual completed candidates, accepting any optimal inventory-feasible set.
+
+    Candidate costs are attached to completed rewards in the benchmark's NL
+    specification. The gold witness's particular selected set is not a goal.
+    """
+    reward = 0.0
+    usage: dict[str, int] = {}
+    for candidate in task.candidate_goals:
+        if state.item_state.get(candidate["item"]) != candidate["state"]:
+            continue
+        reward += float(candidate["reward"])
+        for resource, amount in candidate.get("cost", {}).items():
+            usage[resource] = usage.get(resource, 0) + int(amount)
+    for resource, limit in task.inventory_limits.items():
+        if usage.get(resource, 0) > limit:
+            return False, f"inventory limit exceeded for {resource}: used {usage[resource]}, limit {limit}", reward, usage
+    if task.optimal_reward is None:
+        return False, "missing gold optimal reward", reward, usage
+    if abs(reward - float(task.optimal_reward)) > TIME_TOLERANCE:
+        return False, f"reward mismatch: got {reward:g}, optimal {task.optimal_reward:g}", reward, usage
+    return True, "", reward, usage
+
 @dataclass
 class EvalResult:
     success: bool
@@ -366,6 +421,8 @@ class EvalResult:
     makespan: float
     optimal_makespan: float
     sequential_makespan: float
+    selected_reward: float | None = None
+    inventory_usage: dict[str, int] = field(default_factory=dict)
 
     @property
     def makespan_ratio(self) -> float:
@@ -393,8 +450,12 @@ def execute(plan: list[PlanStep], task: Task, verbose: bool = False) -> EvalResu
     At t_end:   apply end effects.
     After all events: check goal.
     """
+    ok, err = check_plan_timing(plan, task)
+    if not ok:
+        return EvalResult(False, err, 0.0, task.optimal_makespan, task.sequential_makespan)
+    optimize_reward = task.objective_type == "maximize_reward_under_deadline"
     state = WorldState(task.items, task.station_capacities,
-                       task.goal.get("required_states", {}),
+                       {} if optimize_reward else task.goal.get("required_states", {}),
                        task.robots)
 
     # Items that must be cut before frying (isfryableifcut)
@@ -445,7 +506,11 @@ def execute(plan: list[PlanStep], task: Task, verbose: bool = False) -> EvalResu
             print(f"  t={t:6.1f} {kind_str}  ({step.action} {args_str})"
                   f"  → {dict(state.item_state)}  stack={state.stack}")
 
-    ok, err = check_goal(state, task.goal)
+    reward, usage = None, {}
+    if optimize_reward:
+        ok, err, reward, usage = check_reward_goal(state, task)
+    else:
+        ok, err = check_goal(state, task.goal)
     if ok:
         ok, err = check_temporal_constraints(plan, task.temporal_constraints)
     if ok and task.deadline is not None and t_final > float(task.deadline) + 1e-6:
@@ -457,6 +522,8 @@ def execute(plan: list[PlanStep], task: Task, verbose: bool = False) -> EvalResu
         makespan=t_final,
         optimal_makespan=task.optimal_makespan,
         sequential_makespan=task.sequential_makespan,
+        selected_reward=reward,
+        inventory_usage=usage,
     )
 
 

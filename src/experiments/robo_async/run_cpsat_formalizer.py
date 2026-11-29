@@ -25,7 +25,7 @@ _ROOT = Path(__file__).resolve().parent.parent.parent.parent
 if str(_ROOT) not in sys.path:
     sys.path.insert(0, str(_ROOT))
 
-from src.envs.robo_async.engine import ACTION_STATION, Task, evaluate_from_text
+from src.envs.robo_async.engine import ACTION_STATION, EVALUATION_VERSION, Task, evaluate_from_text
 from src.envs.robo_async.nl_generator import task_to_nl
 from src.experiments.robo_async.tag_filter import (
     parse_tag_arg,
@@ -651,6 +651,7 @@ def run(
         spec = normalized_specs[i]
         sched = schedule_results[i]
         r = {
+            "evaluation_version": EVALUATION_VERSION,
             "id": task.id,
             "difficulty": td.get("difficulty"),
             "speedup_ratio": td.get("speedup_ratio"),
@@ -703,6 +704,7 @@ def run(
             r["solver_plan"] = plan_text
             eval_result = evaluate_from_text(plan_text, task)
             r["success"] = eval_result.success
+            r["evaluated_reward"] = eval_result.selected_reward
             r["makespan"] = eval_result.makespan
             r["makespan_ratio"] = round(eval_result.makespan_ratio, 4)
             if not sched.optimal:
@@ -728,6 +730,7 @@ def run(
     ]
     avg_ratio = sum(ratios) / len(ratios) if ratios else 0.0
     summary = {
+        "evaluation_version": EVALUATION_VERSION,
         "model": model_name,
         "backend": "cp-sat",
         "oracle_spec": oracle_spec,

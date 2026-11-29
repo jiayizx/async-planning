@@ -1,3 +1,0 @@
-0.000: (do_step2_handwash_silk_detergent step1) [600.000]
-0.000: (do_step3_tuck_away step3) [120.000]
-600.001: (do_step1_spray_protector step2) [300.000]

@@ -1,0 +1,35 @@
+{
+  "version": "optic-frozen-pddl-replay-v1",
+  "inventory_sha256": "bbc70379a6868219c3fda694f807b1b91173c2f304693e38215e8b79eb320940",
+  "binary_sha256": "0eb52206458c06a9a21feccf5a9e5e6709622783953bda1c936651e5161fa17c",
+  "code_sha256": {
+    "scripts/replay_pddl_inventory_local.py": "4195cf64a3bc05036a9080966cb3e4e5082e07d205504801904c257f8861991a",
+    "src/method/local_pddl_solver.py": "1185a3804ce36eb7879707d0a5c32210c8995e49deff55a75247e799b0c5e9f8",
+    "src/method/pddl_solver.py": "bd8554dea0d10eb0cd689474aa17751fa9a56deae8ecf24d2bdf960b9b54602e"
+  },
+  "runtime_libraries_sha256": {
+    "libCbc.so.3": "5830e229b54d4eb252903aa1eecdc1bc30362a9272757e68ec2c3802b8d84e21",
+    "libCgl.so.1": "04ea336681dc4780c71f3d222f3b7bf5ba2b1ef83fbc9f009c776cbe091ed2bf",
+    "libClp.so.1": "026930f2cffb402d5ed549123c74d126fe3ba3c9f78f490cd93dc9b79c747032",
+    "libCoinUtils.so.3": "0a53b2b1b30320dbcfb7f9b15b44751a10ead8cbf6c6f6c6b1112706cd2b222d",
+    "libOsi.so.1": "4b1fcad7f77a257c02780bd97d3f090be83fcbee719956099edc286cbeff1fc1",
+    "libOsiClp.so.1": "9ce46c9a72fe2fd0c87f785d40e287fc440a9f7a9603fc0cda7554bf93ebd35c",
+    "libblas.so.3": "bd8a282c845e100cbb28dd31f9cf19757d508bf7a07a7f62bbe8c04cafb81646",
+    "libgfortran.so.5": "f7379c9331de9d66c03b439a070e8056b7419fc4213320d647952b998d026b30",
+    "liblapack.so.3": "86b2c20720e2aafb6b84d20d252cd39c5b22a6f7452f8bb920a06d8c8439124c",
+    "libquadmath.so.0": "a962d0383ce4c2a39a81017ffd9e5b51f32fd314e411c09ddd6da21593079a8c"
+  },
+  "protocol": {
+    "time_units": "original seconds",
+    "pddl_modifications": "none",
+    "plan_postprocessing": "none",
+    "timeout_seconds": 10.0,
+    "timeout_policy": "failure; partial stdout retained for diagnostics",
+    "solver_retries": 0,
+    "fallback_solvers": [],
+    "workers": 6
+  },
+  "model_api_calls": 0,
+  "remote_solver_calls": 0,
+  "expected_solver_inputs": 6586
+}

@@ -1,5 +1,0 @@
-0.000: (whisk_eggs step2) [180.000]
-0.000: (pound_meat step1) [600.000]
-180.001: (dip_meat step3) [120.000]
-600.001: (prepare_breading_station step4) [300.000]
-900.002: (coat_and_fry_meat step5) [900.000]

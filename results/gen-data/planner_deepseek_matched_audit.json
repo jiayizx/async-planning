@@ -1,0 +1,150 @@
+{
+ "deepseek_deepseek-v4-flash": {
+  "per_size": {
+   "5": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.98,
+    "makespan_accuracy": 0.98,
+    "plan_accuracy": 0.98,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 0.98,
+    "stored_llm_makespan_accuracy": 0.98,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "10": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 1.0,
+    "makespan_accuracy": 1.0,
+    "plan_accuracy": 0.98,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 1.0,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "15": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 1.0,
+    "makespan_accuracy": 1.0,
+    "plan_accuracy": 1.0,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 1.0,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "20": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 1.0,
+    "makespan_accuracy": 1.0,
+    "plan_accuracy": 1.0,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 1.0,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "30": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 1.0,
+    "makespan_accuracy": 1.0,
+    "plan_accuracy": 1.0,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 1.0,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "40": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.96,
+    "makespan_accuracy": 0.98,
+    "plan_accuracy": 0.92,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 0.98,
+    "stored_llm_makespan_accuracy": 0.96,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "50": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.98,
+    "makespan_accuracy": 0.98,
+    "plan_accuracy": 0.96,
+    "emission_rate": 1.0,
+    "makespan_accuracy_given_emitted": 0.98,
+    "stored_llm_makespan_accuracy": 0.98,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "60": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.96,
+    "makespan_accuracy": 0.98,
+    "plan_accuracy": 0.94,
+    "emission_rate": 0.98,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 0.96,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "70": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.76,
+    "makespan_accuracy": 0.78,
+    "plan_accuracy": 0.72,
+    "emission_rate": 0.82,
+    "makespan_accuracy_given_emitted": 0.9512,
+    "stored_llm_makespan_accuracy": 0.76,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "80": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.62,
+    "makespan_accuracy": 0.62,
+    "plan_accuracy": 0.54,
+    "emission_rate": 0.62,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 0.62,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "90": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.18,
+    "makespan_accuracy": 0.2,
+    "plan_accuracy": 0.16,
+    "emission_rate": 0.22,
+    "makespan_accuracy_given_emitted": 0.9091,
+    "stored_llm_makespan_accuracy": 0.18,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   },
+   "100": {
+    "n_total": 50,
+    "unmatched_questions": 0,
+    "llm_makespan_accuracy": 0.14,
+    "makespan_accuracy": 0.16,
+    "plan_accuracy": 0.1,
+    "emission_rate": 0.16,
+    "makespan_accuracy_given_emitted": 1.0,
+    "stored_llm_makespan_accuracy": 0.14,
+    "llm_matches_stored": true,
+    "max_tokens": 32768
+   }
+  }
+ }
+}

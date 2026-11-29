@@ -1,5 +1,0 @@
-0.000: (step3_add_detergent) [60.000]
-0.000: (step1_place_in_bag) [300.000]
-300.001: (step2_place_in_machine) [120.000]
-420.002: (step4_start_cycle) [1800.000]
-2220.003: (step5_air_dry) [21600.000]

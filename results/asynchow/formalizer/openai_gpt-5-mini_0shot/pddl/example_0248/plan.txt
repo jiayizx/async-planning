@@ -1,3 +1,0 @@
-0.000: (do_step1_find_box step3) [300.000]
-0.000: (do_step1_find_box step2) [300.000]
-300.001: (do_step3_cut_circle step1) [900.000]

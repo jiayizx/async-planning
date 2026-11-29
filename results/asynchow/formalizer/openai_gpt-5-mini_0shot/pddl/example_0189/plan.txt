@@ -1,4 +1,0 @@
-0.000: (do_get_partner_opinion) [3600.000]
-0.000: (do_choose_food) [14400.000]
-3600.001: (do_decide_wear) [10800.000]
-3600.001: (do_plan_flowers) [7200.000]

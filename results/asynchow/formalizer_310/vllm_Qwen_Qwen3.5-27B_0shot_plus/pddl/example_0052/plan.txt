@@ -1,4 +1,0 @@
-647.000: (do_apply_to_contest) [86400.000]
-647.000: (do_pay_fees) [300.000]
-647.000: (do_bring_gear) [21600.000]
-647.000: (do_bring_friends) [21600.000]

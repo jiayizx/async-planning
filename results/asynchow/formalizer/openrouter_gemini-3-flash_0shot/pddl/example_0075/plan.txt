@@ -1,6 +1,0 @@
-0.000: (mull_pros_cons step1) [172800.000]
-172800.001: (select_self_preference step2) [60.000]
-172800.001: (ask_husband step3) [300.000]
-173100.002: (write_locations step4) [120.000]
-173220.003: (put_in_hat step5) [60.000]
-173280.004: (draw_from_hat step6) [60.000]

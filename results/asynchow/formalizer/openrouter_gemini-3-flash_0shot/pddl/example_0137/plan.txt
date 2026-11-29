@@ -1,3 +1,0 @@
-0.000: (look_for_nest step1) [600.000]
-600.001: (estimate_number step2) [120.000]
-600.001: (observe_object step3) [300.000]

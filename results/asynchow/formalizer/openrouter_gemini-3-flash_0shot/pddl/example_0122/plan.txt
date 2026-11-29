@@ -1,5 +1,0 @@
-0.000: (find_info step1) [600.000]
-600.001: (improve_skills step2) [18000.000]
-600.001: (practice step3) [18000.000]
-18600.002: (stay_after_school step4) [7200.000]
-25800.003: (go_to_tryouts step5) [7200.000]

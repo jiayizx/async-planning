@@ -1,3 +1,0 @@
-0.000: (do_tuck_away) [120.000]
-0.000: (do_hand_wash) [600.000]
-600.001: (do_spray_protector) [300.000]

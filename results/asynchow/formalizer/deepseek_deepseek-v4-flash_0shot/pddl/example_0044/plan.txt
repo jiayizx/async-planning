@@ -1,6 +1,0 @@
-0.000: (do_sign_up) [900.000]
-900.001: (do_audition) [3600.000]
-4500.002: (do_get_picked) [3600.000]
-8100.003: (do_rehearse_with_others) [604800.000]
-8100.003: (do_rehearse_part) [432000.000]
-612900.004: (do_show_up) [3600.000]

@@ -1,0 +1,21 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "openai/gpt-5-mini",
+  "accuracy": 0.32,
+  "num_correct": 16,
+  "num_syntax_errors": 17,
+  "num_semantic_errors": 17,
+  "num_data_points": 50,
+  "plan_valid_rate": 0.0,
+  "num_plan_valid": 0,
+  "num_correct_and_valid": 0,
+  "num_correct_but_invalid": 16,
+  "num_incorrect_but_valid": 0,
+  "token_usage": {
+    "num_calls": 168,
+    "total_prompt_tokens": 1612490,
+    "total_completion_tokens": 1185857,
+    "total_reasoning_tokens": 247360,
+    "total_tokens": 2798347
+  }
+}

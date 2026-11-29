@@ -1,0 +1,15 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "gemini-3-flash",
+  "accuracy": 0.34,
+  "num_correct": 17,
+  "num_syntax_errors": 28,
+  "num_semantic_errors": 5,
+  "num_data_points": 50,
+  "plan_valid_rate": 0.35294117647058826,
+  "num_plan_valid": 6,
+  "num_correct_and_valid": 6,
+  "num_correct_but_invalid": 11,
+  "num_incorrect_but_valid": 0,
+  "token_usage": null
+}

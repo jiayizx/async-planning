@@ -1,5 +1,0 @@
-0.000: (do_clear step1) [1800.000]
-0.000: (do_clear step5) [1800.000]
-1800.001: (do_research step2) [259200.000]
-261000.002: (do_sow step3) [1209600.000]
-1470600.003: (do_transplant step4) [2700.000]

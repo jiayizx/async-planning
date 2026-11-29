@@ -1,5 +1,0 @@
-0.000: (step1_stretch_timing s1) [30.000]
-30.001: (step5_hamstring_stretch s2) [30.000]
-30.001: (step4_leg_to_chest s3) [30.000]
-30.001: (step3_piriformis_stretch s4) [30.000]
-30.001: (step2_itb_stretch s5) [30.000]

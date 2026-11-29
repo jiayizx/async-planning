@@ -1,5 +1,0 @@
-0.000: (locate_car_keys step4) [30.000]
-0.000: (pack_textbooks step2) [120.000]
-30.001: (unlock_and_start_car step5) [45.000]
-75.002: (drive_out_of_school_gates step3) [60.000]
-120.001: (walk_to_parking_lot step1) [300.000]

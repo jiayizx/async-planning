@@ -1,5 +1,0 @@
-0.000: (locate_wallet_keys step1) [180.000]
-0.000: (check_balance step5) [120.000]
-180.001: (walk_to_post_office step2) [900.000]
-1080.002: (purchase_stamps step3) [240.000]
-1320.003: (affix_stamps step4) [300.000]

@@ -21,6 +21,7 @@ from src.llms.prompts import (
     PDDL_SYSTEM_PROMPT,
     PDDL_SYSTEM_PROMPT_OLD,
     PDDL_USER_TEMPLATE,
+    PDDL_STEP_IDS_TEMPLATE,
     PDDL_FEW_SHOT_EXAMPLES,
     DEP_ANALYSIS_SYSTEM_PROMPT,
     DEP_ANALYSIS_USER_TEMPLATE,
@@ -74,16 +75,26 @@ def optimize_question_to_seconds(question: str) -> str:
     return new_question
 
 
+def _pddl_user_content(question: str, n_steps: int | None) -> str:
+    content = PDDL_USER_TEMPLATE.format(question=optimize_question_to_seconds(question))
+    if n_steps is not None:
+        step_ids = ", ".join(f"step{i}" for i in range(1, n_steps + 1))
+        content += "\n" + PDDL_STEP_IDS_TEMPLATE.format(n_steps=n_steps, step_ids=step_ids)
+    return content
+
+
 def build_pddl_messages(
     question: str,
     num_shots: int = 0,
     dep_analysis: str | None = None,
     effect_goal: bool = False,
+    n_steps: int | None = None,
 ) -> list[dict[str, str]]:
     """Return the chat messages for one NL→PDDL translation call.
 
     effect_goal=False → PDDL_SYSTEM_PROMPT_OLD  (old parameterized encoding, Formalizer)
     effect_goal=True  → PDDL_SYSTEM_PROMPT       (parameterless encoding, Formalizer+)
+    n_steps set       → also state the step count and ids, as the CP-SAT prompt does
     """
     system_prompt = PDDL_SYSTEM_PROMPT if effect_goal else PDDL_SYSTEM_PROMPT_OLD
     messages = [{"role": "system", "content": system_prompt}]
@@ -92,10 +103,11 @@ def build_pddl_messages(
         assistant_response = json.dumps({
             "responses": [{"domain_pddl": ex["domain_pddl"], "problem_pddl": ex["problem_pddl"], "step_actions": ex["step_actions"]}]
         })
-        messages.append({"role": "user", "content": PDDL_USER_TEMPLATE.format(question=optimize_question_to_seconds(ex["question"]))})
+        ex_steps = len(ex["step_actions"]) if n_steps is not None else None
+        messages.append({"role": "user", "content": _pddl_user_content(ex["question"], ex_steps)})
         messages.append({"role": "assistant", "content": assistant_response})
 
-    user_content = PDDL_USER_TEMPLATE.format(question=optimize_question_to_seconds(question))
+    user_content = _pddl_user_content(question, n_steps)
     if dep_analysis:
         user_content += (
             "\n\nDEPENDENCY ANALYSIS (pre-computed — use this to set correct preconditions):\n"

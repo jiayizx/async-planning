@@ -21,8 +21,9 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
-DATA_DIR="data/async_planning"
-MODEL="qwen3.6-35b-a3b"
+# DATA_DIR="data/async_planning/nodes50_n50_s42_nlrewrite_openrouter-gemini-3-flash.json"
+DATA_DIR="data/async_planning/"
+MODEL="openai/gpt-5.6-sol"
 SAVE_DIR="results/gen-data/cpsat_formalizer"
 MAX_EXAMPLES=400
 LLM_RETRIES=3
