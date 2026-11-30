@@ -1,0 +1,5 @@
+0.000: (visit_stores step1) [259200.000]
+259200.001: (try_options step2) [172800.000]
+259200.001: (decide_piano step3) [300.000]
+432000.002: (pay_delivery step4) [900.000]
+432900.003: (piano_arrives step5) [172800.000]

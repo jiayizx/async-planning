@@ -1,0 +1,7 @@
+0.000: (purchase_sumac step1) [1800.000]
+1800.001: (sprinkle_on_vegetables step2) [180.000]
+1800.001: (add_to_frittata step3) [480.000]
+1800.001: (add_to_zaatar step4) [180.000]
+1800.001: (use_in_marinade step5) [600.000]
+1800.001: (add_to_dips step6) [180.000]
+1800.001: (use_in_dish step7) [300.000]

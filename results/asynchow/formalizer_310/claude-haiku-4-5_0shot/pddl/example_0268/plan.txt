@@ -1,0 +1,6 @@
+0.000: (do_step1_mix step1) [300.000]
+0.000: (do_step2_light_stove step6) [120.000]
+300.001: (do_step3_heat_mixture step2) [600.000]
+900.002: (do_step4_cool_mixture step3) [1800.000]
+2700.003: (do_step5_shape_flare step4) [300.000]
+3000.004: (do_step6_wrap_flare step5) [120.000]

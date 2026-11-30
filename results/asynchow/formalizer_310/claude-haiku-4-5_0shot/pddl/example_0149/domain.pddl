@@ -1,0 +1,46 @@
+(define (domain dog-santa-photos)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (introduce_done)
+    (sniff_done)
+    (noise_done)
+    (task_complete)
+  )
+  (:durative-action introduce_to_santa
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (introduce_done))
+    )
+  )
+  (:durative-action let_dog_sniff
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (sniff_done))
+    )
+  )
+  (:durative-action make_noise
+    :parameters (?s - step)
+    :duration (= ?duration 180)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (sniff_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (noise_done))
+      (at end (task_complete))
+    )
+  )
+)

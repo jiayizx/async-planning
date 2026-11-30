@@ -1,0 +1,6 @@
+0.000: (do_signup step1) [900.000]
+900.001: (do_audition step2) [3600.000]
+4500.002: (do_picked step3) [3600.000]
+8100.003: (do_rehearse_group step4) [604800.000]
+8100.003: (do_rehearse_part step5) [432000.000]
+612900.004: (do_show_up step6) [3600.000]

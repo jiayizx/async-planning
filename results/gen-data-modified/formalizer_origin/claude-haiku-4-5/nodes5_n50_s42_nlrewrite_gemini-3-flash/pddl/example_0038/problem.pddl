@@ -1,0 +1,11 @@
+(define (problem milanesa_problem)
+  (:domain milanesa)
+  (:init
+    (pound_pending)
+    (whisk_pending)
+    (dip_pending)
+    (prepare_breading_pending)
+    (fry_pending)
+  )
+  (:goal (and (pound_done) (whisk_done) (dip_done) (prepare_breading_done) (fry_done)))
+)

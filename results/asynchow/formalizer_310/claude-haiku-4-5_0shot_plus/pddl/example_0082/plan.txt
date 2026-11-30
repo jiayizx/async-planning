@@ -1,0 +1,5 @@
+0.000: (go_to_car step1) [180.000]
+0.000: (go_to_car step5) [180.000]
+180.001: (drive_to_location step2) [1200.000]
+1380.002: (wait_for_actors step3) [3600.000]
+4980.003: (direct_actors step4) [28800.000]

@@ -1,0 +1,45 @@
+(define (domain pool_fun)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (toys_bought)
+    (diving_enjoyed)
+    (movie_filmed)
+    (task_complete)
+  )
+  (:durative-action buy_toys
+    :parameters (?s - step)
+    :duration (= ?duration 1200)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (toys_bought))
+    )
+  )
+  (:durative-action enjoy_diving
+    :parameters (?s - step)
+    :duration (= ?duration 1800)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (toys_bought))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (diving_enjoyed))
+    )
+  )
+  (:durative-action film_movie
+    :parameters (?s - step)
+    :duration (= ?duration 3600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (movie_filmed))
+    )
+  )
+)

@@ -1,0 +1,60 @@
+(define (domain wedding_ceremony)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (step4_done)
+    (flowers_planned)
+    (food_chosen)
+    (attire_decided)
+    (partner_opinion_obtained)
+  )
+  (:durative-action do_step4
+    :parameters (?s - step)
+    :duration (= ?duration 3600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (step4_done))
+      (at end (partner_opinion_obtained))
+    )
+  )
+  (:durative-action do_step1
+    :parameters (?s - step)
+    :duration (= ?duration 7200)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (step4_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (flowers_planned))
+    )
+  )
+  (:durative-action do_step2
+    :parameters (?s - step)
+    :duration (= ?duration 14400)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (food_chosen))
+    )
+  )
+  (:durative-action do_step3
+    :parameters (?s - step)
+    :duration (= ?duration 10800)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (step4_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (attire_decided))
+    )
+  )
+)

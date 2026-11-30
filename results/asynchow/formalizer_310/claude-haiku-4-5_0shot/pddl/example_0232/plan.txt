@@ -1,0 +1,4 @@
+0.000: (do_extra_help step1) [3600.000]
+0.000: (do_hire_tutor step2) [10800.000]
+0.000: (do_peer_guidance step4) [1800.000]
+10800.001: (do_practice step3) [7200.000]

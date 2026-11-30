@@ -1,0 +1,57 @@
+(define (domain pregnancy-testing)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (observe_behaviour_done)
+    (physical_changes_done)
+    (fetal_responsiveness_done)
+    (scientific_diagnosis_done)
+  )
+  (:durative-action do_step1_observe_behaviour
+    :parameters (?s - step)
+    :duration (= ?duration 5184000)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (observe_behaviour_done))
+    )
+  )
+  (:durative-action do_step2_physical_changes
+    :parameters (?s - step)
+    :duration (= ?duration 7776000)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (physical_changes_done))
+    )
+  )
+  (:durative-action do_step3_fetal_responsiveness
+    :parameters (?s - step)
+    :duration (= ?duration 2592000)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (fetal_responsiveness_done))
+    )
+  )
+  (:durative-action do_step4_scientific_diagnosis
+    :parameters (?s - step)
+    :duration (= ?duration 1209600)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (observe_behaviour_done))
+      (at start (physical_changes_done))
+      (at start (fetal_responsiveness_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (scientific_diagnosis_done))
+    )
+  )
+)

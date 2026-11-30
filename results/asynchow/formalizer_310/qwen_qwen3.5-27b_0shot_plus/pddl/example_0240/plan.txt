@@ -1,0 +1,4 @@
+0.000: (combine_ingredients step1) [300.000]
+0.000: (scoop_seeds step2) [600.000]
+0.000: (preheat_oven step4) [300.000]
+600.001: (bake step3) [2400.000]

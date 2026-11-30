@@ -1,0 +1,5 @@
+0.000: (clean_ring step1) [300.000]
+0.000: (clean_ring step5) [300.000]
+300.001: (apply_silicone step2) [120.000]
+420.002: (dry_silicone step3) [1800.000]
+2220.003: (try_on_ring step4) [120.000]

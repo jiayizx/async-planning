@@ -1,0 +1,71 @@
+(define (domain gouda-cheese)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (oven_prepared)
+    (pasta_boiled)
+    (cheese_sauce_prepared)
+    (gouda_added)
+    (dish_baked)
+  )
+  (:durative-action preheat_oven
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (oven_prepared))
+    )
+  )
+  (:durative-action boil_pasta
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (pasta_boiled))
+    )
+  )
+  (:durative-action prepare_cheese_sauce
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (cheese_sauce_prepared))
+    )
+  )
+  (:durative-action add_gouda
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (cheese_sauce_prepared))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (gouda_added))
+    )
+  )
+  (:durative-action bake_dish
+    :parameters (?s - step)
+    :duration (= ?duration 900)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (oven_prepared))
+      (at start (pasta_boiled))
+      (at start (gouda_added))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (dish_baked))
+    )
+  )
+)

@@ -1,0 +1,7 @@
+0.000: (buy_detergent step1) [1200.000]
+0.000: (buy_fabric_softener step7) [1200.000]
+1200.001: (gather_clothes step2) [120.000]
+1320.002: (open_machine step3) [20.000]
+1340.003: (add_detergent step4) [30.000]
+1340.003: (load_clothes step5) [60.000]
+1400.004: (start_machine step6) [20.000]

@@ -1,0 +1,5 @@
+0.000: (accessorize_wrists step1) [300.000]
+0.000: (carry_bag step2) [300.000]
+0.000: (accessorize_neck step3) [180.000]
+0.000: (wear_belt step5) [120.000]
+300.001: (cover_jacket step4) [600.000]

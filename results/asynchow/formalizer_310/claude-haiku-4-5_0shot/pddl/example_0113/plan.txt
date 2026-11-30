@@ -1,0 +1,5 @@
+0.000: (do_buy step1) [1200.000]
+0.000: (do_lookup step5) [600.000]
+0.000: (do_lookup step4) [600.000]
+1200.001: (do_cut step2) [900.000]
+2100.002: (do_combine step3) [300.000]

@@ -1,0 +1,7 @@
+0.000: (walk_to_fridge step1) [5.000]
+0.000: (walk_to_cabinet step7) [5.000]
+5.001: (open_fridge_grab_milk step2) [5.000]
+5.001: (open_cabinet_grab_glass step3) [5.000]
+10.002: (place_glass_milk step4) [5.000]
+15.003: (open_milk_pour step5) [5.000]
+20.004: (drink_milk step6) [60.000]

@@ -1,0 +1,17 @@
+(define (problem liver_disease_treatment_problem)
+  (:domain liver_disease_treatment)
+  (:init
+    (blood_panel_pending)
+    (physical_exam_pending)
+    (supplements_pending)
+    (nutritionist_consult_pending)
+    (follow_up_ultrasound_pending)
+  )
+  (:goal (and
+    (blood_panel_done)
+    (physical_exam_done)
+    (supplements_done)
+    (nutritionist_consult_done)
+    (follow_up_ultrasound_done)
+  ))
+)

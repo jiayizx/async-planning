@@ -1,0 +1,85 @@
+(define (domain berry-poutine)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (oven_preheated)
+    (berries_arranged)
+    (cake_made)
+    (mixture_poured)
+    (baked)
+    (served)
+  )
+  (:durative-action preheat_oven
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (oven_preheated))
+    )
+  )
+  (:durative-action arrange_berries
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (berries_arranged))
+    )
+  )
+  (:durative-action make_cake
+    :parameters (?s - step)
+    :duration (= ?duration 900)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (cake_made))
+    )
+  )
+  (:durative-action pour_mixture
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (berries_arranged))
+      (at start (cake_made))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (mixture_poured))
+    )
+  )
+  (:durative-action bake
+    :parameters (?s - step)
+    :duration (= ?duration 1800)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (oven_preheated))
+      (at start (mixture_poured))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (baked))
+    )
+  )
+  (:durative-action remove_and_serve
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (baked))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (served))
+    )
+  )
+)

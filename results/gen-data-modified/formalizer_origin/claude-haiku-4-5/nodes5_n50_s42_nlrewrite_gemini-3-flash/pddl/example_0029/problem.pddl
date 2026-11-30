@@ -1,0 +1,11 @@
+(define (problem solid_perfume_problem)
+  (:domain solid_perfume)
+  (:init
+    (stir_pending)
+    (measure_pending)
+    (melt_pending)
+    (sterilize_pending)
+    (pour_pending)
+  )
+  (:goal (and (stir_done) (measure_done) (melt_done) (sterilize_done) (pour_done)))
+)

@@ -1,0 +1,26 @@
+(define (problem ironing-avoidance-prob)
+  (:domain ironing-avoidance)
+  (:objects
+    step1 step2 step3 step4 step5 - step
+  )
+  (:init
+    (step_pending step1)
+    (step_pending step2)
+    (step_pending step3)
+    (step_pending step4)
+    (step_pending step5)
+  )
+  (:goal (and
+    (step_done step1)
+    (step_done step2)
+    (step_done step3)
+    (step_done step4)
+    (step_done step5)
+    (steamer_bought)
+    (steamer_filled)
+    (item_on_hanger)
+    (wrinkles_steamed)
+    (clothes_hung)
+  )
+  )
+)

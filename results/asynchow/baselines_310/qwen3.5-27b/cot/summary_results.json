@@ -1,0 +1,9 @@
+{
+  "benchmark": "asynchow",
+  "model_name": "qwen/qwen3.5-27b",
+  "icl_examples": 0,
+  "cot": true,
+  "accuracy": 0.71875,
+  "num_correct": 230,
+  "num_data_points": 320
+}

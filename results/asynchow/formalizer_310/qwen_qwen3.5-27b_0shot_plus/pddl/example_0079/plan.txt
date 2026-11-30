@@ -1,0 +1,7 @@
+0.000: (decide_to_learn step1) [30.000]
+30.001: (sit_down step2) [30.000]
+60.002: (turn_on_computer step3) [60.000]
+120.003: (navigate_to_site step4) [120.000]
+240.004: (decide_best_recipe step5) [300.000]
+240.004: (search_recipes step6) [1800.000]
+2040.005: (print_recipe step7) [120.000]

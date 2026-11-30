@@ -1,0 +1,4 @@
+0.000: (catch_cinccino step1) [900.000]
+0.000: (catch_cinccino step4) [900.000]
+900.001: (trade_munchlax step2) [600.000]
+1500.002: (raise_friendship step3) [3600.000]

@@ -1,0 +1,5 @@
+0.000: (download_app step1) [300.000]
+300.001: (pair_app step2) [120.000]
+420.002: (adjust_settings step3) [120.000]
+420.002: (schedule_temp step4) [180.000]
+420.002: (change_temp step5) [60.000]

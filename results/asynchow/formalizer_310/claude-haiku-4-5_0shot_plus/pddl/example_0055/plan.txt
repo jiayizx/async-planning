@@ -1,0 +1,6 @@
+0.000: (do_research step1) [10800.000]
+0.000: (do_research step6) [10800.000]
+10800.001: (do_verification step2) [86400.000]
+97200.002: (do_approval step3) [86400.000]
+183600.003: (do_browsing step4) [3600.000]
+187200.004: (do_tasks step5) [3600.000]

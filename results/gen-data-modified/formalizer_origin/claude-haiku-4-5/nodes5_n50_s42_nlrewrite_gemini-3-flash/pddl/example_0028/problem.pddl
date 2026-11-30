@@ -1,0 +1,17 @@
+(define (problem gastritis_cure_problem)
+  (:domain gastritis_cure)
+  (:init
+    (antibiotics_pending)
+    (consultation_pending)
+    (meal_plan_pending)
+    (endoscopy_pending)
+    (bland_diet_pending)
+  )
+  (:goal (and
+    (antibiotics_done)
+    (consultation_done)
+    (meal_plan_done)
+    (endoscopy_done)
+    (bland_diet_done)
+  ))
+)

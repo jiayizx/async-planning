@@ -1,0 +1,5 @@
+0.000: (blend_sugar step1) [240.000]
+0.000: (combine_dry_ingredients step5) [120.000]
+0.000: (combine_dry_ingredients step4) [120.000]
+240.001: (add_and_blend step2) [360.000]
+600.002: (place_dough step3) [600.000]

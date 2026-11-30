@@ -1,0 +1,7 @@
+0.000: (do_search step1) [300.000]
+300.001: (do_drive step2) [900.000]
+1200.002: (do_look step3) [600.000]
+1800.003: (do_pick step4) [300.000]
+2100.004: (do_paperwork step5) [600.000]
+2700.005: (do_food step6) [900.000]
+2700.005: (do_supplies step7) [900.000]

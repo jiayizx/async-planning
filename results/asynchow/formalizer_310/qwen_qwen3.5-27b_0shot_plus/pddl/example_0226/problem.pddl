@@ -1,0 +1,22 @@
+(define (problem organize_house_problem)
+  (:domain organize_house)
+  
+  (:objects step1 step2 step3 step4 step5 - step)
+  
+  (:init (step_pending step1)
+         (step_pending step2)
+         (step_pending step3)
+         (step_pending step4)
+         (step_pending step5))
+  
+  (:goal (and (step_done step1)
+              (step_done step2)
+              (step_done step3)
+              (step_done step4)
+              (step_done step5)
+              (throw_out_done)
+              (storage_containers_purchased)
+              (bookshelves_used)
+              (drawers_racks_used)
+              (kitchen_containers_purchased)))
+)

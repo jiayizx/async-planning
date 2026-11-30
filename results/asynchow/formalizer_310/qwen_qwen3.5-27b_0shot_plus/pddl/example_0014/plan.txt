@@ -1,0 +1,4 @@
+0.000: (log_internet step6) [60.000]
+60.001: (research_strategies step2) [604800.000]
+647.000: (practice_friends step3) [604800.000]
+647.000: (play_money step4) [604800.000]

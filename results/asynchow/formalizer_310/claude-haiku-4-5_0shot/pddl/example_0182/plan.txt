@@ -1,0 +1,4 @@
+0.000: (cook_pasta step1) [600.000]
+600.001: (make_salad step2) [1800.000]
+600.001: (add_tomato_sauce step3) [1200.000]
+600.001: (add_olive_oil_garlic_parmesan step4) [900.000]

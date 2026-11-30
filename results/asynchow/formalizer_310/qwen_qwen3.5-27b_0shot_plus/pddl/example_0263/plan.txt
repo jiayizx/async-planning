@@ -1,0 +1,4 @@
+0.000: (step_2_mist_carpet step1) [600.000]
+0.000: (step_4_mop_floors step4) [300.000]
+600.001: (step_1_rub_pumice step2) [300.000]
+900.002: (step_3_vacuum_carpet step3) [900.000]

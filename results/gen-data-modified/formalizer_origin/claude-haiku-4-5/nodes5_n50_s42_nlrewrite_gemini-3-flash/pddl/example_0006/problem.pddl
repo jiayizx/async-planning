@@ -1,0 +1,17 @@
+(define (problem beef_stroganoff_problem)
+  (:domain beef_stroganoff)
+  (:init
+    (slice_beef_pending)
+    (chop_vegetables_pending)
+    (sear_beef_pending)
+    (simmer_sauce_pending)
+    (saute_vegetables_pending)
+  )
+  (:goal (and
+    (slice_beef_done)
+    (chop_vegetables_done)
+    (sear_beef_done)
+    (simmer_sauce_done)
+    (saute_vegetables_done)
+  ))
+)

@@ -1,0 +1,4 @@
+0.000: (do_search step1) [1800.000]
+0.000: (do_cut_wood step2) [7200.000]
+0.000: (do_remove_screws step4) [900.000]
+7200.001: (do_transport step3) [3600.000]

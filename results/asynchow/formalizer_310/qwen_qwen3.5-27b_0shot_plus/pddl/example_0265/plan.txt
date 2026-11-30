@@ -1,0 +1,4 @@
+0.000: (go_to_school step1) [1460.000]
+0.000: (learn_skill step4) [90.000]
+1460.001: (write_resume step2) [14.000]
+1474.002: (make_change step3) [60.000]

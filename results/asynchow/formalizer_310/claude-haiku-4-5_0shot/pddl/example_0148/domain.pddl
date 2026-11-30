@@ -1,0 +1,45 @@
+(define (domain charge-bmw-key)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (insert_done)
+    (led_check_done)
+    (plug_done)
+  )
+  (:durative-action do_insert
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (insert_done))
+    )
+  )
+  (:durative-action do_led_check
+    :parameters (?s - step)
+    :duration (= ?duration 60)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (insert_done))
+      (at start (plug_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (led_check_done))
+    )
+  )
+  (:durative-action do_plug
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (plug_done))
+    )
+  )
+)

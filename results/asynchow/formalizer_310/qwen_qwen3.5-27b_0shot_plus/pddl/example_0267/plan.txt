@@ -1,0 +1,5 @@
+0.000: (learn_emotional_points step5) [900.000]
+0.000: (learn_emotional_points step4) [900.000]
+0.000: (learn_emotional_points step3) [900.000]
+0.000: (learn_emotional_points step2) [900.000]
+900.001: (find_love_openness_center step1) [600.000]

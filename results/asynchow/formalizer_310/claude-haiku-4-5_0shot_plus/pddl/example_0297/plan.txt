@@ -1,0 +1,5 @@
+0.000: (do_mix step1) [300.000]
+0.000: (do_heat_oil step5) [120.000]
+300.001: (do_shape step2) [300.000]
+600.002: (do_cook step3) [600.000]
+1200.003: (do_serve step4) [60.000]

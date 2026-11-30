@@ -1,0 +1,46 @@
+(define (domain chandelier-sizing)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (ceiling_height_determined)
+    (bedroom_size_determined)
+    (dimensions_added)
+    (task_complete)
+  )
+  (:durative-action determine_ceiling_height
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (ceiling_height_determined))
+    )
+  )
+  (:durative-action determine_bedroom_size
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (bedroom_size_determined))
+    )
+  )
+  (:durative-action add_dimensions
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (bedroom_size_determined))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (dimensions_added))
+      (at end (task_complete))
+    )
+  )
+)

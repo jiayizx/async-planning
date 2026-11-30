@@ -1,0 +1,4 @@
+0.000: (establish_requirements step1) [1800.000]
+0.000: (establish_return_policy step2) [900.000]
+0.000: (add_spay_clause step4) [600.000]
+1800.001: (have_owners_sign step3) [300.000]

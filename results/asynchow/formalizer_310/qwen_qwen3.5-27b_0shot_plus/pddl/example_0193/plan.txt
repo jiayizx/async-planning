@@ -1,0 +1,4 @@
+0.000: (visit_doctor step4) [3600.000]
+0.000: (visit_doctor step3) [3600.000]
+0.000: (visit_doctor step2) [3600.000]
+3600.001: (try_antifungal step1) [604800.000]

@@ -1,0 +1,6 @@
+0.000: (step1_add_ingredients step1) [300.000]
+0.000: (step3_prepare_slurry step6) [60.000]
+300.001: (step2_boil step2) [180.000]
+480.002: (step4_add_slurry step3) [60.000]
+540.003: (step5_whisk_sauce step4) [300.000]
+840.004: (step6_cool_sauce step5) [900.000]

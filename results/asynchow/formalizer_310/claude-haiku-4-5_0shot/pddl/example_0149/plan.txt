@@ -1,0 +1,3 @@
+0.000: (let_dog_sniff step1) [120.000]
+0.000: (introduce_to_santa step3) [120.000]
+120.001: (make_noise step2) [180.000]

@@ -1,0 +1,6 @@
+0.000: (do_choose step1) [120.000]
+0.000: (do_choose step6) [120.000]
+120.001: (do_wash step2) [180.000]
+300.002: (do_remove_seeds step3) [120.000]
+300.002: (do_rub step4) [60.000]
+420.003: (do_eat step5) [60.000]

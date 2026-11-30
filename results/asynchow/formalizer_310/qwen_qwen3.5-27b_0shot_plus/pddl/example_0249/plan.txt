@@ -1,0 +1,4 @@
+0.000: (find_properties step1) [1209600.000]
+0.000: (consider_agent step4) [1209600.000]
+0.000: (consider_agent step3) [1209600.000]
+1209600.001: (check_availability step2) [172800.000]

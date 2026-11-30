@@ -1,0 +1,3 @@
+0.000: (pick_top step3) [180.000]
+0.000: (pick_top step2) [180.000]
+180.001: (tuck_shirt step1) [120.000]

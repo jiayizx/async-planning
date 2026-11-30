@@ -1,0 +1,70 @@
+(define (domain ironing-avoidance)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (steamer_bought)
+    (steamer_filled)
+    (item_on_hanger)
+    (wrinkles_steamed)
+    (clothes_hung)
+  )
+  (:durative-action buy_steamer
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (steamer_bought))
+    )
+  )
+  (:durative-action fill_steamer
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (steamer_bought))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (steamer_filled))
+    )
+  )
+  (:durative-action put_item_on_hanger
+    :parameters (?s - step)
+    :duration (= ?duration 60)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (item_on_hanger))
+    )
+  )
+  (:durative-action steam_wrinkles
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (steamer_filled))
+      (at start (item_on_hanger))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (wrinkles_steamed))
+    )
+  )
+  (:durative-action hang_clothes_in_shower
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (clothes_hung))
+    )
+  )
+)

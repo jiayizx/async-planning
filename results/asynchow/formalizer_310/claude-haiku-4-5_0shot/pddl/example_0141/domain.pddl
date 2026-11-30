@@ -1,0 +1,45 @@
+(define (domain prune-cherry-tree)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (sterilize_sharpen_done)
+    (measure_done)
+    (cut_trunk_done)
+  )
+  (:durative-action sterilize_sharpen
+    :parameters (?s - step)
+    :duration (= ?duration 900)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (sterilize_sharpen_done))
+    )
+  )
+  (:durative-action measure_tree
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (measure_done))
+    )
+  )
+  (:durative-action cut_central_trunk
+    :parameters (?s - step)
+    :duration (= ?duration 1800)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (sterilize_sharpen_done))
+      (at start (measure_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (cut_trunk_done))
+    )
+  )
+)

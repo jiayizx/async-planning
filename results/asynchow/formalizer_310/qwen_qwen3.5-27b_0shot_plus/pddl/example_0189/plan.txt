@@ -1,0 +1,4 @@
+0.000: (get_opinion step4) [3600.000]
+0.000: (get_opinion step3) [3600.000]
+0.000: (get_opinion step2) [3600.000]
+0.000: (choose_food step1) [14400.000]

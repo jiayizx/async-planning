@@ -1,0 +1,6 @@
+0.000: (approach_computer_desk step1) [45.000]
+45.001: (sit_down step2) [30.000]
+75.002: (reach_towards_monitor_power_button step3) [15.000]
+75.002: (move_hand_towards_power_button step4) [15.000]
+90.003: (press_monitor_power_button step5) [10.000]
+90.003: (hold_down_power_button step6) [10.000]

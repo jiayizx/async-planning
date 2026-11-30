@@ -1,0 +1,6 @@
+0.000: (ask_assistant step1) [300.000]
+300.001: (perform_frozen_shoulder_test step2) [600.000]
+300.001: (perform_bicep_test step3) [300.000]
+300.001: (perform_ac_joint_test step4) [300.000]
+300.001: (perform_impingement_test step5) [300.000]
+300.001: (perform_slap_test step6) [600.000]

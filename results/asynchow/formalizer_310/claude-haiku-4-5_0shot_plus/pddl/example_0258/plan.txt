@@ -1,0 +1,3 @@
+0.000: (gather_supplies step1) [900.000]
+0.000: (download_pattern step3) [900.000]
+900.001: (buy_felt_and_stuffing step2) [1800.000]

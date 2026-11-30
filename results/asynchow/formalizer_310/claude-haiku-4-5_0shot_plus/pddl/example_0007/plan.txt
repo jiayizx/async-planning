@@ -1,0 +1,5 @@
+0.000: (do_step1_consider step1) [900.000]
+900.001: (do_step2_brainstorm step2) [900.000]
+1800.002: (do_step4_see step3) [300.000]
+1800.002: (do_step3_write step4) [900.000]
+2700.003: (do_step5_pick step5) [300.000]

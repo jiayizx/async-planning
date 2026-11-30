@@ -1,0 +1,7 @@
+0.000: (do_step1_bake step1) [18000.000]
+0.000: (do_step2_social_media_setup step7) [3600.000]
+3600.001: (do_step3_send_social_media step4) [300.000]
+18000.001: (do_step6_setup_table step2) [1800.000]
+19800.002: (do_step7_offer_goods step3) [120.000]
+19920.003: (do_step4_collect_money step5) [120.000]
+20040.004: (do_step5_repeat step6) [1728000.000]

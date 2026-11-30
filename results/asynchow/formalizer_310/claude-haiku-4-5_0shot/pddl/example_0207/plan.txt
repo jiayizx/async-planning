@@ -1,0 +1,5 @@
+0.000: (do_schedule step1) [900.000]
+900.001: (do_transport step2) [1800.000]
+900.001: (do_hair step3) [7200.000]
+900.001: (do_groom step4) [3600.000]
+8100.002: (finalize_party step1) [0.000]

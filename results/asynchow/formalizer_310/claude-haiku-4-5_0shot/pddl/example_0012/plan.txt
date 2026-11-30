@@ -1,0 +1,5 @@
+0.000: (consult_doctor step1) [10800.000]
+0.000: (compare_diets step2) [10800.000]
+0.000: (research_diets step3) [18000.000]
+0.000: (get_recommendations step5) [10800.000]
+18000.001: (commit_to_diet step4) [30.000]

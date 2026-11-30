@@ -1,0 +1,45 @@
+(define (domain boyfriend-move-in)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (discuss_relationship_done)
+    (respect_space_done)
+    (discuss_finances_done)
+    (goal_achieved)
+  )
+  (:durative-action discuss_relationship
+    :parameters (?s - step)
+    :duration (= ?duration 7200)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (discuss_relationship_done))
+    )
+  )
+  (:durative-action respect_space
+    :parameters (?s - step)
+    :duration (= ?duration 1209600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (respect_space_done))
+    )
+  )
+  (:durative-action discuss_finances
+    :parameters (?s - step)
+    :duration (= ?duration 7200)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (discuss_relationship_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (discuss_finances_done))
+    )
+  )
+)

@@ -1,0 +1,3 @@
+0.000: (purchase_memory step1) [300.000]
+0.000: (check_firmware step3) [120.000]
+300.001: (format_memory step2) [600.000]

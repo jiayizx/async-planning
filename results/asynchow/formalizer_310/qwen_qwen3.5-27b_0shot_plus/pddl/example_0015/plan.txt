@@ -1,0 +1,7 @@
+0.000: (decide_to_build_snowman step1) [60.000]
+60.001: (put_on_hat step2) [10.000]
+60.001: (put_on_coat step3) [60.000]
+60.001: (put_on_boots step4) [180.000]
+60.001: (put_on_gloves step5) [30.000]
+240.002: (walk_outside step6) [20.000]
+260.003: (roll_snow_balls step7) [1200.000]

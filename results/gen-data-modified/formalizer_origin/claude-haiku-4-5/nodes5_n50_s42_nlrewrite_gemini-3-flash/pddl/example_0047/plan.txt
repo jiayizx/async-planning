@@ -1,0 +1,5 @@
+0.000: (research_sunrise_spots) [3600.000]
+0.000: (book_cabin) [2700.000]
+2700.001: (drive_route1_coastline) [25200.000]
+3600.001: (pack_backpack) [1800.000]
+5400.002: (hike_precipice_trail) [10800.000]

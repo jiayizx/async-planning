@@ -1,0 +1,57 @@
+(define (domain keep-bees)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (catch_swarm_done)
+    (purchase_hive_done)
+    (order_bees_done)
+    (bees_placed_done)
+  )
+  (:durative-action catch_swarm
+    :parameters (?s - step)
+    :duration (= ?duration 259200)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (catch_swarm_done))
+    )
+  )
+  (:durative-action purchase_hive
+    :parameters (?s - step)
+    :duration (= ?duration 172800)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (purchase_hive_done))
+    )
+  )
+  (:durative-action order_bees
+    :parameters (?s - step)
+    :duration (= ?duration 1814400)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (order_bees_done))
+    )
+  )
+  (:durative-action place_bees
+    :parameters (?s - step)
+    :duration (= ?duration 86400)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (catch_swarm_done))
+      (at start (purchase_hive_done))
+      (at start (order_bees_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (bees_placed_done))
+    )
+  )
+)

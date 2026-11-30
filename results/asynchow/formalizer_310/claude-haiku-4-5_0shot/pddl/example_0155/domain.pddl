@@ -1,0 +1,45 @@
+(define (domain stretch-canvas-shoes)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (stuff_newspapers_done)
+    (stuff_socks_done)
+    (freeze_shoes_done)
+  )
+  (:durative-action do_stuff_newspapers
+    :parameters (?s - step)
+    :duration (= ?duration 172800)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (stuff_newspapers_done))
+    )
+  )
+  (:durative-action do_stuff_socks
+    :parameters (?s - step)
+    :duration (= ?duration 86400)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (stuff_socks_done))
+    )
+  )
+  (:durative-action do_freeze_shoes
+    :parameters (?s - step)
+    :duration (= ?duration 36000)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (stuff_newspapers_done))
+      (at start (stuff_socks_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (freeze_shoes_done))
+    )
+  )
+)

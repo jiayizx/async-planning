@@ -1,0 +1,5 @@
+0.000: (build_enclosure step1) [259200.000]
+0.000: (attach_net step5) [7200.000]
+0.000: (attach_net step4) [7200.000]
+0.000: (attach_net step3) [7200.000]
+0.000: (attach_net step2) [7200.000]

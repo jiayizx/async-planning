@@ -1,0 +1,45 @@
+(define (domain treat-diarrhea)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (identify_diarrhea_done)
+    (check_symptoms_done)
+    (seek_medical_done)
+  )
+  (:durative-action identify_diarrhea
+    :parameters (?s - step)
+    :duration (= ?duration 86400)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (identify_diarrhea_done))
+    )
+  )
+  (:durative-action check_symptoms
+    :parameters (?s - step)
+    :duration (= ?duration 3600)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (check_symptoms_done))
+    )
+  )
+  (:durative-action seek_medical
+    :parameters (?s - step)
+    :duration (= ?duration 1800)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (identify_diarrhea_done))
+      (at start (check_symptoms_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (seek_medical_done))
+    )
+  )
+)

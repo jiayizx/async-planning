@@ -1,0 +1,5 @@
+0.000: (buy_steamer step1) [600.000]
+0.000: (hang_clothes_in_shower step2) [600.000]
+0.000: (put_item_on_hanger step5) [60.000]
+600.001: (fill_steamer step3) [120.000]
+720.002: (steam_wrinkles step4) [600.000]

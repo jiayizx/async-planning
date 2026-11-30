@@ -1,0 +1,5 @@
+0.000: (do_boil_water step1) [600.000]
+0.000: (do_peel step5) [300.000]
+300.001: (do_cut step2) [180.000]
+600.001: (do_steam_tray step3) [60.000]
+660.002: (do_serve step4) [120.000]

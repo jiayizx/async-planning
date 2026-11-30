@@ -1,0 +1,66 @@
+(define (domain swamp_walk)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (clothing_worn)
+    (waterproof_gear_applied)
+    (gloves_worn)
+    (boots_worn)
+    (hat_worn)
+  )
+  (:durative-action wear_clothing
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (clothing_worn))
+    )
+  )
+  (:durative-action apply_waterproof_gear
+    :parameters (?s - step)
+    :duration (= ?duration 600)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (clothing_worn))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (waterproof_gear_applied))
+    )
+  )
+  (:durative-action wear_gloves
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (gloves_worn))
+    )
+  )
+  (:durative-action wear_boots
+    :parameters (?s - step)
+    :duration (= ?duration 180)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (boots_worn))
+    )
+  )
+  (:durative-action wear_hat
+    :parameters (?s - step)
+    :duration (= ?duration 60)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (hat_worn))
+    )
+  )
+)

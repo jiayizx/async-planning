@@ -1,0 +1,5 @@
+0.000: (buy_outfit step1) [3600.000]
+0.000: (give_card step2) [900.000]
+0.000: (write_poem step3) [1800.000]
+0.000: (sing_song step5) [600.000]
+3600.001: (do_photoshoot step4) [10800.000]

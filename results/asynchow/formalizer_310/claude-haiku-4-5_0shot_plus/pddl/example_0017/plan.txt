@@ -1,0 +1,5 @@
+0.000: (do_search step1) [1200.000]
+1200.001: (do_compatible_hours step2) [1200.000]
+1200.001: (do_compare step3) [900.000]
+2400.002: (do_drive step4) [900.000]
+3300.003: (do_membership step5) [1200.000]

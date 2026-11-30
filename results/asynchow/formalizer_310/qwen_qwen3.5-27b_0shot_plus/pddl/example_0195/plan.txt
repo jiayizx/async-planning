@@ -1,0 +1,4 @@
+0.000: (prepare_chili step1) [120.000]
+0.000: (slice_strawberry step4) [60.000]
+0.000: (slice_strawberry step3) [60.000]
+120.001: (place_cap step2) [60.000]

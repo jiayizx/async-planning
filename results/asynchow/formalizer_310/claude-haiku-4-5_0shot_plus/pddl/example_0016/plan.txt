@@ -1,0 +1,5 @@
+0.000: (get_dressed step1) [600.000]
+0.000: (pack_shovel_and_pail step5) [120.000]
+600.001: (drive_to_beach step2) [1800.000]
+2400.002: (park_by_beach step3) [1200.000]
+3600.003: (walk_to_damp_sand step4) [600.000]

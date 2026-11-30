@@ -1,0 +1,6 @@
+0.000: (do_step1_decide step1) [60.000]
+60.001: (do_step3_keys_wallet step2) [180.000]
+60.001: (do_step2_clothing step3) [300.000]
+360.002: (do_step5_shoes step4) [120.000]
+360.002: (do_step4_mirror step5) [60.000]
+480.003: (do_step6_outside step6) [60.000]

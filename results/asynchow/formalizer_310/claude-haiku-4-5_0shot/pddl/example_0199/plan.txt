@@ -1,0 +1,5 @@
+0.000: (build_fence step1) [172800.000]
+0.000: (build_cat_enclosure step2) [259200.000]
+0.000: (attach_cat_net step5) [7200.000]
+172800.001: (remove_objects step3) [7200.000]
+172800.001: (install_pvc_pipes step4) [10800.000]

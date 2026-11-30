@@ -1,0 +1,7 @@
+0.000: (open_dresser step1) [5.000]
+0.000: (open_dresser step7) [5.000]
+0.000: (open_dresser step6) [5.000]
+0.000: (open_dresser step5) [5.000]
+0.000: (open_dresser step4) [5.000]
+5.001: (take_out_pants step2) [10.000]
+15.002: (put_on_pants step3) [20.000]

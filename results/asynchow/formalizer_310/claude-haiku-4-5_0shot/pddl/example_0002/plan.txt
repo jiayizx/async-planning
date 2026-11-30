@@ -1,0 +1,5 @@
+0.000: (apply_for_passport step1) [2700.000]
+0.000: (apply_for_passport step6) [2700.000]
+2700.001: (retrieve_passport step2) [2700.000]
+5400.002: (research_destinations step3) [259200.000]
+264600.003: (book_plane_ticket step4) [1800.000]

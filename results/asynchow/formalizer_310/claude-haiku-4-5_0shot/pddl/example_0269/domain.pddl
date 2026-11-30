@@ -1,0 +1,45 @@
+(define (domain marshmallow_desserts)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (melt_chocolate_done)
+    (prepare_kebab_done)
+    (drizzle_chocolate_done)
+  )
+  (:durative-action melt_chocolate
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (melt_chocolate_done))
+    )
+  )
+  (:durative-action prepare_kebab
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (prepare_kebab_done))
+    )
+  )
+  (:durative-action drizzle_chocolate
+    :parameters (?s - step)
+    :duration (= ?duration 60)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (melt_chocolate_done))
+      (at start (prepare_kebab_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (drizzle_chocolate_done))
+    )
+  )
+)

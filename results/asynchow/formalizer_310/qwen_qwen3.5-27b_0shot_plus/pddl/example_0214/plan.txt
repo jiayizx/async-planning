@@ -1,0 +1,5 @@
+0.000: (toast_bread step1) [300.000]
+0.000: (scoop_margarine step5) [120.000]
+120.001: (mash_ingredients step2) [180.000]
+300.002: (spread_mixture step3) [60.000]
+360.003: (enjoy_toast step4) [300.000]

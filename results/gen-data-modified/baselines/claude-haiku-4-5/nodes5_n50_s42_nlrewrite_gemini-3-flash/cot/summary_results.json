@@ -1,0 +1,9 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "claude-haiku-4-5",
+  "icl_examples": 0,
+  "cot": true,
+  "accuracy": 0.64,
+  "num_correct": 32,
+  "num_data_points": 50
+}

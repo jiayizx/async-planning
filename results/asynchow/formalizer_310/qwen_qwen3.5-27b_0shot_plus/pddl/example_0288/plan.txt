@@ -1,0 +1,6 @@
+0.000: (visit_website step1) [600.000]
+0.000: (visit_website step6) [600.000]
+600.001: (register_on_website step2) [600.000]
+1200.002: (fill_application step3) [1200.000]
+2400.003: (schedule_appointment step4) [600.000]
+3000.004: (print_confirmation step5) [120.000]

@@ -1,0 +1,5 @@
+0.000: (remove_wheels step1) [600.000]
+600.001: (remove_drum step2) [900.000]
+1500.002: (change_wheel_cylinder step3) [1800.000]
+1500.002: (inspect_return_springs step4) [900.000]
+1500.002: (inspect_brake_shoes step5) [1200.000]

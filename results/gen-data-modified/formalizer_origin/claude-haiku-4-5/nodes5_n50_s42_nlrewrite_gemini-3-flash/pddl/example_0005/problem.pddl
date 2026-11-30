@@ -1,0 +1,11 @@
+(define (problem cook_steak_problem)
+  (:domain cook_steak)
+  (:init
+    (season_pending)
+    (rest_pending)
+    (room_temp_pending)
+    (sear_pending)
+    (serve_pending)
+  )
+  (:goal (and (season_done) (rest_done) (room_temp_done) (sear_done) (serve_done)))
+)

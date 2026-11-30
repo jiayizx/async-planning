@@ -1,0 +1,5 @@
+0.000: (mix_turkey step1) [300.000]
+0.000: (heat_oil step5) [120.000]
+300.001: (shape_patties step2) [300.000]
+600.002: (cook_burgers step3) [600.000]
+1200.003: (serve_burgers step4) [60.000]

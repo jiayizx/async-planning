@@ -1,0 +1,3 @@
+0.000: (lower_handlebars_aero step1) [900.000]
+0.000: (raise_handlebars_casual step3) [600.000]
+900.001: (position_handlebars_comfort step2) [120.000]

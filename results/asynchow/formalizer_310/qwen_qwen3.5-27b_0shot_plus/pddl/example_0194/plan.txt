@@ -1,0 +1,4 @@
+0.000: (wear_clothing step1) [600.000]
+0.000: (wear_sunglasses step4) [60.000]
+0.000: (wear_sunglasses step3) [60.000]
+600.001: (test_clothing step2) [900.000]

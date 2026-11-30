@@ -1,0 +1,6 @@
+0.000: (do_lookup step1) [18000.000]
+18000.001: (do_check_availability step2) [18000.000]
+18000.001: (do_browse step3) [18000.000]
+36000.002: (do_go_to_store step4) [18000.000]
+54000.003: (do_interact_with_pets step5) [10800.000]
+64800.004: (do_checkout step6) [3600.000]

@@ -1,0 +1,5 @@
+0.000: (decide_to_stand step1) [1.000]
+1.001: (find_open_space step2) [1.000]
+2.002: (stick_right_foot step3) [1.000]
+2.002: (stick_left_foot step4) [1.000]
+3.003: (move_body_up step5) [1.000]

@@ -1,0 +1,3 @@
+0.000: (do_physical_exam step1) [1800.000]
+1800.001: (do_xray step2) [3600.000]
+5400.002: (do_severe_surgery step3) [10800.000]

@@ -1,0 +1,6 @@
+0.000: (do_light_stimulus step1) [120.000]
+0.000: (do_mild_technique step2) [1800.000]
+0.000: (do_realize_dreaming step6) [30.000]
+0.000: (do_realize_dreaming step5) [30.000]
+0.000: (do_realize_dreaming step4) [30.000]
+1800.001: (do_combine_techniques step3) [900.000]

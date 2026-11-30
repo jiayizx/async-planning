@@ -1,0 +1,3 @@
+0.000: (shampoo_roots step3) [120.000]
+0.000: (shampoo_roots step2) [120.000]
+120.001: (comb_hair step1) [300.000]

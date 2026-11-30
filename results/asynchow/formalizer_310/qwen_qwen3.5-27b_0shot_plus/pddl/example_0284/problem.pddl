@@ -1,0 +1,30 @@
+(define (problem sumac_usage_problem)
+  (:domain sumac_usage)
+  
+  (:objects step1 step2 step3 step4 step5 step6 step7 - step)
+  
+  (:init 
+    (step_pending step1)
+    (step_pending step2)
+    (step_pending step3)
+    (step_pending step4)
+    (step_pending step5)
+    (step_pending step6)
+    (step_pending step7))
+  
+  (:goal (and 
+    (step_done step1)
+    (step_done step2)
+    (step_done step3)
+    (step_done step4)
+    (step_done step5)
+    (step_done step6)
+    (step_done step7)
+    (sumac_purchased)
+    (sumac_used_in_dish)
+    (sumac_added_to_dips)
+    (sumac_used_in_marinade)
+    (sumac_added_to_zaatar)
+    (sumac_added_to_frittata)
+    (sumac_sprinkled_on_vegetables)))
+)

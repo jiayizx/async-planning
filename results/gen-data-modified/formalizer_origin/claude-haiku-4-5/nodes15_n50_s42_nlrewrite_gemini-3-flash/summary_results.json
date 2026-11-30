@@ -1,0 +1,14 @@
+{
+  "benchmark": "gen-data",
+  "model_name": "claude-haiku-4-5",
+  "accuracy": 0.9591836734693877,
+  "num_correct": 47,
+  "num_syntax_errors": 0,
+  "num_semantic_errors": 2,
+  "num_data_points": 49,
+  "plan_valid_rate": 0.8723404255319149,
+  "num_plan_valid": 41,
+  "num_correct_and_valid": 41,
+  "num_correct_but_invalid": 6,
+  "num_incorrect_but_valid": 0
+}

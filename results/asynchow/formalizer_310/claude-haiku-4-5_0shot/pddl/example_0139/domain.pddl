@@ -1,0 +1,45 @@
+(define (domain fold-towel-butterflies)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (fold_towel_done)
+    (roll_washcloth_done)
+    (decorate_butterfly_done)
+  )
+  (:durative-action fold_towel
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (fold_towel_done))
+    )
+  )
+  (:durative-action roll_washcloth
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (roll_washcloth_done))
+    )
+  )
+  (:durative-action decorate_butterfly
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (fold_towel_done))
+      (at start (roll_washcloth_done))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (decorate_butterfly_done))
+    )
+  )
+)

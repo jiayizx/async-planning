@@ -1,0 +1,3 @@
+0.000: (do_plug step1) [120.000]
+0.000: (do_insert step3) [120.000]
+120.001: (do_led_check step2) [60.000]

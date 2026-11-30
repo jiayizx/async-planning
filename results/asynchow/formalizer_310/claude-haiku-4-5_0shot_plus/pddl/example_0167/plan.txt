@@ -1,0 +1,4 @@
+0.000: (do_weekly_clean step1) [1800.000]
+0.000: (do_mix step4) [300.000]
+300.001: (do_rub step2) [600.000]
+900.002: (do_rinse step3) [300.000]

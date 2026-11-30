@@ -1,0 +1,45 @@
+(define (domain dress-for-audition)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (comfortable_clothes_worn)
+    (dance_shoes_on)
+    (hair_up)
+    (dressing_complete)
+  )
+  (:durative-action wear_comfortable_clothes
+    :parameters (?s - step)
+    :duration (= ?duration 300)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (comfortable_clothes_worn))
+    )
+  )
+  (:durative-action slip_on_dance_shoes
+    :parameters (?s - step)
+    :duration (= ?duration 120)
+    :condition (and
+      (at start (step_pending ?s))
+      (at start (comfortable_clothes_worn))
+    )
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (dance_shoes_on))
+    )
+  )
+  (:durative-action wear_hair_up
+    :parameters (?s - step)
+    :duration (= ?duration 180)
+    :condition (at start (step_pending ?s))
+    :effect (and
+      (at start (not (step_pending ?s)))
+      (at end (step_done ?s))
+      (at end (hair_up))
+    )
+  )
+)

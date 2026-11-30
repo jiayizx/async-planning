@@ -1,0 +1,7 @@
+0.000: (choose_flavor step1) [300.000]
+0.000: (select_cigar step2) [120.000]
+0.000: (prepare_pads step7) [60.000]
+300.001: (soak_pads step3) [300.000]
+600.002: (stash_cigar step4) [60.000]
+660.003: (place_in_humidor step5) [259200.000]
+259860.004: (enjoy_cigar step6) [3600.000]

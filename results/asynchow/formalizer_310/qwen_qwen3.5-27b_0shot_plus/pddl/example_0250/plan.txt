@@ -1,0 +1,3 @@
+0.000: (look_for_watery_feces step1) [86400.000]
+0.000: (look_for_other_symptoms step3) [3600.000]
+86400.001: (seek_medical_attention step2) [1800.000]

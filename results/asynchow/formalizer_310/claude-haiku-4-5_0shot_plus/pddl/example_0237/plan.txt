@@ -1,0 +1,5 @@
+0.000: (prepare_grill step1) [900.000]
+0.000: (locate_fishmonger step5) [900.000]
+900.001: (cut_urchin_opening step2) [120.000]
+1020.002: (scoop_tongues step3) [300.000]
+1320.003: (serve_urchin step4) [600.000]

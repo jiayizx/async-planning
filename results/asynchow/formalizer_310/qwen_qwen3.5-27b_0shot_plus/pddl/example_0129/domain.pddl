@@ -1,0 +1,37 @@
+(define (domain get_up_from_couch)
+  (:requirements :durative-actions :typing)
+  (:types step)
+  (:predicates
+    (step_pending ?s - step)
+    (step_done ?s - step)
+    (decided_to_stand)
+    (space_found)
+    (left_foot_out)
+    (right_foot_out)
+    (body_raised))
+  (:durative-action decide_to_stand
+    :parameters (?s - step)
+    :duration (= ?duration 1)
+    :condition (and (at start (step_pending ?s)))
+    :effect (and (at start (not (step_pending ?s))) (at end (step_done ?s)) (at end (decided_to_stand))))
+  (:durative-action find_open_space
+    :parameters (?s - step)
+    :duration (= ?duration 1)
+    :condition (and (at start (step_pending ?s)) (at start (decided_to_stand)))
+    :effect (and (at start (not (step_pending ?s))) (at end (step_done ?s)) (at end (space_found))))
+  (:durative-action stick_left_foot
+    :parameters (?s - step)
+    :duration (= ?duration 1)
+    :condition (and (at start (step_pending ?s)) (at start (space_found)))
+    :effect (and (at start (not (step_pending ?s))) (at end (step_done ?s)) (at end (left_foot_out))))
+  (:durative-action stick_right_foot
+    :parameters (?s - step)
+    :duration (= ?duration 1)
+    :condition (and (at start (step_pending ?s)) (at start (space_found)))
+    :effect (and (at start (not (step_pending ?s))) (at end (step_done ?s)) (at end (right_foot_out))))
+  (:durative-action move_body_up
+    :parameters (?s - step)
+    :duration (= ?duration 1)
+    :condition (and (at start (step_pending ?s)) (at start (left_foot_out)) (at start (right_foot_out)))
+    :effect (and (at start (not (step_pending ?s))) (at end (step_done ?s)) (at end (body_raised))))
+)

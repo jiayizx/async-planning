@@ -1,0 +1,5 @@
+0.000: (search_for_rink step1) [120.000]
+120.001: (drive_to_rink step2) [1200.000]
+1320.002: (rent_skates step3) [300.000]
+1620.003: (put_right_skate step4) [30.000]
+1620.003: (put_left_skate step5) [30.000]

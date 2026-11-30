@@ -1,0 +1,7 @@
+0.000: (measure_hip step1) [60.000]
+0.000: (measure_torso step2) [120.000]
+0.000: (measure_thigh step3) [60.000]
+0.000: (prepare_inseam_tool step4) [120.000]
+0.000: (identify_waist step7) [60.000]
+60.001: (measure_waist step6) [120.000]
+120.001: (measure_inseam step5) [120.000]

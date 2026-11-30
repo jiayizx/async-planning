@@ -1,0 +1,7 @@
+0.000: (mash_banana step1) [600.000]
+0.000: (combine_dry step2) [300.000]
+0.000: (preheat_oven step7) [300.000]
+600.001: (stir_sugar step3) [300.000]
+900.002: (combine_mixtures step4) [600.000]
+1500.003: (scoop_cookies step5) [300.000]
+1800.004: (bake_cookies step6) [900.000]

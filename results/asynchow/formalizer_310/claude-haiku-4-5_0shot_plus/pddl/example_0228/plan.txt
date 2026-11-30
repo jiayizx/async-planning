@@ -1,0 +1,5 @@
+0.000: (order_phone step1) [300.000]
+0.000: (order_app step2) [300.000]
+0.000: (order_drivethru step3) [600.000]
+0.000: (order_friend step5) [180.000]
+600.001: (receive_food step4) [120.000]
